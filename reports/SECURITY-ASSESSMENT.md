@@ -1,3 +1,5 @@
 # Security assessment
 
-All three baseline findings were verified again at the original commits. Both medium scanner findings remain open. The low SBOM input-size and recursion finding remains open. Source reachability, conditions and safe-reuse gates are recorded in the [finding records](../audits/security/findings.json). Review also identified integration preconditions for external references, SARIF identity namespaces, and sensitive HTTP artifacts. Those preconditions are documented separately from vulnerability counts.
+The [three Phase 2 findings](../audits/security/findings.json) remain open. No patched revisions were independently verified.
+
+Phase 3 fixture tests confirmed that upstream saved-HTTP and finding objects can retain sensitive raw strings. The local projection drops raw values outside its allowlisted metadata fields. It bounds bytes and records, handles duplicate keys and errors deterministically, and confines staged inputs to a single non-linked regular file. Metadata aliases and reviewed route templates remain caller responsibilities. [Fixture results](../evidence/PHASE3-FIXTURE-RESULTS.json) · [Schema and limits](../evidence/SCHEMA.md)

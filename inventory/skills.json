@@ -25,7 +25,8 @@
     "disposition": "REUSE_AFTER_VALIDATION",
     "licensing": "METADATA_ONLY",
     "limitations": "Scopes by asset and build, up to 128 rows per list and 1 MiB stdin. Evidence origin must be verified by the caller.",
-    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation."
+    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation.",
+    "phase3_validation": "FIXTURE_VALIDATED_LIMITED"
   },
   {
     "id": "browser-controls",
@@ -53,7 +54,8 @@
     "disposition": "REUSE_AFTER_VALIDATION",
     "licensing": "METADATA_ONLY",
     "limitations": "2 MiB stdin. Single response only. Runtime behavior and CSP effectiveness require separate evidence.",
-    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation."
+    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation.",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   },
   {
     "id": "framework-patch-review",
@@ -81,7 +83,8 @@
     "disposition": "REUSE_AFTER_VALIDATION",
     "licensing": "METADATA_ONLY",
     "limitations": "Fixed advisory table. Verify vendor advisories and the deployed version before use.",
-    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation."
+    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation.",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   },
   {
     "id": "runtime-patch-review",
@@ -109,7 +112,8 @@
     "disposition": "REUSE_AFTER_VALIDATION",
     "licensing": "METADATA_ONLY",
     "limitations": "Fixed profiles. Verify inventory origin and vendor patch status before use.",
-    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation."
+    "security_review": "Bounded stdin, structured output, no subprocess or network in reviewed checker. Use redacted input. Prompt and packaging remain outside runtime validation.",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   },
   {
     "id": "secret-scanner",
@@ -137,7 +141,8 @@
     "disposition": "REUSE_AFTER_SECURITY_PATCH",
     "licensing": "METADATA_ONLY",
     "limitations": "JSON timestamp varies. Read and disclosure risks require remediation.",
-    "security_review": "SEC-001, SEC-002"
+    "security_review": "SEC-001, SEC-002",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   },
   {
     "id": "sbom-check",
@@ -165,7 +170,8 @@
     "disposition": "REUSE_AFTER_SECURITY_PATCH",
     "licensing": "METADATA_ONLY",
     "limitations": "Completeness and quality checks. Advisory matching remains outside this implementation.",
-    "security_review": "SEC-003"
+    "security_review": "SEC-003",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   },
   {
     "id": "haralyzer",
@@ -193,7 +199,8 @@
     "disposition": "REUSE_WITH_ADAPTER",
     "licensing": "METADATA_ONLY",
     "limitations": "Page and performance orientation. Endpoint identity and redaction require a projection.",
-    "security_review": "File parsing loads JSON in memory. Key and header values may contain credentials. Enforce byte, entry and depth limits."
+    "security_review": "File parsing loads JSON in memory. Key and header values may contain credentials. Enforce byte, entry and depth limits.",
+    "phase3_validation": "FIXTURE_VALIDATED_LIMITED"
   },
   {
     "id": "postman-collection",
@@ -221,7 +228,8 @@
     "disposition": "REUSE_AFTER_VALIDATION",
     "licensing": "METADATA_ONLY",
     "limitations": "Request descriptors reflect declared requests. Preserve unresolved variables and disabled parameters.",
-    "security_review": "Use data constructors only. Drop auth values, bodies, userinfo and event scripts from projected output."
+    "security_review": "Use data constructors only. Drop auth values, bodies, userinfo and event scripts from projected output.",
+    "phase3_validation": "NOT_RUN"
   },
   {
     "id": "oasdiff-flatten",
@@ -250,7 +258,8 @@
     "disposition": "REUSE_WITH_ADAPTER",
     "licensing": "METADATA_ONLY",
     "limitations": "OpenAPI 3 loader. Output is a spec, no endpoint identity scheme is emitted.",
-    "security_review": "Use root-confined source, disable external references and enforce no egress; default permits external references."
+    "security_review": "Use root-confined source, disable external references and enforce no egress; default permits external references.",
+    "phase3_validation": "NOT_RUN"
   },
   {
     "id": "redocly-stats",
@@ -278,7 +287,8 @@
     "disposition": "REUSE_WITH_ADAPTER",
     "licensing": "METADATA_ONLY",
     "limitations": "Visitor supports OAS 2 and 3. Its parameter metric counts distinct names rather than operation/location tuples.",
-    "security_review": "Reject untrusted config and plugins. Enforce bounded document resolution and no egress."
+    "security_review": "Reject untrusted config and plugins. Enforce bounded document resolution and no egress.",
+    "phase3_validation": "NOT_RUN"
   },
   {
     "id": "sarif-helpers",
@@ -305,7 +315,8 @@
     "disposition": "REUSE_WITH_ADAPTER",
     "licensing": "METADATA_ONLY",
     "limitations": "Finding records select a primary location and retain raw results. Preserve original provenance separately.",
-    "security_review": "Bound JSON loading. Define producer and key namespace before using fingerprints, and redact raw messages and paths."
+    "security_review": "Bound JSON loading. Define producer and key namespace before using fingerprints, and redact raw messages and paths.",
+    "phase3_validation": "FIXTURE_VALIDATED_LIMITED"
   },
   {
     "id": "semgrep-sarif-merge",
@@ -332,7 +343,8 @@
     "disposition": "REUSE_WITH_ADAPTER",
     "licensing": "METADATA_ONLY",
     "limitations": "Key is rule, URI and start line. Multiple findings can share a key and run-level provenance is reduced.",
-    "security_review": "Use only source-scoped Semgrep data with confined paths; do not promote deduplication to cross-tool equivalence."
+    "security_review": "Use only source-scoped Semgrep data with confined paths; do not promote deduplication to cross-tool equivalence.",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   },
   {
     "id": "sarif-object-model",
@@ -360,6 +372,7 @@
     "disposition": "REFERENCE_ONLY",
     "licensing": "METADATA_ONLY",
     "limitations": "Useful schema reference. A loader, validator and deduplicator were not established.",
-    "security_review": "Reject unsupported or malformed documents in an independent parser boundary."
+    "security_review": "Reject unsupported or malformed documents in an independent parser boundary.",
+    "phase3_validation": "OUTSIDE_FIXTURE_BATCH"
   }
 ]

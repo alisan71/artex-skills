@@ -1,13 +1,11 @@
 {
   "baseline_reconciled": "PASS",
   "paired_inventories": "PASS",
-  "summary_counts": "PASS",
-  "ledger_consistency": "PASS",
-  "component_identity": "PASS",
-  "source_checksums": "PASS",
-  "local_report_links": "PASS",
-  "publication_file_types_and_secret_pattern_screen": "PASS",
-  "runtime_tested": false,
-  "upstream_executed": false,
-  "published_research_utility_tests": "NOT_APPLICABLE"
+  "source_hashes": "PASS",
+  "report_counts": "PASS",
+  "local_links": "PASS",
+  "publication_screen": "PASS",
+  "local_regression_passed": 8,
+  "upstream_fixture_validated": 3,
+  "runtime_validated": false
 }

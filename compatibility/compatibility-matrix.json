@@ -4,90 +4,103 @@
     "status": "PARTIALLY_COMPATIBLE",
     "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": true
   },
   {
     "id": "browser-controls",
     "status": "PARTIALLY_COMPATIBLE",
     "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "framework-patch-review",
     "status": "PARTIALLY_COMPATIBLE",
     "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "runtime-patch-review",
     "status": "PARTIALLY_COMPATIBLE",
     "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "secret-scanner",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "sbom-check",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "haralyzer",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": true
   },
   {
     "id": "postman-collection",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "oasdiff-flatten",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "redocly-stats",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "sarif-helpers",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": true
   },
   {
     "id": "semgrep-sarif-merge",
     "status": "ADAPTER_REQUIRED",
     "source": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py",
     "runtime_validated": false,
-    "adapter_status": "REQUIRED_FOR_EXECUTION"
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": false
   },
   {
     "id": "sarif-object-model",
     "status": "UNVERIFIED",
     "source": "https://github.com/microsoft/sarif-python-om/blob/f99b8edb126e2a4ad8a61ffee63113887a6af035/sarif_om/_sarif_log.py",
     "runtime_validated": false,
-    "adapter_status": "UNVERIFIED"
+    "adapter_status": "UNVERIFIED",
+    "standalone_fixture_validated": false
   }
 ]

@@ -57,7 +57,7 @@
       "repository": "detreaba/artex-community-skills",
       "pinned_sha": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
       "inspection": "PARTIAL",
-      "reason": "Four offline checker contracts, packaging and test evidence from baseline",
+      "reason": "Four offline checker contracts, packaging and test evidence from baseline; one pinned entry point exercised with synthetic offline fixtures.",
       "evidence_paths": [
         "LICENSE",
         "skills/authorization-matrix/SKILL.md",
@@ -91,7 +91,7 @@
       "repository": "BaaRai/ARTEX",
       "pinned_sha": "0c818cad9d1814454114454a7bafb90535301d85",
       "inspection": "PARTIAL",
-      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation",
+      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client.",
       "evidence_paths": [
         "LICENSE",
         "agent/skill_index_test.go",
@@ -109,9 +109,11 @@
         "sandbox/validate.go",
         "server/pathconfine.go",
         "server/server.go",
-        "server/server_mgmt.go"
+        "server/server_mgmt.go",
+        "sandbox/client.go",
+        "sandbox/docker.go"
       ],
-      "remaining_work": "Trace host tool wiring, companion-file staging, backends and deployment permissions for the selected build.",
+      "remaining_work": "Trace Kubernetes staging, panel-side artifact authorization and end-to-end capture; validate selected backend in isolated ARTEX deployment.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
     {
@@ -383,7 +385,7 @@
       "repository": "trailofbits/skills",
       "pinned_sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
       "inspection": "PARTIAL",
-      "reason": "SARIF helper and Semgrep SARIF merger with test source",
+      "reason": "SARIF helper and Semgrep SARIF merger with test source; one pinned entry point exercised with synthetic offline fixtures.",
       "evidence_paths": [
         "LICENSE",
         "plugins/static-analysis/skills/sarif-parsing/SKILL.md",
@@ -490,7 +492,7 @@
       "repository": "haralyzer/haralyzer",
       "pinned_sha": "29ffe0d2e26dc97b2adaa329328beb228ba8c356",
       "inspection": "PARTIAL",
-      "reason": "HAR parser, HTTP object models, packaging and selected tests",
+      "reason": "HAR parser, HTTP object models, packaging and selected tests; one pinned entry point exercised with synthetic offline fixtures.",
       "evidence_paths": [
         "LICENSE.txt",
         "haralyzer/__init__.py",
@@ -529,5 +531,6 @@
       "remaining_work": "Trace schema validation and serialization dependencies, plus safe artifact projection.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     }
-  ]
+  ],
+  "phase3_baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b"
 }

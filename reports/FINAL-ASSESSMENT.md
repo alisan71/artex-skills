@@ -1,25 +1,9 @@
 # Final assessment
 
-**PARTIAL**. Baseline `ce0f722ee644ad903c5be6e71fbf363e9e7eaec4` reconciled with its committed inventories.
+**PARTIAL.** Phase 3 advances baseline `6220d197f9d825fe93fc0ccd144a0d958381554b` with a traced Docker runner path, three standalone upstream fixture validations, and a tested local evidence projection.
 
-| Metric | Count |
-|---|---:|
-| Repository records / accessible | 47 / 45 |
-| Complete / partial / tree-only / blocked | 0 / 11 / 34 / 2 |
-| Pinned source blobs | 93 |
-| Unique reviewed components | 13 |
-| Native runtime integrations | 0 |
-| Partially compatible skill packages | 4 |
-| Open findings, medium / low | 2 / 1 |
-| Redistributed source files | 0 |
+The inventory remains at 47 repositories, with 45 accessible, 11 partial reviews, 34 tree-only records and two blocked sources. No repository has a complete source audit. The source manifest contains 95 pinned files. Thirteen upstream components remain cataloged, including twelve executable components.
 
-The [source assessment](API-EVIDENCE-ASSESSMENT.md) records confirmed contracts. Recommendations are source-supported inferences for a confined offline environment. Runtime deployment behavior, corpus-wide review completeness and final redistribution clearance remain unverified.
+Three pinned upstream components ran successfully on synthetic fixtures. Eight local regression tests passed. Postman, Redocly and oasdiff fixtures were prepared and their upstream execution remains open. The native ARTEX verification count remains zero. The three confirmed findings remain open. No upstream source was redistributed.
 
-- Discovery is partial. Two historical source URLs remain HTTP 404.
-- Provenance and inventory consistency pass for reviewed evidence. All compared source blobs are pinned and checksummed.
-- License and security gates remain open for release and reuse. No third-party source is included.
-- ARTEX compatibility is source-verified for the traced loader and partially assessed for candidate components. Runtime checks remain open.
-- Research-utility test gate is not applicable to this checkpoint. No research utility is shipped.
-- Publication safety checks cover the authored changes. Publication verification is performed independently against the remote commit.
-
-Use the [ledger](../inventory/progress-ledger.json) to resume relevant source reviews. See [development priorities](DEVELOPMENT-ROADMAP.md) and [detailed statistics](statistics.json).
+The project is ready for continued local evidence-pipeline work. A separate ARTEX integration phase needs a permission-checked artifact staging surface, an isolated task deployment, and a structured output path before runtime validation can begin. See the [fixture report](PHASE3-VALIDATION.md), [schema](../evidence/SCHEMA.md), [runtime contract](../compatibility/RUNTIME-CONTRACT.md), and [progress ledger](../inventory/progress-ledger.json).

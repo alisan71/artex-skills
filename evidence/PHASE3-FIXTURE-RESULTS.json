@@ -1,0 +1,58 @@
+{
+  "baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b",
+  "upstream_checks": {
+    "haralyzer": {
+      "credential_boundary": "RAW_URL_RETAINS_DUMMY_VALUE",
+      "determinism": "PASS",
+      "duplicates": "PRESERVED",
+      "malformed": "PASS",
+      "oversized": "ACCEPTED_WITHOUT_CALLER_BOUND",
+      "valid": "PASS"
+    },
+    "authorization-matrix": {
+      "credential_boundary": "UNKNOWN_SECRET_FIELD_REJECTED_REDACTED_ALIASES_REQUIRED",
+      "determinism": "PASS",
+      "duplicates": "PASS_IDENTICAL_AND_CONFLICTING",
+      "malformed": "PASS",
+      "oversized": "REJECTED",
+      "valid": "PASS"
+    },
+    "sarif-helpers": {
+      "credential_boundary": "RAW_FINDING_RETAINS_DUMMY_VALUE",
+      "determinism": "PASS",
+      "duplicates": "PASS",
+      "malformed": "SYNTAX_REJECTED_WRONG_SHAPE_UNSTRUCTURED",
+      "oversized": "ACCEPTED_WITHOUT_CALLER_BOUND",
+      "valid": "PASS"
+    }
+  },
+  "not_run": {
+    "postman-collection": "Pinned source fixture present. Node dependency closure and integrity review were not completed.",
+    "redocly-stats": "OpenAPI 3.0, 3.1 and Swagger 2.0 fixtures present. Node workspace dependency closure and integrity review were not completed.",
+    "oasdiff-flatten": "OpenAPI fixtures present. Go dependency and toolchain verification were not completed."
+  },
+  "local": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 8,
+    "failed": 0
+  },
+  "runtime": "STATIC_TRACE_AND_LOCAL_HANDOFF_ONLY",
+  "isolation": {
+    "process": "Python isolated and no-site mode; empty environment except PATH; scratch working directory; resource limits applied.",
+    "network": "Seccomp denied socket creation and connect; probe observed EPERM before imports.",
+    "execution": "Fork, clone and exec denied after Python startup; explicit audited imports only. No upstream installers or fixture executables.",
+    "filesystem": "Caller-supplied synthetic paths; no upstream filesystem sandbox claimed."
+  },
+  "dependencies": [
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "wheel_sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "wheel_sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    }
+  ]
+}

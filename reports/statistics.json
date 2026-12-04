@@ -7,7 +7,7 @@
   "tree_only": 34,
   "unavailable": 2,
   "redirected": 2,
-  "source_blobs": 93,
+  "source_blobs": 95,
   "cataloged_components": 13,
   "executable_components": 12,
   "prompt_only_cataloged": 0,
@@ -29,5 +29,7 @@
     "AVAILABLE": 1
   },
   "blocked": 2,
-  "static_format_matches": 4
+  "static_format_matches": 4,
+  "standalone_fixture_validated": 3,
+  "local_projection_regression_passed": 8
 }
