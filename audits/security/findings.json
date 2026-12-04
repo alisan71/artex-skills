@@ -1,0 +1,44 @@
+[
+  {
+    "id": "SEC-001",
+    "component": "secret-scanner",
+    "severity": "MEDIUM",
+    "confidence": "HIGH",
+    "type": "Filesystem scope",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py#L250-L259",
+    "related": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py#L311-L322",
+    "root_cause": "File classification and reads follow symbolic links without enforcing repository containment.",
+    "precondition": "Scanner receives an input tree with a link to a readable file outside the intended scope.",
+    "impact": "A local scan can read out-of-scope data.",
+    "remediation": "Reject symbolic links and use root-confined, bounded opens.",
+    "status": "CONFIRMED_STATIC"
+  },
+  {
+    "id": "SEC-002",
+    "component": "secret-scanner",
+    "severity": "MEDIUM",
+    "confidence": "HIGH",
+    "type": "Sensitive output",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py#L273-L289",
+    "related": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py#L381-L403",
+    "root_cause": "Reports retain substrings of matched secrets.",
+    "precondition": "Scanner detects a credential and results are shared.",
+    "impact": "Output discloses credential fragments and filesystem paths.",
+    "remediation": "Omit match text and normalize paths before sharing reports.",
+    "status": "CONFIRMED_STATIC"
+  },
+  {
+    "id": "SEC-003",
+    "component": "sbom-check",
+    "severity": "LOW",
+    "confidence": "HIGH",
+    "type": "Resource exhaustion",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py#L206-L223",
+    "related": null,
+    "root_cause": "JSON input is loaded without a byte limit and recursion errors escape the handler.",
+    "precondition": "An operator or integration supplies a large or deeply nested SBOM.",
+    "impact": "Excess allocation or failure without structured error output.",
+    "remediation": "Use a bounded read and handle depth errors with structured output.",
+    "status": "CONFIRMED_STATIC"
+  }
+]

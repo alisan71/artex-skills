@@ -1,0 +1,30 @@
+{
+  "inventory_rows": 44,
+  "seed_rows": 35,
+  "accessible": 42,
+  "complete_source_reviews": 0,
+  "partial_source_reviews": 4,
+  "tree_only": 38,
+  "unavailable": 2,
+  "redirected": 2,
+  "source_blobs": 30,
+  "cataloged_components": 6,
+  "executable_components": 6,
+  "prompt_only_cataloged": 0,
+  "native_verified": 0,
+  "confirmed_adapter_count": 0,
+  "compatibility_unverified": 6,
+  "no_llm_required": 6,
+  "redistributed_files": 0,
+  "verified_redistributable_components": 0,
+  "components_with_open_findings": 2,
+  "findings_by_severity": {
+    "MEDIUM": 2,
+    "LOW": 1
+  },
+  "capability_statuses": {
+    "UNVERIFIED": 52,
+    "PARTIALLY_AVAILABLE": 12,
+    "AVAILABLE": 1
+  }
+}

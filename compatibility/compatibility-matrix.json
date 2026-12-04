@@ -1,0 +1,44 @@
+[
+  {
+    "id": "authorization-matrix",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED"
+  },
+  {
+    "id": "browser-controls",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED"
+  },
+  {
+    "id": "framework-patch-review",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED"
+  },
+  {
+    "id": "runtime-patch-review",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED"
+  },
+  {
+    "id": "secret-scanner",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED"
+  },
+  {
+    "id": "sbom-check",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED"
+  }
+]

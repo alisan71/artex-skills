@@ -1,0 +1,9 @@
+{
+  "paired_inventories": "PASS",
+  "counts": "PASS",
+  "unique_component_ids": "PASS",
+  "source_checksums": "PASS",
+  "upstream_executed": false,
+  "runtime_validated": false,
+  "published_utility_tests": "NOT_APPLICABLE"
+}

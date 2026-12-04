@@ -1,0 +1,20 @@
+{
+  "method": "Git blob equality for selected Python files across four reviewed trees. Does not establish attribution or modified-copy relationships.",
+  "groups": [
+    {
+      "blob": "8ef4dd6335f685aa96fd1b82d31d990b902c6a98",
+      "locations": [
+        {
+          "repository": "alirezarezvani/claude-skills",
+          "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+          "path": "ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+        },
+        {
+          "repository": "alirezarezvani/claude-skills",
+          "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+          "path": "ra-qm-team/skills/cra-readiness/scripts/sbom_check.py"
+        }
+      ]
+    }
+  ]
+}

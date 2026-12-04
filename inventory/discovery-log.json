@@ -1,0 +1,374 @@
+{
+  "searches": [
+    {
+      "query": "artex skill",
+      "total": 20,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "detreaba/artex-community-skills",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "transilienceai/transilience-mdr-rainer",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "blah-blah-cell/artex-nexus",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "artex131071-andrey/artex-skills",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "j5tv9nfzhn-hue/artex-skills",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "panfu/artextilestore-skill",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "rudraverma/artex-skill",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "ADENH/artex-skill",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "alisan71/artex-skills",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "pandabalckpink/new-artex-skill",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "ijlalhaider313/ARTEX",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "jonathon1113/Sec-toolbox-skill",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "rizkrisk/KSIR-ARTEX",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "EnglandLobster/artex-cli",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "Mx0FFFF/artex-for-defi",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    },
+    {
+      "query": "artex mcp",
+      "total": 28,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "BaaRai/ARTEX",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "failsafe-security/artex",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "sresarehumantoo/ARTEX-CC",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "br0ny4/artex-redev",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "KrahenbillC/SyberOffense-ARTEX-Kali-MCP",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Bulletdev/artex-middleware",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "blah-blah-cell/artex-nexus",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "pandabalckpink/dsh-artex",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "mkilijanek/artex-mcp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "rudraverma/artex-mcp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "nu11b1ade/artex-mcp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "brasalabs6/artex-mcp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "e508ea3d/artex-mcp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "anonymous99-Rise/artex-mcp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Dhl26/artex-mcp-server",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    },
+    {
+      "query": "artex extension plugin",
+      "total": 0,
+      "screening_window": 15,
+      "results": []
+    },
+    {
+      "query": "artex cybersecurity",
+      "total": 24,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "jiwoochris/artex-global",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "failsafe-security/artex",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "sresarehumantoo/ARTEX-CC",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "bdg9412/artex-ko-plus",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "willsurpass/WSARTEX",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "tracebit-com/turingpot",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "konanguyen/ARTEX",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "thomasunise/argus",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "blah-blah-cell/artex-nexus",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "Aqr325/BaiZe",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "nailooog/GUIZANG",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "artex-research/ARTEX-Research",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "cafesecurity/research",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "CipherCortex/artex-iocs",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "artex-global/artex-global",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    },
+    {
+      "query": "org:trailofbits agent skills",
+      "total": 1,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "trailofbits/calcifier",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    },
+    {
+      "query": "security agent skills",
+      "total": 3790,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "cloudflare/security-audit-skill",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "cisco-ai-defense/skill-scanner",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "affaan-m/ECC",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "NVIDIA/SkillSpector",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "snyk/agent-scan",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "BagelHole/DevOps-Security-Agent-Skills",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "LLMSecurity/awesome-agent-skills-security",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "UnitOneAI/SecuritySkills",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "mukul975/Anthropic-Cybersecurity-Skills",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "Eyadkelleh/awesome-skills-security",
+          "disposition": "IN_INVENTORY"
+        },
+        {
+          "repository": "berabuddies/Semia",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "ljagiello/ctf-skills",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "raroque/vibe-security-skill",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "0xNyk/awesome-agent-cortex",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "semgrep/skills",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    },
+    {
+      "query": "SARIF evidence normalization",
+      "total": 2,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "lucashgrifoni/Secure-SDLC-Evidence-Collector",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "SaiSamardh7/omnitest-evidence",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    },
+    {
+      "query": "OpenAPI route inventory parser",
+      "total": 0,
+      "screening_window": 15,
+      "results": []
+    },
+    {
+      "query": "HAR evidence parser",
+      "total": 0,
+      "screening_window": 15,
+      "results": []
+    },
+    {
+      "query": "security finding deduplication",
+      "total": 11,
+      "screening_window": 15,
+      "results": [
+        {
+          "repository": "Team-Algorithm/ReleaseSheild_EPAM-Project",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Su1ph3r/vinculum",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "brianluby/custos-dedup",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "sriramshiv26-prog/cyber-sierra-atlas-mvp",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Aryan9832/cloud-security-triage",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Cyberstar2/cyberstar-vulnerability-scanner",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "danogurtsov/deduplicator-merge-advanced",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "rahulreddykarne/osv-dedupe",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Thejeswar-Reddy/vuln-risk-remediation-tracker",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "Team-Algorithm/Krishna-Kr.",
+          "disposition": "DEFERRED_SCREENING"
+        },
+        {
+          "repository": "omnomkar/llm-scanner",
+          "disposition": "DEFERRED_SCREENING"
+        }
+      ]
+    }
+  ],
+  "additional_sources": [
+    "BaaRai/ARTEX repository description identifies Autumn-27/ARTEX",
+    "GitHub fork metadata identifies reckless-huang/ARTEX",
+    "trailofbits/skills is an independently accessible candidate following the seed 404",
+    "Direct project-name verification for OpenAPI and SARIF candidates"
+  ],
+  "limitation": "First-page sample of exploratory searches. Broader query results and deferred entries require screening."
+}

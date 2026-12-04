@@ -1,0 +1,521 @@
+[
+  {
+    "id": "A-01",
+    "capability": "Scope normalization",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "A-02",
+    "capability": "Authorization and policy validation",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "authorization-matrix"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
+    ]
+  },
+  {
+    "id": "A-03",
+    "capability": "Assessment planning",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "A-04",
+    "capability": "Target inventory import",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "A-05",
+    "capability": "Existing evidence import",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "authorization-matrix",
+      "browser-controls",
+      "sbom-check"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py",
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+    ]
+  },
+  {
+    "id": "A-06",
+    "capability": "Assessment state management",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-01",
+    "capability": "HTTP evidence parsing",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "browser-controls"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
+    ]
+  },
+  {
+    "id": "B-02",
+    "capability": "HAR processing",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-03",
+    "capability": "OpenAPI 3.0 parsing",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-04",
+    "capability": "OpenAPI 3.1 parsing",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-05",
+    "capability": "Swagger 2.0 parsing",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-06",
+    "capability": "Postman collection parsing",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-07",
+    "capability": "Endpoint normalization",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-08",
+    "capability": "Route inventory",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-09",
+    "capability": "Parameter inventory",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-10",
+    "capability": "Request and response schema analysis",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-11",
+    "capability": "JavaScript route extraction",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-12",
+    "capability": "API documentation processing",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "B-13",
+    "capability": "Endpoint deduplication",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "C-01",
+    "capability": "Authentication evidence analysis",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "C-02",
+    "capability": "Session lifecycle analysis",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "C-03",
+    "capability": "Cookie and token configuration review",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "C-04",
+    "capability": "Role and permission modeling",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "authorization-matrix"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
+    ]
+  },
+  {
+    "id": "C-05",
+    "capability": "Authorization matrix generation",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "C-06",
+    "capability": "Object ownership modeling",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "authorization-matrix"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
+    ]
+  },
+  {
+    "id": "C-07",
+    "capability": "Tenant isolation analysis",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "authorization-matrix"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
+    ]
+  },
+  {
+    "id": "C-08",
+    "capability": "Access-control evidence comparison",
+    "status": "AVAILABLE",
+    "components": [
+      "authorization-matrix"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
+    ]
+  },
+  {
+    "id": "D-01",
+    "capability": "Input validation review",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "D-02",
+    "capability": "Injection-related source review",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "D-03",
+    "capability": "Business logic analysis",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "D-04",
+    "capability": "Workflow consistency analysis",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "D-05",
+    "capability": "Client-side security review",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "browser-controls"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
+    ]
+  },
+  {
+    "id": "D-06",
+    "capability": "Sensitive information exposure review",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "secret-scanner"
+    ],
+    "sources": [
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py"
+    ]
+  },
+  {
+    "id": "D-07",
+    "capability": "Security configuration review",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "browser-controls",
+      "framework-patch-review",
+      "runtime-patch-review"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py",
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py"
+    ]
+  },
+  {
+    "id": "D-08",
+    "capability": "File-handling security review",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "D-09",
+    "capability": "Dependency and component security analysis",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "framework-patch-review",
+      "runtime-patch-review",
+      "sbom-check"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py",
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py",
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+    ]
+  },
+  {
+    "id": "E-01",
+    "capability": "OWASP ZAP",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-02",
+    "capability": "Burp Suite",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-03",
+    "capability": "Nuclei",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-04",
+    "capability": "ProjectDiscovery utilities",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-05",
+    "capability": "Semgrep",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-06",
+    "capability": "CodeQL",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-07",
+    "capability": "Trivy",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-08",
+    "capability": "Gitleaks",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-09",
+    "capability": "OSV-Scanner",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-10",
+    "capability": "Playwright",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-11",
+    "capability": "Browser automation tools",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-12",
+    "capability": "OpenAPI tooling",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "E-13",
+    "capability": "HTTP evidence processing tools",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "browser-controls"
+    ],
+    "sources": [
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
+    ]
+  },
+  {
+    "id": "F-01",
+    "capability": "Evidence normalization",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-02",
+    "capability": "Evidence deduplication",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-03",
+    "capability": "Finding correlation",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-04",
+    "capability": "False-positive reduction",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-05",
+    "capability": "Finding confidence scoring",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-06",
+    "capability": "Root-cause analysis",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-07",
+    "capability": "Severity assessment",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-08",
+    "capability": "CVSS support",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-09",
+    "capability": "CWE mapping",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-10",
+    "capability": "OWASP mapping",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-11",
+    "capability": "Remediation recommendations",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-12",
+    "capability": "Regression evidence",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-13",
+    "capability": "Coverage analysis",
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "sbom-check"
+    ],
+    "sources": [
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+    ]
+  },
+  {
+    "id": "F-14",
+    "capability": "Report generation",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-15",
+    "capability": "Evidence integrity",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  },
+  {
+    "id": "F-16",
+    "capability": "Reproducibility",
+    "status": "UNVERIFIED",
+    "components": [],
+    "sources": []
+  }
+]

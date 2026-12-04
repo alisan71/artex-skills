@@ -1,0 +1,272 @@
+[
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "LICENSE",
+    "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "bytes": 34523,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/LICENSE"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "agent/skill_index_test.go",
+    "blob": "bd3c17f91fb34194eb2bf9386bcf6b4140d6ac55",
+    "sha256": "666118171eadad88723ff861c4bd6f5f77e64df99be0c5de90bf95b694223140",
+    "bytes": 3379,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/agent/skill_index_test.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "mcphttp/ssrf.go",
+    "blob": "17eb267998898fd5ec6a93617f7b4e17b5977b68",
+    "sha256": "7d3d10716aaa03981c83c32f2e108e5fd003d8045e430ce6291e09fa5481cf59",
+    "bytes": 4115,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/mcphttp/ssrf.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "mcphttp/ssrf_test.go",
+    "blob": "c17beacc5e563cd8b1dafedb37416a91b5bef8fd",
+    "sha256": "226f0d2c1be6df280939c31fa179c5a7798a2862527c6fe21011a17d303aea52",
+    "bytes": 4746,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/mcphttp/ssrf_test.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "server/skill_frontmatter_test.go",
+    "blob": "a9f6a7b6d16aeba5df8f808c77e1ee85ac558b53",
+    "sha256": "d48080ff2d7e7b0da9ea1d9e9669619712567cf23deb4af77c164de65e4df48c",
+    "bytes": 2500,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/skill_frontmatter_test.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "server/skill_upload_test.go",
+    "blob": "0cfb1fc8cc68bcd0a77dfb48326474677b720860",
+    "sha256": "b282c774549adcf6bf90e479273df0ff0b3cdc0cae976187a1b3d9020266dce7",
+    "bytes": 8203,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/skill_upload_test.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "server/skill_zip.go",
+    "blob": "8a1129f3ced026a0dea23b9cb155685482ea4819",
+    "sha256": "1e8645b5c1e712d75dc99f85dc78fff1dbf8d4539b815782e9760b1961df0646",
+    "bytes": 4426,
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/skill_zip.go"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "LICENSE",
+    "blob": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
+    "sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
+    "bytes": 1072,
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/LICENSE"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering-team/skills/senior-security/scripts/secret_scanner.py",
+    "blob": "2e692ef494af51c495179916c09e330cba675d94",
+    "sha256": "066fe3d2d53e72648c113474a20cdc72c5892bbddb19139eaa03fd0d4122c1ec",
+    "bytes": 18127,
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
+    "blob": "8ef4dd6335f685aa96fd1b82d31d990b902c6a98",
+    "sha256": "5fd6f703872d967b10b863cc16cad5d4067448408227ed00497441ec23a3ad53",
+    "bytes": 11821,
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "LICENSE",
+    "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "bytes": 34523,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/LICENSE"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/authorization-matrix/SKILL.md",
+    "blob": "d8cb54b994023dedff1670c76bbfc3d5d7e1a844",
+    "sha256": "a8797da10b7570cfd1441b75d6de8018b270fb1408051654916c9868e7509ffb",
+    "bytes": 1944,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/SKILL.md"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/authorization-matrix/scripts/check.py",
+    "blob": "e72ee58cec45e80f78fc0f9e79c058cb5b8f186c",
+    "sha256": "98fc1e862685cb573edd198c22762609b5c5ec736ca20aefb53dc619ec610aa3",
+    "bytes": 4998,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/authorization-matrix/tests/test_authorization.py",
+    "blob": "35a5ffbb85069ce0ab13cee23b8ada81cf145fb9",
+    "sha256": "43c73109bf5298bb17c3df4b123368c745648a50fcb803d169c7864ab13a05d2",
+    "bytes": 3602,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/tests/test_authorization.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/browser-controls/SKILL.md",
+    "blob": "77269423e42dfd3158eb14ef5bea0cbc741ce90e",
+    "sha256": "33881d36f03da5a490fc21c33afa961de4c9234318b0f9ca4b7a10ff2bf9ef12",
+    "bytes": 2666,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/SKILL.md"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/browser-controls/scripts/check.py",
+    "blob": "adbc705365f5f26c64ea58bc38d7017ef584764b",
+    "sha256": "4851c1d0191ccb64ca4e26868685dc3b4141e343c9b9b9c7a853743705100406",
+    "bytes": 10427,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/browser-controls/tests/test_browser_controls.py",
+    "blob": "3a6869cd32f4338dedb54b2fbea9d62f98a1527a",
+    "sha256": "b957345876bae8d0277a155e1716b1df238c014447cad226a1506355c27f76fc",
+    "bytes": 6656,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/tests/test_browser_controls.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/framework-patch-review/SKILL.md",
+    "blob": "a3df1322f76e30568173f9db123a8085968b627d",
+    "sha256": "ea8e396c005f08d7f30cbaa22065aeb1a3f3c0d13256752c5d3b9f5bc54f71b1",
+    "bytes": 6235,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/SKILL.md"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/framework-patch-review/scripts/check.py",
+    "blob": "879f40e18564134d4e54f41b68f9566e245431ca",
+    "sha256": "f31feaed7240e59d08cc016f0dced512dcb1564a4cd69830aa081d1eafa744a2",
+    "bytes": 7870,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/framework-patch-review/tests/test_framework.py",
+    "blob": "d744df6e6b30fe96311245bb0319c9b2658f4509",
+    "sha256": "f33330e42a95e08f0dab71d79096e7f1943e29cb3552966adf972ed15cbdaf2b",
+    "bytes": 9297,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/tests/test_framework.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/runtime-patch-review/SKILL.md",
+    "blob": "fd0e5b0e6efa831e7a1807b24eb1f5f547a09200",
+    "sha256": "929914a10815b08e02dbd41cefd1a31aeab9c90f441cd60cee33b35b4c801a5a",
+    "bytes": 4144,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/SKILL.md"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/runtime-patch-review/scripts/check.py",
+    "blob": "d7a88672c9e8f393532cfc3335d76e6817764ffd",
+    "sha256": "e9706791df07b70ec9a752243cbde18d7f92ef1c5da87d2d76d82e36eddce45d",
+    "bytes": 6772,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "skills/runtime-patch-review/tests/test_runtime_patch.py",
+    "blob": "37f3e921f8ef17c273a057bd6d62c741dfbe8a00",
+    "sha256": "cadb7bbe37b4eaa1a53532ad35fbc4ea67949c6b22d664895b6c54240849618d",
+    "bytes": 9570,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/tests/test_runtime_patch.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "tests/test_packaging.py",
+    "blob": "697fcec8cf6cd41c88b7f836efa87a0fdc3d3843",
+    "sha256": "a523cb43e67f790e66dc579493b04d731bb0e9e7a325edfeb97d17ac5e650789",
+    "bytes": 3756,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/tests/test_packaging.py"
+  },
+  {
+    "repository": "detreaba/artex-community-skills",
+    "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+    "path": "tools/package_skills.py",
+    "blob": "49496f3c2c9c83d6982c4b5674e30685855b8280",
+    "sha256": "198b95934504906ee3da89102332c2d405b4d9ac2728b8c69a14dd40d96e3d0a",
+    "bytes": 3803,
+    "url": "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/tools/package_skills.py"
+  },
+  {
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "path": "LICENSE",
+    "blob": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "bytes": 34523,
+    "url": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/LICENSE"
+  },
+  {
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "path": "server/bundled_skills_test.go",
+    "blob": "a7537f012794ce4f1d13dc0c0671eeb2d125d976",
+    "sha256": "5a0f7f98c5ae3d2d8f98c3225df0bd9650f9bb40c86677fe2351923f01b7656b",
+    "bytes": 3023,
+    "url": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/bundled_skills_test.go"
+  },
+  {
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "path": "server/skill_zip.go",
+    "blob": "970ef0046a92b3c5ed594698221a30fcf025f4af",
+    "sha256": "70c130787619d0ca4de0c6459d9b0d9632a3cfac68ed66f3ff77946cf5209ca8",
+    "bytes": 4324,
+    "url": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/skill_zip.go"
+  },
+  {
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "path": "tools/report-eval/evaluate.py",
+    "blob": "233ff7c868528e539537c1ed52086ef194f48796",
+    "sha256": "192dfbbd6f58a6a309a141a50e8cae1a3c821f317839f024e29fc8dfb01c0a6a",
+    "bytes": 48273,
+    "url": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py"
+  },
+  {
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "path": "tools/report-eval/test_evaluate.py",
+    "blob": "e904f87088782bc171a0ce5c443b6dc60c7e263a",
+    "sha256": "f51c85e506f37f8548378d9d8c2b2772579cb1482c120e1c0215151c3d15bf48",
+    "bytes": 34819,
+    "url": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/test_evaluate.py"
+  }
+]

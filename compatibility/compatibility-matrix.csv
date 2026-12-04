@@ -1,0 +1,7 @@
+id,status,source,runtime_validated,adapter_status
+authorization-matrix,UNVERIFIED,https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py,false,UNVERIFIED
+browser-controls,UNVERIFIED,https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py,false,UNVERIFIED
+framework-patch-review,UNVERIFIED,https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py,false,UNVERIFIED
+runtime-patch-review,UNVERIFIED,https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py,false,UNVERIFIED
+secret-scanner,UNVERIFIED,https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py,false,UNVERIFIED
+sbom-check,UNVERIFIED,https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py,false,UNVERIFIED
