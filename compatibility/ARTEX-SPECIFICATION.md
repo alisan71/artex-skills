@@ -1,8 +1,11 @@
-# ARTEX implementation evidence
+# ARTEX specification evidence
 
-BaaRai describes its ARTEX repository as a community continuation. The referenced original Autumn-27/ARTEX returned HTTP 404. This is a version-specific reference implementation and authority over the wider ecosystem remains unverified.
+The pinned BaaRai/ARTEX implementation replaces its Norma module with BaaRai/Norma v0.4.13. Its source was independently resolved and pinned. The original ARTEX repository returned HTTP 404. The traced contract applies to the pinned community build. [BaaRai/ARTEX go.mod](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/go.mod#L83)
 
-- [Skill upload test](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/skill_upload_test.go#L134-L155) asserts installation of a skill document, a reference and a script from an archive.
-- [Frontmatter test](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/skill_frontmatter_test.go#L32-L74) exercises YAML scalar round trips.
-- [Skill index tests](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/agent/skill_index_test.go#L9-L85) cover a bounded index and system-context injection.
-- [MCP transport implementation](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/mcphttp/ssrf.go#L82-L123) provides evidence for outbound transport controls in this build. Runtime and deployment settings remain unverified.
+The management API registers skill management routes as authenticated. Its wrapper checks that discovered skill paths stay within their configured roots before calling the dependency loader. The upload path finds the skill directory by its SKILL.md, extracts into a temporary directory and checks path and size limits. [Routes](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/server.go#L1061-L1074) · [Path confinement](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/pathconfine.go#L222-L265) · [Upload](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/server_mgmt.go#L1576-L1725)
+
+Norma discovers immediate skill directories and standalone Markdown. It recognizes name, description, license, compatibility, usage hints and MCP metadata. Parse failure can fall back to the directory name with metadata absent. [Loader and parser](https://github.com/BaaRai/Norma/blob/ab72477cc131c52c93dc843f4513c8e280a821c8/skill/skill.go#L207-L289)
+
+The Skill tool receives a name and optional context string. It inserts the skill body as guidance, substitutes the skill-directory marker and invokes a host hook. It returns an acknowledgement without starting a companion program. The traced host restores prior skill-gated MCP visibility on session resume. [Skill tool](https://github.com/BaaRai/Norma/blob/ab72477cc131c52c93dc843f4513c8e280a821c8/skill/skill.go#L100-L160) · [MCP visibility](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/agent/deferred.go#L78-L100)
+
+Skill registration and invocation are supported by source evidence. Deployment-wide access control, per-tool approval, companion staging and runtime behavior remain open.

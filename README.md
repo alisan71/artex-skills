@@ -1,3 +1,3 @@
 # ARTEX Skills Research
 
-Status **PARTIAL**. Static research on defensive tooling and compatibility. Start with the [final assessment](reports/FINAL-ASSESSMENT.md), [inventory](inventory/repositories.csv), [component catalog](inventory/skills.csv), and [pinned provenance](evidence/SOURCE-MANIFEST.json).
+Status **PARTIAL**. Start with the [assessment](reports/FINAL-ASSESSMENT.md), [API and evidence review](reports/API-EVIDENCE-ASSESSMENT.md), [repository progress ledger](inventory/progress-ledger.json), and [pinned source manifest](evidence/SOURCE-MANIFEST.json).

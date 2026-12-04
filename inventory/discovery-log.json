@@ -370,5 +370,27 @@
     "trailofbits/skills is an independently accessible candidate following the seed 404",
     "Direct project-name verification for OpenAPI and SARIF candidates"
   ],
-  "limitation": "First-page sample of exploratory searches. Broader query results and deferred entries require screening."
+  "limitation": "First-page sample of exploratory searches. Broader query results and deferred entries require screening.",
+  "phase2": [
+    {
+      "query": "haralyzer",
+      "selected": "haralyzer/haralyzer",
+      "reason": "HAR parsing model and test tree"
+    },
+    {
+      "query": "postman collection sdk",
+      "selected": "postmanlabs/postman-collection",
+      "reason": "Collection JSON object model and nested traversal"
+    },
+    {
+      "query": "openapi endpoint inventory",
+      "outcome": "Existing oasdiff and Redocly candidates prioritized for source review"
+    },
+    {
+      "source": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/go.mod#L83",
+      "selected": "BaaRai/Norma",
+      "revision": "v0.4.13",
+      "reason": "Effective skill loader module replacement"
+    }
+  ]
 }

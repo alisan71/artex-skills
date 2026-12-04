@@ -11,7 +11,11 @@
     "precondition": "Scanner receives an input tree with a link to a readable file outside the intended scope.",
     "impact": "A local scan can read out-of-scope data.",
     "remediation": "Reject symbolic links and use root-confined, bounded opens.",
-    "status": "CONFIRMED_STATIC"
+    "status": "CONFIRMED_STATIC",
+    "resolution": "OPEN_CONFIRMED",
+    "phase2_reachability": "CLI routes existing paths to single-file scan or recursive scan. Both accept filesystem paths that can resolve through links. The directory size check does not enforce root containment.",
+    "reuse_gate": "Reject symlinks at every path component with root-relative open, bound bytes for both entry points, and test direct and tree inputs against synthetic links.",
+    "runtime_reproduced": false
   },
   {
     "id": "SEC-002",
@@ -25,7 +29,11 @@
     "precondition": "Scanner detects a credential and results are shared.",
     "impact": "Output discloses credential fragments and filesystem paths.",
     "remediation": "Omit match text and normalize paths before sharing reports.",
-    "status": "CONFIRMED_STATIC"
+    "status": "CONFIRMED_STATIC",
+    "resolution": "OPEN_CONFIRMED",
+    "phase2_reachability": "The match fragment flows from scan_file into JSON and text reporting. A caller must share report output for disclosure beyond the local process.",
+    "reuse_gate": "Emit rule ID, redacted relative location and status only. Test that no substring of the synthetic secret appears in output.",
+    "runtime_reproduced": false
   },
   {
     "id": "SEC-003",
@@ -39,6 +47,10 @@
     "precondition": "An operator or integration supplies a large or deeply nested SBOM.",
     "impact": "Excess allocation or failure without structured error output.",
     "remediation": "Use a bounded read and handle depth errors with structured output.",
-    "status": "CONFIRMED_STATIC"
+    "status": "CONFIRMED_STATIC",
+    "resolution": "OPEN_CONFIRMED",
+    "phase2_reachability": "The normal --sbom path reaches json.load directly. Input size is unrestricted, and the handler does not cover RecursionError. A trusted sample path avoids this input.",
+    "reuse_gate": "Use capped reads and explicit nesting/error limits and test malformed, deep and oversized synthetic SBOMs.",
+    "runtime_reproduced": false
   }
 ]

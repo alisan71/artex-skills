@@ -28,5 +28,40 @@
     "component": "sbom-check",
     "protocol": "local file CLI",
     "reference": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+  },
+  {
+    "component": "haralyzer",
+    "protocol": "HAR log dictionary or JSON file/bytes",
+    "reference": "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"
+  },
+  {
+    "component": "postman-collection",
+    "protocol": "Collection definition object with nested items, optional variables and auth",
+    "reference": "https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js"
+  },
+  {
+    "component": "oasdiff-flatten",
+    "protocol": "OpenAPI description from file, URL, Git ref or stdin",
+    "reference": "https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go"
+  },
+  {
+    "component": "redocly-stats",
+    "protocol": "API definition and CLI configuration",
+    "reference": "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
+  },
+  {
+    "component": "sarif-helpers",
+    "protocol": "SARIF 2.1.0 JSON supplied as local file or dictionary",
+    "reference": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
+  },
+  {
+    "component": "semgrep-sarif-merge",
+    "protocol": "Directory of SARIF files and optional scan ledger/filter data",
+    "reference": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py"
+  },
+  {
+    "component": "sarif-object-model",
+    "protocol": "SARIF object fields including version and runs",
+    "reference": "https://github.com/microsoft/sarif-python-om/blob/f99b8edb126e2a4ad8a61ffee63113887a6af035/sarif_om/_sarif_log.py"
   }
 ]

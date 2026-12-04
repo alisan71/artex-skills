@@ -1,0 +1,15 @@
+{
+  "authorization-matrix": "Companion SKILL.md frontmatter matches the traced loader. Separate execution needs a bounded evidence bridge because the reviewed runner request lacks stdin.",
+  "browser-controls": "Companion SKILL.md frontmatter matches the traced loader. Separate execution needs a bounded evidence bridge because the reviewed runner request lacks stdin.",
+  "framework-patch-review": "Companion SKILL.md frontmatter matches the traced loader. Separate execution needs a bounded evidence bridge because the reviewed runner request lacks stdin.",
+  "runtime-patch-review": "Companion SKILL.md frontmatter matches the traced loader. Separate execution needs a bounded evidence bridge because the reviewed runner request lacks stdin.",
+  "secret-scanner": "No ARTEX registration contract shown for the standalone CLI. Add a bounded, redacted artifact interface only after remediation.",
+  "sbom-check": "No ARTEX registration contract shown for the standalone CLI. Add a bounded, redacted artifact interface only after remediation.",
+  "haralyzer": "Use a separate offline evidence adapter with validated, confined input and redacted structured output.",
+  "postman-collection": "Use a separate offline evidence adapter with validated, confined input and redacted structured output.",
+  "oasdiff-flatten": "Use a separate offline evidence adapter with validated, confined input and redacted structured output.",
+  "redocly-stats": "Use a separate offline evidence adapter with validated, confined input and redacted structured output.",
+  "sarif-helpers": "Use a separate offline evidence adapter with validated, confined input and redacted structured output.",
+  "semgrep-sarif-merge": "Use a separate offline evidence adapter with validated, confined input and redacted structured output.",
+  "sarif-object-model": "Reference model. Parser and ARTEX entry point remain unverified."
+}

@@ -1,3 +1,3 @@
 # Repository assessment
 
-[Repository inventory](../inventory/repositories.csv) contains 35 seeds and nine follow-up candidates. Two seed paths redirect. The Trail of Bits seed returned HTTP 404 and trailofbits/skills resolves independently. Fork and mirror fields describe GitHub metadata. Unregistered derivative relationships and stale-project dispositions need deeper inspection.
+Phase 2 reconciles the original 44 records and adds Haralyzer, Postman Collection SDK and the exact Norma dependency used by the reviewed ARTEX build. The [progress ledger](../inventory/progress-ledger.json) records reasons, reviewed file paths and remaining work for all 47 repositories. HTTP 404 remains a source access blocker for the original ARTEX and Trail of Bits seed paths.

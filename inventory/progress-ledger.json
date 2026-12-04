@@ -1,0 +1,533 @@
+{
+  "baseline": "ce0f722ee644ad903c5be6e71fbf363e9e7eaec4",
+  "validation": "Committed baseline reconciled with repository, skill, manifest, compatibility and findings inventories.",
+  "rows": [
+    {
+      "repository": "wpsec/ARTEX-Pro",
+      "pinned_sha": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+      "inspection": "PARTIAL",
+      "reason": "Selected upload and report evaluator evidence from baseline",
+      "evidence_paths": [
+        "LICENSE",
+        "server/bundled_skills_test.go",
+        "server/skill_zip.go",
+        "tools/report-eval/evaluate.py",
+        "tools/report-eval/test_evaluate.py"
+      ],
+      "remaining_work": "Compare relevant defensive format handling with pinned community implementation.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "chu0119/Pojun",
+      "pinned_sha": "31a334561e64c73d69ca78f7417ec17f15c7882f",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "chu0119/pojun-skill",
+      "pinned_sha": "ecc5dad9f036d3ac19382883459f1ad63c9ae275",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "ADENH/artex-skill",
+      "pinned_sha": "b82e18f4e59e916702a14255586f76d78b6516f6",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "EnglandLobster/artex-cli",
+      "pinned_sha": "832a1113678a7e8b5542f1b8a3c899bd31eb9113",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "detreaba/artex-community-skills",
+      "pinned_sha": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+      "inspection": "PARTIAL",
+      "reason": "Four offline checker contracts, packaging and test evidence from baseline",
+      "evidence_paths": [
+        "LICENSE",
+        "skills/authorization-matrix/SKILL.md",
+        "skills/authorization-matrix/scripts/check.py",
+        "skills/authorization-matrix/tests/test_authorization.py",
+        "skills/browser-controls/SKILL.md",
+        "skills/browser-controls/scripts/check.py",
+        "skills/browser-controls/tests/test_browser_controls.py",
+        "skills/framework-patch-review/SKILL.md",
+        "skills/framework-patch-review/scripts/check.py",
+        "skills/framework-patch-review/tests/test_framework.py",
+        "skills/runtime-patch-review/SKILL.md",
+        "skills/runtime-patch-review/scripts/check.py",
+        "skills/runtime-patch-review/tests/test_runtime_patch.py",
+        "tests/test_packaging.py",
+        "tools/package_skills.py"
+      ],
+      "remaining_work": "Inspect remaining defensive components, package integrity and reviewed profiles against vendor sources.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "blah-blah-cell/artex-nexus",
+      "pinned_sha": "29e79568cd852be7e15fa5b44a929b187bb48ad3",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "BaaRai/ARTEX",
+      "pinned_sha": "0c818cad9d1814454114454a7bafb90535301d85",
+      "inspection": "PARTIAL",
+      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation",
+      "evidence_paths": [
+        "LICENSE",
+        "agent/skill_index_test.go",
+        "mcphttp/ssrf.go",
+        "mcphttp/ssrf_test.go",
+        "server/skill_frontmatter_test.go",
+        "server/skill_upload_test.go",
+        "server/skill_zip.go",
+        "agent/deferred.go",
+        "agent/sandbox.go",
+        "go.mod",
+        "sandbox/policy.go",
+        "sandbox/runner.go",
+        "sandbox/types.go",
+        "sandbox/validate.go",
+        "server/pathconfine.go",
+        "server/server.go",
+        "server/server_mgmt.go"
+      ],
+      "remaining_work": "Trace host tool wiring, companion-file staging, backends and deployment permissions for the selected build.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "TATHPE/ARTEX-Endfield",
+      "pinned_sha": "0f8cdcdee80550881c8940c5c8a4747b84852650",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "azrielnan/artex-ko-main",
+      "pinned_sha": "cee8a909fad7d23f997c4accdb6106d59365e1dd",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "skilfoy/ARTEX-English",
+      "pinned_sha": "8836884c74b03945f78cf0d46fa9b6772591a926",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "hmruu/ARTEX-Magisk",
+      "pinned_sha": "c8187084c74bbe0b53be439d84af6fee85071f24",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "EvilFreelancer/secas",
+      "pinned_sha": "e2172a0d1aa0e20ef83f5694febc66145cdbc338",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "trilwu/secskills",
+      "pinned_sha": "ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "hardw00t/ai-security-arsenal",
+      "pinned_sha": "a1a68f7010a9c97b22336dcbcfde539c492a7109",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "0xAnalyst/hermes-cyber-skills",
+      "pinned_sha": "44b0745facf95d6d1cb89a42e97f263fbc316adc",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "Njones17/AI-agent-master-cyber-skills-list",
+      "pinned_sha": "e3fd80168f9f5c7ddd8d74bf81d803d001abda8a",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "mukul975/Anthropic-Cybersecurity-Skills",
+      "pinned_sha": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "0x-Professor/Agent-Skills-Hub",
+      "pinned_sha": "837d16fafb88e161142d02928387cb7f9057b842",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "timsonner/agent-skills",
+      "pinned_sha": "2e67989ab64a08b97a81e1e55488a9f31d4fba4e",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "alirezarezvani/claude-skills",
+      "pinned_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "inspection": "PARTIAL",
+      "reason": "Secret scanner and SBOM checker with existing findings revalidated",
+      "evidence_paths": [
+        "LICENSE",
+        "engineering-team/skills/senior-security/scripts/secret_scanner.py",
+        "ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+      ],
+      "remaining_work": "Inspect additional relevant defensive skills and check file-level provenance and license exceptions.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "superagent-ai/skills",
+      "pinned_sha": "0da315b873ed141025fa601ed6e0ebe0c878d5af",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "transilienceai/communitytools",
+      "pinned_sha": "95fdc128af4ca1ae16b3226f9430f1bad97b0656",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "Masriyan/Claude-Code-CyberSecurity-Skill",
+      "pinned_sha": "47f4cbb03eb3fdd4142a4b9b67e77f90c6df985c02160c15b971297c978e44f1",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "pitimon/claude-cybersecurity-skill",
+      "pinned_sha": "3d0aaa981039c3612ea63f82ead0fca488181ee3",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "briiirussell/cybersecurity-skills",
+      "pinned_sha": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "AgriciDaniel/pya",
+      "pinned_sha": "416c17fa09a234a1a34709d31b335d30196b9899",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "SnailSploit/Claude-Red",
+      "pinned_sha": "6196ba7464662de34e8744d359f175d1a7bca530",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "Eyadkelleh/awesome-skills-security",
+      "pinned_sha": "ae26985eb60c2b9e1f1b95f7af0e5c438ff85e6d",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "0xSteph/pentest-ai-agents",
+      "pinned_sha": "e5d7aa02c4c0c29a90e4789034b45e0cb7488e89",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "blacklanternsecurity/red-run",
+      "pinned_sha": "f5c070ccd4f5b1ce055f8e7ce93af8cc85b9f932",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "frendysanusi/agent-pentest-skills",
+      "pinned_sha": "fb9aaaa0c7316fdbb5b2635f70b38edb742e6324",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "Stickman230/claude-pentest",
+      "pinned_sha": "0987f0355d1b9916c1f69ee007d75c6e3c64c625",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "narlyseorg/superhackers",
+      "pinned_sha": "5757f243c805ff84bbe45769e51584984e82e710",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "trailofbits/claude-skills",
+      "pinned_sha": null,
+      "inspection": "BLOCKED",
+      "reason": "GitHub returned HTTP 404",
+      "evidence_paths": [],
+      "remaining_work": "Resolve canonical identity or obtain readable source and then pin a revision.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "Autumn-27/ARTEX",
+      "pinned_sha": null,
+      "inspection": "BLOCKED",
+      "reason": "GitHub returned HTTP 404",
+      "evidence_paths": [],
+      "remaining_work": "Resolve canonical identity or obtain readable source and then pin a revision.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "reckless-huang/ARTEX",
+      "pinned_sha": "2c3ca4b194bfc3aa343588a0439b40ff3b362b13",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "trailofbits/skills",
+      "pinned_sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "inspection": "PARTIAL",
+      "reason": "SARIF helper and Semgrep SARIF merger with test source",
+      "evidence_paths": [
+        "LICENSE",
+        "plugins/static-analysis/skills/sarif-parsing/SKILL.md",
+        "plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
+        "plugins/static-analysis/skills/sarif-parsing/resources/test_sarif_helpers.py",
+        "plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py",
+        "plugins/static-analysis/skills/semgrep/scripts/test_merge_sarif.py"
+      ],
+      "remaining_work": "Inspect other defensive plugins and their upstream dependencies and licenses.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "cisco-ai-defense/skill-scanner",
+      "pinned_sha": "88da640e39d8620b49b31c36e2e45ad3ad8e9d08",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "NVIDIA/SkillSpector",
+      "pinned_sha": "9af01233e8f77a83c230829787e243e56d5c24e7",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "cloudflare/security-audit-skill",
+      "pinned_sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "inspection": "TREE_ONLY",
+      "reason": "Metadata and tree only",
+      "evidence_paths": [],
+      "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "microsoft/sarif-python-om",
+      "pinned_sha": "f99b8edb126e2a4ad8a61ffee63113887a6af035",
+      "inspection": "PARTIAL",
+      "reason": "SARIF log/result models and package manifest",
+      "evidence_paths": [
+        "LICENSE",
+        "sarif_om/_result.py",
+        "sarif_om/_sarif_log.py",
+        "setup.py"
+      ],
+      "remaining_work": "Determine serialization and validation support across package modules.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "oasdiff/oasdiff",
+      "pinned_sha": "4f4be2455f22b81560263486f1686ee7b0b0b620",
+      "inspection": "PARTIAL",
+      "reason": "Flatten command, flags, diff entry point, loader and ref policy",
+      "evidence_paths": [
+        "LICENSE",
+        "go.mod",
+        "internal/diff.go",
+        "internal/flags.go",
+        "internal/flatten.go",
+        "internal/summary.go",
+        "load/load.go",
+        "load/ref_policy.go",
+        "load/source.go"
+      ],
+      "remaining_work": "Trace reference propagation through all modes, formatter options and Go dependencies.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "Redocly/redocly-cli",
+      "pinned_sha": "bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1",
+      "inspection": "PARTIAL",
+      "reason": "Stats command and visitor, JSON formatter and reference resolver",
+      "evidence_paths": [
+        "LICENSE.md",
+        "packages/cli/src/commands/stats/index.ts",
+        "packages/cli/src/commands/stats/print-stats/json.ts",
+        "packages/cli/src/commands/stats/visitor-and-accumulator-resolver.ts",
+        "packages/core/src/resolve.ts",
+        "packages/core/src/rules/other/stats.ts"
+      ],
+      "remaining_work": "Trace configuration and plug-in loading, network isolation and safe document walk.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "BaaRai/Norma",
+      "pinned_sha": "ab72477cc131c52c93dc843f4513c8e280a821c8",
+      "inspection": "PARTIAL",
+      "reason": "v0.4.13 registry discovery, metadata parsing and Skill tool contract",
+      "evidence_paths": [
+        "LICENSE",
+        "go.mod",
+        "skill/mcps_test.go",
+        "skill/skill.go",
+        "skill/skill_test.go"
+      ],
+      "remaining_work": "Trace dependent artifact and permission plumbing only where relevant to ARTEX.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "haralyzer/haralyzer",
+      "pinned_sha": "29ffe0d2e26dc97b2adaa329328beb228ba8c356",
+      "inspection": "PARTIAL",
+      "reason": "HAR parser, HTTP object models, packaging and selected tests",
+      "evidence_paths": [
+        "LICENSE.txt",
+        "haralyzer/__init__.py",
+        "haralyzer/assets.py",
+        "haralyzer/errors.py",
+        "haralyzer/http.py",
+        "haralyzer/mixins.py",
+        "haralyzer/multihar.py",
+        "setup.py",
+        "tests/test_entry.py",
+        "tests/test_multi_parser.py",
+        "tests/test_page.py",
+        "tests/test_parser.py"
+      ],
+      "remaining_work": "Audit all parser branches, dependency pins, malformed input behavior and resource boundaries.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    },
+    {
+      "repository": "postmanlabs/postman-collection",
+      "pinned_sha": "42072b6c56ea9dc1c13406e974673151e8daa0b5",
+      "inspection": "PARTIAL",
+      "reason": "Collection traversal, request and URL models and package manifest",
+      "evidence_paths": [
+        "LICENSE.md",
+        "index.js",
+        "lib/collection/collection.js",
+        "lib/collection/header.js",
+        "lib/collection/item-group.js",
+        "lib/collection/item.js",
+        "lib/collection/query-param.js",
+        "lib/collection/request.js",
+        "lib/collection/url.js",
+        "lib/collection/variable.js",
+        "package.json"
+      ],
+      "remaining_work": "Trace schema validation and serialization dependencies, plus safe artifact projection.",
+      "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
+    }
+  ]
+}

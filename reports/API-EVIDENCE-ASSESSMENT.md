@@ -1,0 +1,18 @@
+# API and evidence source assessment
+
+The candidates below were reviewed from pinned source. Deterministic describes their local transformations for the same ordered input and configuration. No implementation or upstream tests were executed.
+
+| Capability | Strongest reviewed candidate | Contract and reuse boundary |
+|---|---|---|
+| HAR and saved authenticated requests | [Haralyzer](https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py) | Accepts a HAR log object or JSON file. Exposes request and response objects. Project method, route, parameter names and status only. Credentials, cookie values, URLs with userinfo, and bodies need redaction before the LLM boundary. Collection replay is unnecessary. |
+| OpenAPI and Swagger | [Redocly stats](https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts) | Its visitor selects Swagger 2.0 and OpenAPI 3.0/3.1 variants and returns aggregate metrics. Parameter totals are distinct names, so an operation-level visitor is still needed. Disable network and untrusted config or plugin loading. |
+| OpenAPI document shaping | [oasdiff flatten](https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go) | Accepts a path, URL, revision or stdin and emits a flattened spec. It does not emit one operation record per endpoint. External references default to enabled. Use a confined self-contained file and block egress. |
+| Postman | [Postman Collection SDK](https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js) | Accepts a JSON definition object. Recursively enumerates nested request items and represents paths, query entries, variables and auth metadata. Extract declared requests without invoking lifecycle scripts or resolving live credential values. |
+| API endpoint normalization | No end-to-end candidate established | Preserve declared and observed paths separately. A projection must define stable server, method and route identity and handle variable paths without guessing. |
+| Parameter inventory | Postman SDK and Redocly visitor | Both expose useful inputs. A common output needs operation identity, parameter location, name, required status and provenance. |
+| Authorization matrix | [authorization-matrix](https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py) | Compares supplied expectations and saved CI evidence by case and deployment. Policy generation and complete role/tenant/ownership enumeration remain unverified. |
+| SARIF import and reporting | [Trail of Bits SARIF helpers](https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py) | Reads SARIF JSON and maps results to finding records, summary and CSV rows. Bound input and redact messages and filesystem paths. Preserve raw record references locally. |
+| Finding deduplication | Trail of Bits generic helper | Uses existing fingerprints or computes fallbacks. Define producer/run namespace before comparing. The Semgrep-specific merge uses rule, URI and start line and is unsuitable as a universal identity. |
+| Coverage | Redocly stats and existing SBOM checker | Stats measure document coverage; the SBOM tool measures identifier coverage. Neither demonstrates that assessment cases were executed. |
+
+The Microsoft SARIF package supplies object classes. It remains a reference candidate for schema shape. The reviewed source did not establish a JSON importer or a complete semantic validator.

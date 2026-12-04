@@ -1,9 +1,13 @@
 {
+  "baseline_reconciled": "PASS",
   "paired_inventories": "PASS",
-  "counts": "PASS",
-  "unique_component_ids": "PASS",
+  "summary_counts": "PASS",
+  "ledger_consistency": "PASS",
+  "component_identity": "PASS",
   "source_checksums": "PASS",
+  "local_report_links": "PASS",
+  "publication_file_types_and_secret_pattern_screen": "PASS",
+  "runtime_tested": false,
   "upstream_executed": false,
-  "runtime_validated": false,
-  "published_utility_tests": "NOT_APPLICABLE"
+  "published_research_utility_tests": "NOT_APPLICABLE"
 }

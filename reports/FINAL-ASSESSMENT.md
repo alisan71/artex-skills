@@ -1,31 +1,25 @@
 # Final assessment
 
-**PARTIAL**. This checkpoint verifies seed access, pins available trees, and records source-based findings on selected defensive components.
+**PARTIAL**. Baseline `ce0f722ee644ad903c5be6e71fbf363e9e7eaec4` reconciled with its committed inventories.
 
 | Metric | Count |
 |---|---:|
-| Inventory rows | 44 |
-| Seed rows | 35 |
-| Accessible | 42 |
-| Complete source reviews | 0 |
-| Partial source reviews | 4 |
-| Tree only | 38 |
-| Unavailable | 2 |
-| Redirected | 2 |
-| Source blobs | 30 |
-| Cataloged components | 6 |
-| Executable components | 6 |
-| Prompt only cataloged | 0 |
-| Native verified | 0 |
-| Confirmed adapter count | 0 |
-| Compatibility unverified | 6 |
-| No llm required | 6 |
-| Redistributed files | 0 |
-| Verified redistributable components | 0 |
-| Components with open findings | 2 |
+| Repository records / accessible | 47 / 45 |
+| Complete / partial / tree-only / blocked | 0 / 11 / 34 / 2 |
+| Pinned source blobs | 93 |
+| Unique reviewed components | 13 |
+| Native runtime integrations | 0 |
+| Partially compatible skill packages | 4 |
+| Open findings, medium / low | 2 / 1 |
+| Redistributed source files | 0 |
 
-The three open findings are two medium and one low. The completeness of unrelated and duplicate classifications, the corpus-wide prompt-only total, and legal clearance remain unknown. See [statistics](statistics.json) for count scope, [reuse recommendations](REUSE-RECOMMENDATIONS.md), and [development gaps](../capabilities/GAP-ANALYSIS.md).
+The [source assessment](API-EVIDENCE-ASSESSMENT.md) records confirmed contracts. Recommendations are source-supported inferences for a confined offline environment. Runtime deployment behavior, corpus-wide review completeness and final redistribution clearance remain unverified.
 
-Gates 1, 4 and 5 are partial. Gate 2 is supported for the selected pinned blobs. Gate 3 has zero redistributed source files. Gate 6 is checked for published paired inventories. Gate 7 has no published research utility. Gate 8 covers the authored checkpoint. Gate 9 requires independent verification of the remote ref and files. Full source inspection, exhaustive discovery, license clearance, runtime validation and weighted scoring remain open. Operational exploit and autonomous offensive workflow assessment is outside this checkpoint.
+- Discovery is partial. Two historical source URLs remain HTTP 404.
+- Provenance and inventory consistency pass for reviewed evidence. All compared source blobs are pinned and checksummed.
+- License and security gates remain open for release and reuse. No third-party source is included.
+- ARTEX compatibility is source-verified for the traced loader and partially assessed for candidate components. Runtime checks remain open.
+- Research-utility test gate is not applicable to this checkpoint. No research utility is shipped.
+- Publication safety checks cover the authored changes. Publication verification is performed independently against the remote commit.
 
-Resume from the committed source manifest and discovery log. Inspect the deferred defensive candidates first, then trace ARTEX loader and launcher behavior and revalidate the remaining gates.
+Use the [ledger](../inventory/progress-ledger.json) to resume relevant source reviews. See [development priorities](DEVELOPMENT-ROADMAP.md) and [detailed statistics](statistics.json).

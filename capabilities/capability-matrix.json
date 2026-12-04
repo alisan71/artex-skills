@@ -38,12 +38,16 @@
     "components": [
       "authorization-matrix",
       "browser-controls",
-      "sbom-check"
+      "sbom-check",
+      "haralyzer",
+      "sarif-helpers"
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py",
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
-      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
+      "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py",
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
     ]
   },
   {
@@ -58,46 +62,70 @@
     "capability": "HTTP evidence parsing",
     "status": "PARTIALLY_AVAILABLE",
     "components": [
-      "browser-controls"
+      "browser-controls",
+      "haralyzer"
     ],
     "sources": [
-      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
+      "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
+      "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"
     ]
   },
   {
     "id": "B-02",
     "capability": "HAR processing",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "AVAILABLE_WITH_ADAPTER",
+    "components": [
+      "haralyzer"
+    ],
+    "sources": [
+      "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"
+    ]
   },
   {
     "id": "B-03",
     "capability": "OpenAPI 3.0 parsing",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "redocly-stats",
+      "oasdiff-flatten"
+    ],
+    "sources": [
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
+      "https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go"
+    ]
   },
   {
     "id": "B-04",
     "capability": "OpenAPI 3.1 parsing",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "redocly-stats"
+    ],
+    "sources": [
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
+    ]
   },
   {
     "id": "B-05",
     "capability": "Swagger 2.0 parsing",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "redocly-stats"
+    ],
+    "sources": [
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
+    ]
   },
   {
     "id": "B-06",
     "capability": "Postman collection parsing",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "AVAILABLE_WITH_ADAPTER",
+    "components": [
+      "postman-collection"
+    ],
+    "sources": [
+      "https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js"
+    ]
   },
   {
     "id": "B-07",
@@ -116,9 +144,15 @@
   {
     "id": "B-09",
     "capability": "Parameter inventory",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "postman-collection",
+      "redocly-stats"
+    ],
+    "sources": [
+      "https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js",
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
+    ]
   },
   {
     "id": "B-10",
@@ -387,9 +421,15 @@
   {
     "id": "E-12",
     "capability": "OpenAPI tooling",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "AVAILABLE_WITH_ADAPTER",
+    "components": [
+      "redocly-stats",
+      "oasdiff-flatten"
+    ],
+    "sources": [
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
+      "https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go"
+    ]
   },
   {
     "id": "E-13",
@@ -405,23 +445,37 @@
   {
     "id": "F-01",
     "capability": "Evidence normalization",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "sarif-helpers"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
+    ]
   },
   {
     "id": "F-02",
     "capability": "Evidence deduplication",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "sarif-helpers",
+      "semgrep-sarif-merge"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py"
+    ]
   },
   {
     "id": "F-03",
     "capability": "Finding correlation",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "sarif-helpers"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
+    ]
   },
   {
     "id": "F-04",
@@ -491,18 +545,26 @@
     "capability": "Coverage analysis",
     "status": "PARTIALLY_AVAILABLE",
     "components": [
-      "sbom-check"
+      "sbom-check",
+      "redocly-stats"
     ],
     "sources": [
-      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
     ]
   },
   {
     "id": "F-14",
     "capability": "Report generation",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "sarif-helpers",
+      "redocly-stats"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
+    ]
   },
   {
     "id": "F-15",

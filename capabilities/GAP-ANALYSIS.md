@@ -1,7 +1,7 @@
-# Development gap analysis
+# Development gaps
 
-1. **Saved HTTP evidence intake**. The browser checker consumes one decoded response. Evaluate a deterministic importer for user-supplied HAR with redacted headers, bounded parsing, stable endpoint keys and evidence references. Complexity medium. ARTEX launcher and artifact contract pending.
-2. **API route inventory**. Evaluate pinned oasdiff and Redocly implementations before proposing code. Required output is a normalized operation and parameter catalog from user-supplied OpenAPI or Swagger files. Gate external reference resolution and file access. Complexity pending source review.
-3. **Finding normalization**. Evaluate the discovered SARIF model before committing to a common format. Required output is compact structured findings with stable identities and original evidence references. Deterministic processing is feasible. Complexity medium pending tool-format review.
+1. **Endpoint projection.** Compare the reviewed Redocly, Haralyzer and Postman object models on synthetic fixtures. Build only the shared projection if needed. Emit stable, redacted operation and parameter records with source pointers.
+2. **Execution handoff.** Confirm companion staging and artifact location for the selected ARTEX build. Validate a confined file-to-stdin bridge for the four checkers using synthetic data.
+3. **Finding identity.** Validate existing SARIF helpers against multiple producers before adding a narrow namespaced identity rule. Preserve unmatched results and source locations.
 
-These are evidence gaps. Ecosystem-wide absence has not been established.
+The remaining gaps concern verified integration and evidence coverage. No ecosystem-wide absence has been established.

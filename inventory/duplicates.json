@@ -16,5 +16,15 @@
         }
       ]
     }
+  ],
+  "phase2_selected_source_exact_groups": [],
+  "phase2_equivalence_decisions": [
+    {
+      "ids": [
+        "sarif-helpers",
+        "semgrep-sarif-merge"
+      ],
+      "decision": "Distinct implementations and equivalence rules. Keep both in the inventory. Recommend only the generic helper for the general import path."
+    }
   ]
 }

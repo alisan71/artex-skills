@@ -1,6 +1,6 @@
 # Development roadmap
 
-1. Confirm the selected ARTEX runtime contract from pinned implementation.
-2. Validate the four offline candidates with synthetic fixtures under confined execution in a later authorized validation campaign.
-3. Inspect HAR, OpenAPI and SARIF reuse candidates and close format gaps only after comparing existing implementations.
-4. Complete legal review and weighted component scoring before snapshot redistribution.
+1. Confirm confined ARTEX artifact staging before a runtime integration.
+2. Evaluate offline Haralyzer, Postman SDK and Redocly adapters against the same synthetic endpoint cases.
+3. Reuse the SARIF helper for import after setting input boundaries and fingerprint namespace rules.
+4. Recheck the three remediation gates before accepting the secret or SBOM utilities.

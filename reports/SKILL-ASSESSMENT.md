@@ -1,3 +1,3 @@
-# Skill assessment
+# Reviewed skill and component assessment
 
-[Catalog](../inventory/skills.csv) covers six source-reviewed defensive utilities, including four SKILL.md companions. Tree-level SKILL.md totals count paths and can include repeated definitions. The catalog excludes unscreened paths from unique-component totals.
+The [catalog](../inventory/skills.csv) contains 13 unique reviewed implementations and models. It preserves the six baseline components and adds seven source-reviewed candidates. The two SARIF utilities use distinct identity rules. The [duplicate inventory](../inventory/duplicates.json) records exact blob matches separately. Tree-level SKILL.md counts still describe paths, and corpus-wide uniqueness remains unverified.
