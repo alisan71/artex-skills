@@ -91,7 +91,7 @@
       "repository": "BaaRai/ARTEX",
       "pinned_sha": "0c818cad9d1814454114454a7bafb90535301d85",
       "inspection": "PARTIAL",
-      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client.",
+      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client. Five pinned runner tests and one evidence bridge test passed with test backends.",
       "evidence_paths": [
         "LICENSE",
         "agent/skill_index_test.go",
@@ -113,7 +113,7 @@
         "sandbox/client.go",
         "sandbox/docker.go"
       ],
-      "remaining_work": "Trace Kubernetes staging, panel-side artifact authorization and end-to-end capture; validate selected backend in isolated ARTEX deployment.",
+      "remaining_work": "Launch an isolated real backend task and validate authorized staging, mount isolation, capture and cleanup.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
     {
@@ -477,7 +477,7 @@
       "repository": "BaaRai/Norma",
       "pinned_sha": "ab72477cc131c52c93dc843f4513c8e280a821c8",
       "inspection": "PARTIAL",
-      "reason": "v0.4.13 registry discovery, metadata parsing and Skill tool contract",
+      "reason": "v0.4.13 registry discovery, metadata parsing and Skill tool contract Three pinned loader and activation tests passed.",
       "evidence_paths": [
         "LICENSE",
         "go.mod",
@@ -492,7 +492,7 @@
       "repository": "haralyzer/haralyzer",
       "pinned_sha": "29ffe0d2e26dc97b2adaa329328beb228ba8c356",
       "inspection": "PARTIAL",
-      "reason": "HAR parser, HTTP object models, packaging and selected tests; one pinned entry point exercised with synthetic offline fixtures.",
+      "reason": "HAR parser, HTTP object models, packaging and selected tests; one pinned entry point exercised with synthetic offline fixtures. Deterministic HAR-to-projection flow passed in offline Docker and through the runner test bridge.",
       "evidence_paths": [
         "LICENSE.txt",
         "haralyzer/__init__.py",
@@ -532,5 +532,6 @@
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     }
   ],
-  "phase3_baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b"
+  "phase3_baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b",
+  "phase4_baseline": "f25ede162cacd4565717e8e6acbd295446c24939"
 }

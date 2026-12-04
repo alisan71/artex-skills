@@ -31,5 +31,8 @@
   "blocked": 2,
   "static_format_matches": 4,
   "standalone_fixture_validated": 3,
-  "local_projection_regression_passed": 8
+  "local_projection_regression_passed": 8,
+  "phase4_python_passed": 17,
+  "phase4_pinned_go_passed": 9,
+  "phase4_end_to_end_har_pipelines": 1
 }

@@ -3,9 +3,12 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import secrets
 import sys
 import tempfile
 import unittest
+
+SENTINEL = secrets.token_hex(24)
 
 SCRIPT = Path(__file__).resolve().parents[1] / "tools/evidence/project.py"
 
@@ -15,8 +18,8 @@ def record(**changes):
                 method="GET", scheme="https", host="api.example.invalid", base_path="/v1",
                 path="/widgets/{id}", operation="widgets", tenant="tenant-a",
                 api_version="v1", authentication="authenticated", response_status=200,
-                parameters=[{"location": "query", "name": "q", "value": "DUMMY_FIXTURE_TOKEN"}],
-                authorization="Bearer DUMMY_FIXTURE_TOKEN") | changes
+                parameters=[{"location": "query", "name": "q", "value": SENTINEL}],
+                authorization=f"Bearer {SENTINEL}") | changes
 
 
 def invoke(raw):
@@ -32,7 +35,7 @@ class ProjectionTests(unittest.TestCase):
     def test_drop_raw_values(self):
         result = run_rows(record())
         self.assertEqual(0, result.returncode)
-        self.assertNotIn(b"DUMMY_FIXTURE_TOKEN", result.stdout)
+        self.assertNotIn(SENTINEL.encode(), result.stdout)
         self.assertEqual("1.0", json.loads(result.stdout)["schema_version"])
 
     def test_dedupe_and_order(self):
@@ -93,11 +96,11 @@ class ProjectionTests(unittest.TestCase):
     def test_finding_identity_is_producer_scoped(self):
         a = dict(kind="finding", producer="scanner-a", source="fixture", record_index=1,
                  namespace="project", rule="R1", occurrence="stable-1", level="warning",
-                 message="DUMMY_FIXTURE_TOKEN")
+                 message=SENTINEL)
         b = copy.copy(a) | {"producer": "scanner-b"}
         result = run_rows(a, b)
         self.assertEqual(0, result.returncode)
-        self.assertNotIn(b"DUMMY_FIXTURE_TOKEN", result.stdout)
+        self.assertNotIn(SENTINEL.encode(), result.stdout)
         rows = json.loads(result.stdout)["records"]
         self.assertEqual(2, len({row["value"]["id"] for row in rows}))
 

@@ -1,11 +1,10 @@
 {
   "baseline_reconciled": "PASS",
-  "paired_inventories": "PASS",
+  "inventory_consistency": "PASS",
   "source_hashes": "PASS",
-  "report_counts": "PASS",
   "local_links": "PASS",
-  "publication_screen": "PASS",
-  "local_regression_passed": 8,
-  "upstream_fixture_validated": 3,
-  "runtime_validated": false
+  "public_content_screen": "PASS",
+  "python_passed": 17,
+  "pinned_go_passed": 9,
+  "full_native_runtime_verified": false
 }

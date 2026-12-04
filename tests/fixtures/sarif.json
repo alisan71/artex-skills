@@ -1,1 +1,1 @@
-{"version":"2.1.0","runs":[{"tool":{"driver":{"name":"synthetic"}},"results":[{"ruleId":"EX001","level":"warning","message":{"text":"DUMMY_FIXTURE_TOKEN"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"fixture.txt"},"region":{"startLine":4}}}]}]}]}
+{"version":"2.1.0","runs":[{"tool":{"driver":{"name":"synthetic"}},"results":[{"ruleId":"EX001","level":"warning","message":{"text":""},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"fixture.txt"},"region":{"startLine":4}}}]}]}]}

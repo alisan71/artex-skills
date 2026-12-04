@@ -15,7 +15,9 @@
     "resolution": "OPEN_CONFIRMED",
     "phase2_reachability": "CLI routes existing paths to single-file scan or recursive scan. Both accept filesystem paths that can resolve through links. The directory size check does not enforce root containment.",
     "reuse_gate": "Reject symlinks at every path component with root-relative open, bound bytes for both entry points, and test direct and tree inputs against synthetic links.",
-    "runtime_reproduced": false
+    "runtime_reproduced": false,
+    "phase4_remediation_evidence": "Single-file anchored no-follow read verified with an independent fixture control. Recursive scanner path remains open.",
+    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md"
   },
   {
     "id": "SEC-002",
@@ -33,7 +35,9 @@
     "resolution": "OPEN_CONFIRMED",
     "phase2_reachability": "The match fragment flows from scan_file into JSON and text reporting. A caller must share report output for disclosure beyond the local process.",
     "reuse_gate": "Emit rule ID, redacted relative location and status only. Test that no substring of the synthetic secret appears in output.",
-    "runtime_reproduced": false
+    "runtime_reproduced": false,
+    "phase4_remediation_evidence": "Independent allowlisted scanner record omits match text and raw paths. Upstream formatters remain unchanged.",
+    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md"
   },
   {
     "id": "SEC-003",
@@ -51,6 +55,8 @@
     "resolution": "OPEN_CONFIRMED",
     "phase2_reachability": "The normal --sbom path reaches json.load directly. Input size is unrestricted, and the handler does not cover RecursionError. A trusted sample path avoids this input.",
     "reuse_gate": "Use capped reads and explicit nesting/error limits and test malformed, deep and oversized synthetic SBOMs.",
-    "runtime_reproduced": false
+    "runtime_reproduced": false,
+    "phase4_remediation_evidence": "Independent SBOM byte and depth guard passed synthetic denial cases. Upstream caller remains unchanged.",
+    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md"
   }
 ]

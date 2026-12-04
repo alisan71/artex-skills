@@ -1,9 +1,9 @@
 # Final assessment
 
-**PARTIAL.** Phase 3 advances baseline `6220d197f9d825fe93fc0ccd144a0d958381554b` with a traced Docker runner path, three standalone upstream fixture validations, and a tested local evidence projection.
+**PARTIAL native integration.** Phase 4 proves a deterministic synthetic HAR-to-JSON pipeline and exercises nine tests against pinned ARTEX/Norma code, including an authored bridge through the actual ARTEX HTTP client and runner handler. Seventeen Python tests passed, including the offline, non-root container pipeline. The original evidence projection remained intact.
 
-The inventory remains at 47 repositories, with 45 accessible, 11 partial reviews, 34 tree-only records and two blocked sources. No repository has a complete source audit. The source manifest contains 95 pinned files. Thirteen upstream components remain cataloged, including twelve executable components.
+Full native ARTEX verification remains open. The bridge uses a fixed test backend and the Docker fixture exercises the worker independently. The project needs an isolated task instance using the real ARTEX backend, permission-checked staging into its actual workspace, and predictable structured result collection across timeout, truncated output and cleanup paths. There was no production ARTEX access.
 
-Three pinned upstream components ran successfully on synthetic fixtures. Eight local regression tests passed. Postman, Redocly and oasdiff fixtures were prepared and their upstream execution remains open. The native ARTEX verification count remains zero. The three confirmed findings remain open. No upstream source was redistributed.
+All three findings remain open. Independent tested boundary controls and narrowly scoped patch descriptions were added. The inventory remains at 47 repositories and 95 pinned source files, with zero complete, 11 partial, 34 tree-only and two blocked source reviews. No upstream source was redistributed.
 
-The project is ready for continued local evidence-pipeline work. A separate ARTEX integration phase needs a permission-checked artifact staging surface, an isolated task deployment, and a structured output path before runtime validation can begin. See the [fixture report](PHASE3-VALIDATION.md), [schema](../evidence/SCHEMA.md), [runtime contract](../compatibility/RUNTIME-CONTRACT.md), and [progress ledger](../inventory/progress-ledger.json).
+[Integration results](PHASE4-INTEGRATION.md) · [Remediation proposals](../audits/security/PHASE4-REMEDIATIONS.md) · [Progress ledger](../inventory/progress-ledger.json)

@@ -1,0 +1,40 @@
+{
+  "baseline": "f25ede162cacd4565717e8e6acbd295446c24939",
+  "python_passed": 17,
+  "python_failed": 0,
+  "pinned_go_passed": 9,
+  "pinned_go_failed": 0,
+  "pinned_go_tests": {
+    "art-tests": [
+      "TestClientCancellationIsNotRunnerUnavailable",
+      "TestRunnerHTTPAuthAndEndpoints",
+      "TestDemuxDockerStreamCapsAt1MiB",
+      "TestValidateEnvRefusesReservedNames",
+      "TestValidateExecRequestFiltersScopeEntries"
+    ],
+    "norma-tests": [
+      "TestParseMCPsFrontmatter",
+      "TestSkillToolReturnsInstructions",
+      "TestLoadDir"
+    ],
+    "bridge": [
+      "TestEvidenceContractFixture"
+    ]
+  },
+  "art_ex_runtime": "PINNED_HTTP_AND_SKILL_CONTRACTS_TESTED_WITH_TEST_BACKENDS",
+  "full_native_verified": false,
+  "upstream": {
+    "ARTEX": "0c818cad9d1814454114454a7bafb90535301d85",
+    "Norma": "ab72477cc131c52c93dc843f4513c8e280a821c8",
+    "Haralyzer": "29ffe0d2e26dc97b2adaa329328beb228ba8c356"
+  },
+  "go_toolchain": {
+    "version": "1.26.11",
+    "distribution_sha256": "9849f4e04ee35303714e34fbc3ac8ab44ea3e448a95aa182f91e3b9b79c710ec",
+    "modules_verified": true
+  },
+  "worker_image": "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "fixture": "PASS_DETERMINISTIC_REDACTED_SINGLE_ENDPOINT_TWO_REFERENCES",
+  "first_container_probe": "FAILED_CODE_MOUNT_PERMISSION_CORRECTED_IN_FINAL_SUITE",
+  "findings_open": 3
+}
