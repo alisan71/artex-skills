@@ -137,9 +137,15 @@ def content_type(value):
     return media if media in MIME else "other" if media else None
 
 
+def http_url(value):
+    if not isinstance(value, str) or any(ord(char) <= 32 or ord(char) == 127 for char in value):
+        raise ValueError("invalid URL")
+    return urlsplit(value)
+
+
 def har(doc, target):
     """Match saved request URLs to reviewed origin and route mappings."""
-    origin = urlsplit(doc.get("origin", ""))
+    origin = http_url(doc.get("origin"))
     if origin.scheme not in {"https", "http"} or not origin.hostname or origin.username is not None:
         raise ValueError("invalid reviewed origin")
     routes = []
@@ -157,7 +163,7 @@ def har(doc, target):
         for index, item in enumerate(rows(log, "entries")):
             request = p.object_value(item.get("request"))
             response = p.object_value(item.get("response"))
-            url = urlsplit(request.get("url", ""))
+            url = http_url(request.get("url"))
             verb = method(request.get("method"))
             matching = [(path, params) for m, pattern, path, params in routes
                         if m == verb and pattern.fullmatch(url.path)]
