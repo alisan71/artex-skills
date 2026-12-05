@@ -120,7 +120,11 @@ def analyze(doc, target):
             raise ValueError("conflicting execution")
         by_id[key] = run
         for ref in run["evidence"]:
-            pointer = tuple(ref.values())
+            artifact = artifacts.get((ref["producer"], ref["source"]))
+            if (artifact is None or artifact["kind"] != "execution"
+                    or ref["record_index"] >= artifact["record_count"]):
+                continue
+            pointer = (artifact["sha256"], ref["record_index"])
             if pointer in used_evidence and used_evidence[pointer] != key:
                 raise ValueError("reused execution pointer")
             used_evidence[pointer] = key

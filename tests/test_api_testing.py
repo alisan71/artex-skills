@@ -142,6 +142,13 @@ class ApiTestingTests(unittest.TestCase):
                          {"value": "synthetic-out-of-enum-1"})
         self.assertNotIn("SECRET", json.dumps(result))
 
+    def test_aliased_artifact_cannot_verify_multiple_scenarios(self):
+        alias = {**ARTIFACT, "source": "aliased"}
+        result = self.invoke("api-coverage-analyzer", operations=[OP], artifacts=[ARTIFACT, alias],
+                             executions=[self.execution(),
+                                         self.execution(variant="second", evidence=[{**REF, "source": "aliased"}])])
+        self.assertEqual(result.returncode, 2)
+
     def test_execution_record_cannot_verify_multiple_scenarios(self):
         result = self.invoke("api-coverage-analyzer", operations=[OP], artifacts=[ARTIFACT],
                              executions=[self.execution(), self.execution(variant="second")])
