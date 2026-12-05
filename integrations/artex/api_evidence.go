@@ -55,27 +55,34 @@ type APIEvidenceRef struct {
 // APIEvidenceInput is signed by a trusted producer after redaction and
 // source-evidence verification. Bindings describe the scope of the invocation.
 type APIEvidenceInput struct {
-	Assessment string           `json:"assessment_id"`
-	Owner      string           `json:"owner"`
-	Target     string           `json:"target"`
-	Skill      string           `json:"skill"`
-	Scenario   string           `json:"scenario_id,omitempty"`
-	Operation  string           `json:"endpoint_id,omitempty"`
-	Evidence   []APIEvidenceRef `json:"evidence,omitempty"`
-	InputSHA   string           `json:"input_sha256"`
+	Assessment         string           `json:"assessment_id"`
+	Owner              string           `json:"owner"`
+	Target             string           `json:"target"`
+	Skill              string           `json:"skill"`
+	Scenario           string           `json:"scenario_id,omitempty"`
+	Operation          string           `json:"endpoint_id,omitempty"`
+	Evidence           []APIEvidenceRef `json:"evidence,omitempty"`
+	ProducerID         string           `json:"producer_id,omitempty"`
+	ProducerKeyID      string           `json:"producer_key_id,omitempty"`
+	ProducerVersion    string           `json:"producer_version,omitempty"`
+	ProducerProvenance string           `json:"producer_provenance,omitempty"`
+	EvidenceType       string           `json:"evidence_type,omitempty"`
+	InputSHA           string           `json:"input_sha256"`
 }
 
 type APIEvidenceRun struct {
 	APIEvidenceInput
-	ID                 string    `json:"execution_id"`
-	Started            time.Time `json:"started_at"`
-	Finished           time.Time `json:"finished_at"`
-	Status             string    `json:"status"`
-	ExitCode           int       `json:"exit_code"`
-	OutputSHA          string    `json:"output_sha256,omitempty"`
-	Assertions         []string  `json:"assertions,omitempty"`
-	ScenarioStatus     string    `json:"scenario_status,omitempty"`
-	ScenarioAssertions []string  `json:"scenario_assertions,omitempty"`
+	ID                 string     `json:"execution_id"`
+	Started            time.Time  `json:"started_at"`
+	Finished           time.Time  `json:"finished_at"`
+	Status             string     `json:"status"`
+	ExitCode           int        `json:"exit_code"`
+	OutputSHA          string     `json:"output_sha256,omitempty"`
+	Assertions         []string   `json:"assertions,omitempty"`
+	ScenarioStatus     string     `json:"scenario_status,omitempty"`
+	ScenarioAssertions []string   `json:"scenario_assertions,omitempty"`
+	CleanupPending     bool       `json:"cleanup_pending,omitempty"`
+	RecoveredAt        *time.Time `json:"recovered_at,omitempty"`
 }
 
 func NewAPIEvidenceAdapter(client *Client, workspace, receipts string, owners map[string]string, key []byte) (*APIEvidenceAdapter, error) {
@@ -233,11 +240,20 @@ func apiBindScenario(raw []byte, input APIEvidenceInput) (string, []string, erro
 // digest-only receipt, and returns validated stdout without retaining the body.
 func (a *APIEvidenceAdapter) Execute(ctx context.Context, principal string, input APIEvidenceInput,
 	attestation, artifact []byte) (APIEvidenceRun, []byte, error) {
+	if input.ProducerID != "" || input.ProducerKeyID != "" || input.ProducerVersion != "" ||
+		input.ProducerProvenance != "" || input.EvidenceType != "" ||
+		!hmac.Equal(attestation, apiAttestation(a.producerKey, input)) {
+		return APIEvidenceRun{}, nil, errAPIRejected
+	}
+	return a.execute(ctx, principal, input, artifact, nil)
+}
+
+func (a *APIEvidenceAdapter) execute(ctx context.Context, principal string, input APIEvidenceInput,
+	artifact []byte, admit func() error) (APIEvidenceRun, []byte, error) {
 	var receipt APIEvidenceRun
 	if !a.owned(principal, input.Assessment) || principal != input.Owner ||
 		!apiModes[input.Skill] || !apiAlias.MatchString(input.Target) ||
-		len(artifact) > apiEvidenceLimit || len(input.Evidence) > 64 ||
-		!hmac.Equal(attestation, apiAttestation(a.producerKey, input)) {
+		len(artifact) > apiEvidenceLimit || len(input.Evidence) > 64 {
 		return receipt, nil, errAPIRejected
 	}
 	artifact = bytes.Clone(artifact)
@@ -263,17 +279,35 @@ func (a *APIEvidenceAdapter) Execute(ctx context.Context, principal string, inpu
 	case <-ctx.Done():
 		return receipt, nil, ctx.Err()
 	}
+	if err := ctx.Err(); err != nil {
+		return receipt, nil, err
+	}
+	if admit != nil {
+		if err := admit(); err != nil {
+			return receipt, nil, err
+		}
+	}
 	input.Evidence = append([]APIEvidenceRef(nil), input.Evidence...)
 	random := make([]byte, 16)
 	if _, err := io.ReadFull(rand.Reader, random); err != nil {
 		return receipt, nil, errAPIRejected
 	}
 	id := "api-" + hex.EncodeToString(random)
+	receipt = APIEvidenceRun{APIEvidenceInput: input, ID: id, Started: time.Now().UTC(),
+		Status: "INTERRUPTED", ExitCode: -1, CleanupPending: true}
+	if err := a.persist(receipt); err != nil {
+		return APIEvidenceRun{}, nil, err
+	}
 	stage := filepath.Join(a.workspace, id)
 	if err := os.Mkdir(stage, 0755); err != nil {
 		return receipt, nil, errAPIRejected
 	}
-	defer os.RemoveAll(stage)
+	startedRunner := false
+	defer func() {
+		if !startedRunner {
+			os.RemoveAll(stage)
+		}
+	}()
 	if err := os.Chmod(stage, 0755); err != nil {
 		return receipt, nil, errAPIRejected
 	}
@@ -290,13 +324,9 @@ func (a *APIEvidenceAdapter) Execute(ctx context.Context, principal string, inpu
 	if err := os.Chmod(path, 0644); err != nil {
 		return receipt, nil, errAPIRejected
 	}
-	receipt = APIEvidenceRun{APIEvidenceInput: input, ID: id, Started: time.Now().UTC(),
-		Status: "INTERRUPTED", ExitCode: -1}
-	if err := a.persist(receipt); err != nil {
-		return APIEvidenceRun{}, nil, err
-	}
 	runCtx, cancel := context.WithTimeout(ctx, 25*time.Second)
 	defer cancel()
+	startedRunner = true
 	response, runErr := a.client.Exec(runCtx, id, ExecRequest{Workdir: "/workspace", TimeoutMS: 10000,
 		Argv: []string{"/usr/local/bin/python", "-IBS", "/fixture/tools/evidence/api_testing.py",
 			input.Skill, "--staged", "input.json"}})
@@ -307,7 +337,11 @@ func (a *APIEvidenceAdapter) Execute(ctx context.Context, principal string, inpu
 	if errors.Is(cleanupErr, ErrNotFound) {
 		cleanupErr = nil
 	}
-	stageErr := os.RemoveAll(stage)
+	var stageErr error
+	if cleanupErr == nil {
+		stageErr = os.RemoveAll(stage)
+	}
+	receipt.CleanupPending = cleanupErr != nil || stageErr != nil
 	var output []byte
 	if runErr == nil {
 		receipt.ExitCode = response.ExitCode

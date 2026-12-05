@@ -53,3 +53,31 @@ The adapter and new tests are original source and use the Go standard library wi
 | Historical test scenarios rerun with fresh evidence | 1 / 1 |
 
 The health operation and optional view parameter were deliberately omitted. The regression and completion report retained the missing health requirement. Application requests were driven by the isolated fixture harness. The actual ARTEX worker processes saved observations with networking disabled by the Skill boundary.
+
+## Phase 3 producer onboarding and recovery
+
+Include every Go file under `integrations/artex` in the pinned sandbox checkout. The Phase 3 producer entry point is `APIProducerRegistry.Execute`. Approve a producer ID and a key ID, an Ed25519 public key, version, SHA-256 provenance, key validity interval, and explicit assessment/target/Skill/evidence-type grants. Supply this inventory from trusted service configuration. The service operator controls registration. Assessment users and producer payloads cannot add grants or supply verification keys. Keep the receipt HMAC key with the adapter and the Ed25519 private key with the producer.
+
+The producer builds redacted evidence after verifying source observations, computes the exact artifact digest, and signs the output of `APIProducerSigningBytes`. Use a fresh cryptographically random 32-byte nonce encoded as lowercase hex. The statement lifetime is at most five minutes and must fit within the approved key interval. The adapter verifies its signed redaction declaration and the artifact envelope before staging. Source provenance verification and content redaction are responsibilities of the approved producer.
+
+The service consumes a nonce only after parsing the input envelope and checking the digest and ownership. An exclusive file creation and directory sync make consumption durable across service restarts and concurrent requests sharing the same store. Retry interrupted submissions with a new signed statement. Preserve the private nonce journal. Automatic nonce retention and compaction are pending. To rotate a key, add its new key ID and validity window, transition signing to it, and retire the old key. To revoke, mark the key revoked and replace the active registry using the revised trusted inventory. Fence prior instances when applying an inventory or ownership change. The Phase 2 HMAC entry point remains available to existing trusted callers.
+
+The execution adapter writes a sealed interrupted receipt before staging. `Recover` takes the authenticated owner, assessment and execution ID. It reconciles only journaled interrupted or cleanup-pending failed runs by verifying the seal, asking the runner to delete the task, and removing that task's stage. It records the recovery time and retains the original nonpassing status. Recovery is idempotent and preserves completed receipts. A missing or invalid journal, or a stage symlink, requires operator review. Run recovery on the sole service instance or after fencing the prior instance. Automatic startup scanning and reconciliation of unjournaled data or temporary receipt files remain pending.
+
+### Pinned panel prerequisite
+
+The exact upstream commit is `0c818cad9d1814454114454a7bafb90535301d85`. Its `server/auth.go` issues JWTs with the shared subject `ARTEX` and verifies the password epoch. The permission wrapper in `server/routes.go` recognizes public and session-authenticated access. The task model in `db/tasks.go` has no owner identity. A shared operator session provides no individual or tenant identity to authorize assessment selection or artifact access. Panel routes remain unwired pending a verified per-principal identity and durable assessment ownership source. Existing panel authorization and CSRF behavior is unchanged.
+
+### Phase 3 verification
+
+Copy `integrations/artex/*.go` and `tests/bridge/api*test.go` into the pinned sandbox checkout. Use the same image build context as above, tagged `artex-api-fixture:phase3`.
+
+```bash
+ARTEX_API_FIXTURE_IMAGE=artex-api-fixture:phase3 GOPROXY=off \
+  go test -buildvcs=false -count=1 -v ./sandbox \
+  -run '^Test(NativeAPI(TestingEvidence|EvidenceAcceptance)|APIEvidence(ReceiptInterruption|ProducerTrust|RecoverOwnedInterruptedRun))$'
+```
+
+The native acceptance fixture exercises a registered Ed25519 producer on the Analyzer path and verifies a receipt for its scoped scenario. The producer trust tests use synthetic credentials and check missing grants, wrong identity, invalid signature, expiration, revocation, tampered input, wrong owner, and concurrent replay across independently constructed adapters. The Analyzer rejects reuse of one artifact digest and record index across different executions, including aliases registered under different source names.
+
+The remaining Skill modes keep invocation-level receipts. Browser discovery and production evidence source onboarding are pending. Prior fixture metrics describe native runner acceptance. Panel-level acceptance, multi-tenant authentication, and a complete assessment through that panel remain unverified. These extensions add no external dependencies and retain the existing licensing position.

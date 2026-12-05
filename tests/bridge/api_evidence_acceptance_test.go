@@ -4,6 +4,7 @@ package sandbox
 import (
 	"bytes"
 	"context"
+	"crypto/ed25519"
 	"encoding/json"
 	"errors"
 	"io"
@@ -232,6 +233,33 @@ func TestNativeAPIEvidenceAcceptance(t *testing.T) {
 			if err != nil || second.ID == first.ID || second.Status != "COMPLETED" || !bytes.Equal(output, repeated) {
 				t.Fatal("native invocation was not deterministic")
 			}
+			if skill == "api-coverage-analyzer" {
+				producer := ed25519.NewKeyFromSeed(bytes.Repeat([]byte{74}, 32))
+				now := time.Now().UTC()
+				scopeV2 := scope
+				scopeV2.ProducerID, scopeV2.ProducerKeyID, scopeV2.ProducerVersion = "native-fixture", "key-one", "v1"
+				scopeV2.ProducerProvenance, scopeV2.EvidenceType = apiDigest([]byte("native fixture source")), "http-observation"
+				registry, err := NewAPIProducerRegistry(adapter, []APIProducerTrust{{
+					Producer: scopeV2.ProducerID, KeyID: scopeV2.ProducerKeyID, Version: scopeV2.ProducerVersion,
+					Provenance: scopeV2.ProducerProvenance, PublicKey: producer.Public().(ed25519.PublicKey),
+					NotBefore: now.Add(-time.Hour), NotAfter: now.Add(time.Hour),
+					Grants: []APIProducerGrant{{scopeV2.Assessment, scopeV2.Target, scopeV2.Skill, scopeV2.EvidenceType}},
+				}})
+				if err != nil {
+					t.Fatal(err)
+				}
+				assertion := APIProducerStatement{Input: scopeV2, Nonce: apiDigest([]byte(t.Name())),
+					IssuedAt: now, ExpiresAt: now.Add(time.Minute), Redaction: "allowlisted-metadata"}
+				message, err := APIProducerSigningBytes(assertion)
+				if err != nil {
+					t.Fatal(err)
+				}
+				signedRun, signedOutput, err := registry.Execute(ctx, "alice", assertion, ed25519.Sign(producer, message), raw)
+				if err != nil || signedRun.ScenarioStatus != "VERIFIED" || signedRun.ProducerID != scopeV2.ProducerID ||
+					!bytes.Equal(output, signedOutput) {
+					t.Fatal("native signed producer execution failed")
+				}
+			}
 			reopened, err := NewAPIEvidenceAdapter(client, workspace, receipts, owners, key)
 			if err != nil {
 				t.Fatal(err)
@@ -358,6 +386,31 @@ func TestNativeAPIEvidenceAcceptance(t *testing.T) {
 			}
 		})
 	}
+	t.Run("native-recovery", func(t *testing.T) {
+		id := "api-" + apiDigest([]byte(prefix))[:32]
+		pending := APIEvidenceRun{APIEvidenceInput: APIEvidenceInput{Assessment: "assessment-one", Owner: "alice"},
+			ID: id, Started: time.Now().UTC(), Status: "INTERRUPTED", ExitCode: -1, CleanupPending: true}
+		if err := adapter.persist(pending); err != nil {
+			t.Fatal(err)
+		}
+		t.Cleanup(func() {
+			cleanup, cancel := context.WithTimeout(context.Background(), 15*time.Second)
+			defer cancel()
+			if _, err := client.Delete(cleanup, id); err != nil && !errors.Is(err, ErrNotFound) {
+				t.Error("runner cleanup failed:", err)
+			}
+		})
+		stopped, err := client.Exec(ctx, id, ExecRequest{Workdir: "/workspace", TimeoutMS: 200,
+			Argv: []string{"/usr/local/bin/python", "-IBS", "-c", "import time; time.sleep(20)"}})
+		if err != nil || !stopped.TimedOut {
+			t.Fatal("controlled container timeout was not observed:", err)
+		}
+		recovered, err := adapter.Recover(ctx, "alice", "assessment-one", id)
+		if err != nil || recovered.Status != "INTERRUPTED" || recovered.RecoveredAt == nil ||
+			recovered.OutputSHA != "" || len(recovered.Assertions) != 0 {
+			t.Fatal("native interrupted run was not safely reconciled:", err)
+		}
+	})
 	entries, err := os.ReadDir(workspace)
 	if err != nil || len(entries) != 0 {
 		t.Fatal("staged artifacts remain")
