@@ -7,7 +7,7 @@
   "tree_only": 34,
   "unavailable": 2,
   "redirected": 2,
-  "source_blobs": 100,
+  "source_blobs": 108,
   "cataloged_components": 13,
   "executable_components": 12,
   "prompt_only_cataloged": 0,
@@ -36,5 +36,8 @@
   "phase4_pinned_go_passed": 9,
   "phase4_end_to_end_har_pipelines": 1,
   "phase5_actual_docker_backend_tests_passed": 1,
-  "phase5_python_regressions_passed": 17
+  "phase5_python_regressions_passed": 17,
+  "phase6_native_panel_tests_passed": 1,
+  "phase6_native_runner_tests_passed": 1,
+  "phase6_python_regression_tests_passed": 17
 }

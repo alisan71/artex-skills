@@ -3,7 +3,9 @@
   "inventory_consistency": "PASS",
   "local_links": "PASS",
   "public_content_screen": "PASS",
-  "actual_backend_passed": 1,
+  "native_panel_passed": 1,
+  "native_docker_passed": 1,
   "python_regressions_passed": 17,
+  "two_principal_gate": "FAIL",
   "full_native_runtime_verified": false
 }

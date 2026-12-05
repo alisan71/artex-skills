@@ -91,7 +91,7 @@
       "repository": "BaaRai/ARTEX",
       "pinned_sha": "0c818cad9d1814454114454a7bafb90535301d85",
       "inspection": "PARTIAL",
-      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client. Five pinned runner tests and one evidence bridge test passed with test backends. Actual DockerBackend ran two disposable HAR tasks through the pinned runner handler.",
+      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client. Five pinned runner tests and one evidence bridge test passed with test backends. Actual DockerBackend ran two disposable HAR tasks through the pinned runner handler. Native panel HTTP authentication and task metadata recovery tested against real PostgreSQL. Independent user records were refused by the legacy panel login.",
       "evidence_paths": [
         "LICENSE",
         "agent/skill_index_test.go",
@@ -116,9 +116,17 @@
         "server/workspace.go",
         "server/manager.go",
         "server/engine.go",
-        "cmd/artex-exec-wrap/main.go"
+        "cmd/artex-exec-wrap/main.go",
+        "server/auth.go",
+        "server/goals.go",
+        "db/db.go",
+        "db/schema.sql",
+        "db/tasks.go",
+        "db/users.go",
+        "db/migrations/0029_users.sql",
+        "docker-compose.yml"
       ],
-      "remaining_work": "Verify panel principal ownership and artifact ACLs, execution-bound result persistence and retrieval, explicit cancellation, and replay in a disposable panel/PostgreSQL test.",
+      "remaining_work": "Wire distinct stored principals into panel sessions and task authorization, then validate execution-bound evidence persistence, result retrieval, replay and cancellation in one panel-to-runner flow.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
     {
@@ -539,5 +547,6 @@
   ],
   "phase3_baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b",
   "phase4_baseline": "f25ede162cacd4565717e8e6acbd295446c24939",
-  "phase5_baseline": "1ac10336dc95e981963987afa5f0cd935f1dc8d7"
+  "phase5_baseline": "1ac10336dc95e981963987afa5f0cd935f1dc8d7",
+  "phase6_baseline": "829f1bc8d60fdca4742dc6c61972bd966741f7b1"
 }

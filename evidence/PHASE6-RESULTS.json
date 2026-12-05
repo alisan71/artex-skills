@@ -1,0 +1,84 @@
+{
+  "baseline": "829f1bc8d60fdca4742dc6c61972bd966741f7b1",
+  "status": "PARTIAL",
+  "panel_commit": "0c818cad9d1814454114454a7bafb90535301d85",
+  "backend_commit": "0c818cad9d1814454114454a7bafb90535301d85",
+  "norma_version": "v0.4.13",
+  "norma_commit": "ab72477cc131c52c93dc843f4513c8e280a821c8",
+  "postgresql_version": "16.16",
+  "postgresql_image": "postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d",
+  "test_counts": {
+    "panel_go_top_level_passed": 1,
+    "native_runner_go_top_level_passed": 1,
+    "python_passed": 17,
+    "failed": 0
+  },
+  "observed_http": {
+    "independent_user_a_login": 401,
+    "independent_user_b_login": 401,
+    "shared_operator_login": 200,
+    "unauthenticated_task_read": 401,
+    "shared_operator_task_read": 200,
+    "task_read_after_reopening_database": 200
+  },
+  "evidence_execution_persistence": "UNVERIFIED",
+  "restart": "APPLICATION_STATE_RELOAD_NEW_DB_CONNECTION_ONLY",
+  "full_native_compatibility": false,
+  "findings_open": 3,
+  "gates": {
+    "G1": {
+      "status": "PARTIAL",
+      "basis": "Native panel plus PostgreSQL and actual Docker runner passed separate tests. A single panel-to-Docker evidence flow was not run."
+    },
+    "G2": {
+      "status": "FAIL",
+      "basis": "Both independently configured user records received HTTP 401. Shared operator login returned HTTP 200."
+    },
+    "G3": {
+      "status": "BLOCKED",
+      "basis": "The native panel did not authenticate the two distinct principals needed for owner checks."
+    },
+    "G4": {
+      "status": "BLOCKED",
+      "basis": "Owner-scoped panel execution could not be exercised."
+    },
+    "G5": {
+      "status": "BLOCKED",
+      "basis": "Owner-scoped evidence result retrieval could not be exercised."
+    },
+    "G6": {
+      "status": "PARTIAL",
+      "basis": "Task metadata recovered through the actual API after reopening PostgreSQL. Execution result persistence remains unverified."
+    },
+    "G7": {
+      "status": "BLOCKED",
+      "basis": "Principal-to-execution evidence relation was not established."
+    },
+    "G8": {
+      "status": "BLOCKED",
+      "basis": "Execution-bound artifact replay protection was not exercised."
+    },
+    "G9": {
+      "status": "BLOCKED",
+      "basis": "Panel-level persisted cancellation, concurrency and rollback were not exercised."
+    },
+    "G10": {
+      "status": "PARTIAL",
+      "basis": "Worker mounts were effectively isolated in the separate runner regression. Cross-principal isolation remains unverified."
+    },
+    "G11": {
+      "status": "PASS",
+      "basis": "Targeted panel, native runner and Python tests completed. The three existing findings remain open."
+    },
+    "G12": {
+      "status": "PASS",
+      "basis": "Acceptance requires independent verification of the committed main tree and checksums; publication log is reported externally."
+    }
+  },
+  "sanitized_test_outcomes": [
+    "--- PASS: TestPanelPostgresEvidenceBoundary (0.39s)",
+    "--- PASS: TestPanelPostgresEvidenceBoundary/independent_accounts_rejected_and_shared_operator_accepted (0.01s)",
+    "--- PASS: TestPanelPostgresEvidenceBoundary/task_metadata_reloads_over_new_database_connection (0.14s)",
+    "--- PASS: TestNativeEvidenceLifecycle (35.43s)"
+  ]
+}

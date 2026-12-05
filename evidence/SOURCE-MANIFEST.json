@@ -898,5 +898,77 @@
     "blob": "58f7b735720480c981efa176b2b28133405f9663",
     "sha256": "1180d5f59a941ed22e48f673478171659abcae90aca86d899446274b8b24a96e",
     "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/cmd/artex-exec-wrap/main.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "server/auth.go",
+    "bytes": 23146,
+    "blob": "9387fdabc9fa461a9f09fdbd3fa9144f2d99c43e",
+    "sha256": "b30cf06b3eb56287e4160a9e4348f7720b78bf69fa45f355333049d214600813",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/auth.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "server/goals.go",
+    "bytes": 18109,
+    "blob": "28417f82486bd5c26ce29d734fb6bf97cf25f8c0",
+    "sha256": "cd571ec18bf2a2f902f3317227a84db6d861337c3f5cdbab1101a76390a28c8b",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/server/goals.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "db/db.go",
+    "bytes": 33224,
+    "blob": "162b428a0744760f0779aff5011602616f894b04",
+    "sha256": "1395e85d50959536042f2c093af6a7e2f6de614308de4dc67d9cb3b0db1fcdbf",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/db/db.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "db/schema.sql",
+    "bytes": 97518,
+    "blob": "a64c86561d51d050f543a76ed05371787f4f2fff",
+    "sha256": "bb93a8e35b0602a297ef88978514a4a28f9a36063e32125a11b89666f2b04d11",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/db/schema.sql"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "db/tasks.go",
+    "bytes": 36639,
+    "blob": "3506bdbb80c65ac97b3766d095ea00837c72e8fd",
+    "sha256": "c117946ad1af7528fccfe49afa5672d12cbf07d70fa5f27275b9146dac6ddd0b",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/db/tasks.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "db/users.go",
+    "bytes": 14444,
+    "blob": "b35e3b68fe606d978efdea2f988af464f26a2efe",
+    "sha256": "e9f8cff0db00eed1c0da7b8768edbdbf3731963aefbc44ad21056df132faf5f4",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/db/users.go"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "db/migrations/0029_users.sql",
+    "bytes": 5461,
+    "blob": "163d9c58c7123b2b66e26064f140cc2186b4180b",
+    "sha256": "2135aca21836de84953e93af7eec39535614ec69deecab084aaea2a0cb5151d8",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/db/migrations/0029_users.sql"
+  },
+  {
+    "repository": "BaaRai/ARTEX",
+    "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+    "path": "docker-compose.yml",
+    "bytes": 7291,
+    "blob": "8dc0b53edce1b1930426d884fc3f12cadb68fbf5",
+    "sha256": "80d69fb826bc8742a3e321619030781621ab5c33c74dd1df48fbb5f2d4f57c55",
+    "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/docker-compose.yml"
   }
 ]

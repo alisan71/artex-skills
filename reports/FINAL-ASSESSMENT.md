@@ -1,7 +1,7 @@
 # Final assessment
 
-**PARTIAL.** Phase 5 verified the pinned ARTEX DockerBackend running the synthetic HAR pipeline in disposable workers. The two workers returned matching evidence, each could read its own staged fixture, and neither could see the other worker's marker. The real runner surfaced worker timeout and output truncation. Deleting one task preserved its sibling. The final suite passed 17 Python regressions and one native lifecycle test.
+**PARTIAL.** Phase 6 verified the pinned native panel HTTP handler against PostgreSQL 16.16. Two stored independent users could not log in through the panel, which authenticated the shared ARTEX operator. Native task metadata remained available after application state was reloaded over a fresh database connection. The actual Docker worker regression passed separately.
 
-The test used trusted operator staging and synchronous result collection. Panel owner authorization, API-bound upload and retrieval, execution metadata and replay, explicit cancellation, and durable result persistence remain unverified. Full native compatibility remains open. All three upstream security findings remain open, and no upstream source was redistributed.
+Owner-scoped staging, execution and evidence retrieval are blocked by the shared-login model. Durable execution-to-artifact binding, persisted result and timeout state, restart recovery of an evidence result, replay, cancellation and concurrency remain unverified. Full panel-to-backend integration and multi-principal safety remain unverified. All three upstream findings remain open. No upstream source was redistributed.
 
-[Phase 5 integration](PHASE5-NATIVE-INTEGRATION.md) · [Test results](../evidence/PHASE5-RESULTS.json) · [Progress ledger](../inventory/progress-ledger.json)
+[Panel integration](PHASE6-NATIVE-PANEL-INTEGRATION.md) · [Gate evidence](../evidence/PHASE6-RESULTS.json) · [Progress ledger](../inventory/progress-ledger.json)

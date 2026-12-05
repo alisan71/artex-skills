@@ -13,3 +13,7 @@ The local [projection](../tools/evidence/project.py) validates a confined staged
 ## Phase 5 actual Docker backend
 
 The pinned DockerBackend ran two synthetic HAR tasks through the actual runner HTTP handler. Verified behavior includes per-task worker mounts, the execution wrapper, structured synchronous output, timeout and truncation, and deleting one task while its sibling remained usable. Staging was operator-controlled. Panel task ownership, artifact/API isolation, execution-bound result persistence and explicit cancellation remain open. [Phase 5 evidence](../reports/PHASE5-NATIVE-INTEGRATION.md)
+
+## Phase 6 panel principal boundary
+
+The native panel authenticated a shared operator and returned task metadata after opening a fresh PostgreSQL connection. It rejected both independent database user records during HTTP login. The Docker backend regression passed separately. This establishes neither owner-only authorization nor a durable execution/result binding. [Panel integration results](../reports/PHASE6-NATIVE-PANEL-INTEGRATION.md)
