@@ -23,11 +23,32 @@ def unique_object(pairs):
     return obj
 
 
-def parse(reader):
-    raw = reader.read(MAX_BYTES + 1)
+def reject_constant(_):
+    raise ValueError("invalid JSON constant")
+
+
+def parse_bytes(raw):
     if len(raw) > MAX_BYTES:
         raise ValueError("input too large")
-    return json.loads(raw.decode("utf-8"), object_pairs_hook=unique_object)
+    try:
+        doc = json.loads(raw.decode("utf-8"), object_pairs_hook=unique_object,
+                         parse_constant=reject_constant)
+    except RecursionError:
+        raise ValueError("input nesting limit") from None
+    pending = [(doc, 1)]
+    while pending:
+        value, depth = pending.pop()
+        if depth > 32:
+            raise ValueError("input nesting limit")
+        if isinstance(value, dict):
+            pending.extend((child, depth + 1) for child in value.values())
+        elif isinstance(value, list):
+            pending.extend((child, depth + 1) for child in value)
+    return doc
+
+
+def parse(reader):
+    return parse_bytes(reader.read(MAX_BYTES + 1))
 
 
 def alias(value):
