@@ -1,6 +1,6 @@
 ---
 name: api-regression-completion-auditor
-description: Process saved API testing evidence or produce offline fixture definitions.
+description: Compare API test ledgers and check evidence for assessment completion.
 compatibility: Linux, Python 3 and libseccomp.so.2 with the ARTEX API evidence bundle.
 ---
 

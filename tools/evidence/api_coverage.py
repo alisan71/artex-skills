@@ -160,7 +160,10 @@ def analyze(doc, target):
 
 def regress(doc, target):
     current = analyze(doc, target)
-    previous = analyze(p.object_value(doc.get("previous")), target)
+    baseline = p.object_value(doc.get("previous"))
+    previous = analyze(baseline, target)
+    current_artifacts = registry(doc)
+    historical_artifacts = registry(baseline)
     current_runs = {r["scenario_id"]: r for r in current["executions"]}
     old_runs = {r["scenario_id"]: r for r in previous["executions"]}
     old_contract = {r["endpoint_id"]: r["parameters"] for r in previous["operations"]}
@@ -169,6 +172,19 @@ def regress(doc, target):
     regressions = sorted(key for key in old_runs.keys() & current_runs.keys()
                          if old_runs[key]["status"] == "VERIFIED"
                          and current_runs[key]["status"] != "VERIFIED")
+    prior_pointers = {(artifact["sha256"], ref["record_index"])
+                      for run in previous["executions"] for ref in run["evidence"]
+                      if (artifact := historical_artifacts.get((ref["producer"], ref["source"])))}
+    stale = []
+    for key in sorted(old_runs.keys() & current_runs.keys()):
+        row = current_runs[key]
+        fresh_pointer = any(
+            (artifact["sha256"], ref["record_index"]) not in prior_pointers
+            for ref in row["evidence"]
+            if (artifact := current_artifacts.get((ref["producer"], ref["source"])))
+            and artifact["kind"] == "execution" and ref["record_index"] < artifact["record_count"])
+        if row["timestamp"] <= old_runs[key]["timestamp"] or not fresh_pointer:
+            stale.append(key)
     failures = sorted(key for key, row in current_runs.items() if row["status"] == "FAILED")
     changed = sorted(key for key in old_contract.keys() | new_contract.keys()
                      if old_contract.get(key) != new_contract.get(key))
@@ -182,8 +198,8 @@ def regress(doc, target):
     pending = [r for r in current["requirements"] if r["status"] not in {"VERIFIED", "NOT_APPLICABLE"}]
     conflicts = [r["endpoint_id"] for r in current["operations"] if r["conflicting_parameters"]]
     return {"complete": bool(new_contract) and not any(
-                (missing, regressions, failures, changed, incomplete, dropped, pending, conflicts)),
-            "missing_historical_tests": missing, "regressions": regressions,
+                (missing, stale, regressions, failures, changed, incomplete, dropped, pending, conflicts)),
+            "missing_historical_tests": missing, "stale_historical_tests": stale, "regressions": regressions,
             "unresolved_failures": failures, "changed_contracts": changed,
             "endpoints_without_verified_requirements": incomplete, "pending_requirements": pending,
             "dropped_requirements": dropped, "conflicting_endpoints": conflicts}

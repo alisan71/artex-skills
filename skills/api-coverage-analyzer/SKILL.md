@@ -1,6 +1,6 @@
 ---
 name: api-coverage-analyzer
-description: Process saved API testing evidence or produce offline fixture definitions.
+description: Compare reviewed API inventory with evidence-linked executions and assertions.
 compatibility: Linux, Python 3 and libseccomp.so.2 with the ARTEX API evidence bundle.
 ---
 

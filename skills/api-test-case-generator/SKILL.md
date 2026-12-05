@@ -1,6 +1,6 @@
 ---
 name: api-test-case-generator
-description: Process saved API testing evidence or produce offline fixture definitions.
+description: Generate deterministic synthetic API scenario definitions for isolated fixtures.
 compatibility: Linux, Python 3 and libseccomp.so.2 with the ARTEX API evidence bundle.
 ---
 

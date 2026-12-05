@@ -92,12 +92,30 @@ class ApiTestingTests(unittest.TestCase):
         self.assertEqual(coverage["coverage"][0]["execution_status"], "NOT_TESTED")
         self.assertEqual(coverage["executions"], [])
 
+    def test_generator_reviewed_constraints(self):
+        result = self.skill("api-test-case-generator", operations=[OP], authentication=AUTH,
+                            constraints=[{**SCENARIO, "minimum": 0, "maximum": 9,
+                                          "enum": ["synthetic-out-of-enum-0", "SECRET"]}])
+        plans = {plan["category"]: plan for plan in result["scenarios"]}
+        self.assertEqual(plans["boundary"]["synthetic_input"],
+                         {"below_minimum": -1, "minimum": 0, "maximum": 9, "above_maximum": 10})
+        self.assertEqual(plans["invalid-enum"]["synthetic_input"],
+                         {"value": "synthetic-out-of-enum-1"})
+        self.assertNotIn("SECRET", json.dumps(result))
+
+    def test_execution_record_cannot_verify_multiple_scenarios(self):
+        result = self.invoke("api-coverage-analyzer", operations=[OP], artifacts=[ARTIFACT],
+                             executions=[self.execution(), self.execution(variant="second")])
+        self.assertEqual(result.returncode, 2)
+
     def test_authorization_requires_data_and_effect_checks(self):
         check = {"endpoint_id": ENDPOINT, "authentication": AUTH, "resource_owner": "bob",
                  "resource": "widget", "resource_tenant": "two", "expected_access": "DENY"}
         for skill in ("api-authorization-auditor", "authorization-matrix"):
             for options, verdict in [({}, "NOT_TESTED"),
                                      ({"http_status": 403, "evidence": [REF]}, "UNKNOWN"),
+                                     ({"http_status": 403, "evidence": [REF], "observed_access": "DENY",
+                                       "data_check": "PASS"}, "UNKNOWN"),
                                      ({"http_status": 403, "evidence": [REF], "observed_access": "DENY",
                                        "data_check": "FAIL", "side_effect_check": "PASS"}, "FAIL"),
                                      ({"http_status": 403, "evidence": [REF], "observed_access": "DENY",
@@ -126,8 +144,13 @@ class ApiTestingTests(unittest.TestCase):
         previous = {"operations": [OP], "artifacts": [ARTIFACT], "requirements": [SCENARIO],
                     "executions": [self.execution()]}
         unchanged = self.skill("api-regression-completion-auditor", previous=previous, **previous)
-        self.assertTrue(unchanged["complete"])
-        failed = {**previous, "executions": [self.execution(actual_result="FAIL")]}
+        self.assertFalse(unchanged["complete"])
+        self.assertTrue(unchanged["stale_historical_tests"])
+        fresh = {"timestamp": "2026-01-02T00:00:00Z", "evidence": [{**REF, "record_index": 1}]}
+        repeated = {**previous, "executions": [self.execution(**fresh)]}
+        self.assertTrue(self.skill("api-regression-completion-auditor", previous=previous,
+                                   **repeated)["complete"])
+        failed = {**previous, "executions": [self.execution(actual_result="FAIL", **fresh)]}
         report = self.skill("api-regression-completion-auditor", previous=previous, **failed)
         self.assertFalse(report["complete"])
         self.assertEqual(report["regressions"], report["unresolved_failures"])

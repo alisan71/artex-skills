@@ -1,6 +1,6 @@
 ---
 name: stateful-api-workflow-tester
-description: Process saved API testing evidence or produce offline fixture definitions.
+description: Order API workflow dependencies and check recorded synthetic state transitions.
 compatibility: Linux, Python 3 and libseccomp.so.2 with the ARTEX API evidence bundle.
 ---
 

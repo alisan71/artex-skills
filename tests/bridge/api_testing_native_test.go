@@ -44,6 +44,11 @@ func TestNativeAPITestingEvidence(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(stage, "input.json"), input, 0644); err != nil {
 		t.Fatal(err)
 	}
+	for path, mode := range map[string]os.FileMode{stage: 0755, filepath.Join(stage, "input.json"): 0644} {
+		if err := os.Chmod(path, mode); err != nil {
+			t.Fatal(err)
+		}
+	}
 	if err := os.Symlink("input.json", filepath.Join(stage, "link.json")); err != nil {
 		t.Fatal(err)
 	}

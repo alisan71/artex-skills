@@ -1,6 +1,6 @@
 ---
 name: api-authorization-auditor
-description: Process saved API testing evidence or produce offline fixture definitions.
+description: Compare explicit API authorization policy with saved data and side-effect assertions.
 compatibility: Linux, Python 3 and libseccomp.so.2 with the ARTEX API evidence bundle.
 ---
 
