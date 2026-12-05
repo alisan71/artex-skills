@@ -17,7 +17,8 @@
     "reuse_gate": "Reject symlinks at every path component with root-relative open, bound bytes for both entry points, and test direct and tree inputs against synthetic links.",
     "runtime_reproduced": false,
     "phase4_remediation_evidence": "Single-file anchored no-follow read verified with an independent fixture control. Recursive scanner path remains open.",
-    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md"
+    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md",
+    "phase5_status": "OPEN_UPSTREAM_FIX_NOT_VERIFIED"
   },
   {
     "id": "SEC-002",
@@ -37,7 +38,8 @@
     "reuse_gate": "Emit rule ID, redacted relative location and status only. Test that no substring of the synthetic secret appears in output.",
     "runtime_reproduced": false,
     "phase4_remediation_evidence": "Independent allowlisted scanner record omits match text and raw paths. Upstream formatters remain unchanged.",
-    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md"
+    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md",
+    "phase5_status": "OPEN_UPSTREAM_FIX_NOT_VERIFIED"
   },
   {
     "id": "SEC-003",
@@ -57,6 +59,7 @@
     "reuse_gate": "Use capped reads and explicit nesting/error limits and test malformed, deep and oversized synthetic SBOMs.",
     "runtime_reproduced": false,
     "phase4_remediation_evidence": "Independent SBOM byte and depth guard passed synthetic denial cases. Upstream caller remains unchanged.",
-    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md"
+    "phase4_reference": "audits/security/PHASE4-REMEDIATIONS.md",
+    "phase5_status": "OPEN_UPSTREAM_FIX_NOT_VERIFIED"
   }
 ]

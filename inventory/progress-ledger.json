@@ -91,7 +91,7 @@
       "repository": "BaaRai/ARTEX",
       "pinned_sha": "0c818cad9d1814454114454a7bafb90535301d85",
       "inspection": "PARTIAL",
-      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client. Five pinned runner tests and one evidence bridge test passed with test backends.",
+      "reason": "Skill manager, path confinement, Norma binding, activation index and runner request validation; traced Docker workspace bind, exec channel and REST client. Five pinned runner tests and one evidence bridge test passed with test backends. Actual DockerBackend ran two disposable HAR tasks through the pinned runner handler.",
       "evidence_paths": [
         "LICENSE",
         "agent/skill_index_test.go",
@@ -111,9 +111,14 @@
         "server/server.go",
         "server/server_mgmt.go",
         "sandbox/client.go",
-        "sandbox/docker.go"
+        "sandbox/docker.go",
+        "server/routes.go",
+        "server/workspace.go",
+        "server/manager.go",
+        "server/engine.go",
+        "cmd/artex-exec-wrap/main.go"
       ],
-      "remaining_work": "Launch an isolated real backend task and validate authorized staging, mount isolation, capture and cleanup.",
+      "remaining_work": "Verify panel principal ownership and artifact ACLs, execution-bound result persistence and retrieval, explicit cancellation, and replay in a disposable panel/PostgreSQL test.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
     {
@@ -492,7 +497,7 @@
       "repository": "haralyzer/haralyzer",
       "pinned_sha": "29ffe0d2e26dc97b2adaa329328beb228ba8c356",
       "inspection": "PARTIAL",
-      "reason": "HAR parser, HTTP object models, packaging and selected tests; one pinned entry point exercised with synthetic offline fixtures. Deterministic HAR-to-projection flow passed in offline Docker and through the runner test bridge.",
+      "reason": "HAR parser, HTTP object models, packaging and selected tests; one pinned entry point exercised with synthetic offline fixtures. Deterministic HAR-to-projection flow passed in offline Docker and through the runner test bridge. Synthetic HAR worker validated through the actual ARTEX Docker backend.",
       "evidence_paths": [
         "LICENSE.txt",
         "haralyzer/__init__.py",
@@ -533,5 +538,6 @@
     }
   ],
   "phase3_baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b",
-  "phase4_baseline": "f25ede162cacd4565717e8e6acbd295446c24939"
+  "phase4_baseline": "f25ede162cacd4565717e8e6acbd295446c24939",
+  "phase5_baseline": "1ac10336dc95e981963987afa5f0cd935f1dc8d7"
 }

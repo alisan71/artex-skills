@@ -9,3 +9,7 @@ Docker maps the task-specific host directory into /workspace. The exec request p
 Docker demultiplexes bounded output and reports exit status, truncation and timeout. The agent formats stdout and stderr together and maps timeout and nonzero exit into tool errors. A JSON adapter should consume structured runner output or a controlled artifact, with explicit checks for exit status, timeout and truncation. [Docker capture](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/sandbox/docker.go#L715-L757) · [Tool result](https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/agent/sandbox.go#L165-L194)
 
 The local [projection](../tools/evidence/project.py) validates a confined staged basename and emits structured JSON. Its fixture tests exercised the handoff contract in a local temporary directory. ARTEX backend mounting, staging authorization, captured output, and effective permissions remain unverified at runtime.
+
+## Phase 5 actual Docker backend
+
+The pinned DockerBackend ran two synthetic HAR tasks through the actual runner HTTP handler. Verified behavior includes per-task worker mounts, the execution wrapper, structured synchronous output, timeout and truncation, and deleting one task while its sibling remained usable. Staging was operator-controlled. Panel task ownership, artifact/API isolation, execution-bound result persistence and explicit cancellation remain open. [Phase 5 evidence](../reports/PHASE5-NATIVE-INTEGRATION.md)

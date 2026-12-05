@@ -6,7 +6,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": true,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "browser-controls",
@@ -15,7 +16,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "framework-patch-review",
@@ -24,7 +26,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "runtime-patch-review",
@@ -33,7 +36,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "secret-scanner",
@@ -42,7 +46,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "sbom-check",
@@ -51,7 +56,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "haralyzer",
@@ -60,7 +66,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": true,
-    "phase4_runtime_evidence": "PINNED_RUNNER_TEST_BACKEND_AND_DOCKER_WORKER"
+    "phase4_runtime_evidence": "PINNED_RUNNER_TEST_BACKEND_AND_DOCKER_WORKER",
+    "phase5_runtime_evidence": "ACTUAL_DOCKERBACKEND_SYNTHETIC_HAR"
   },
   {
     "id": "postman-collection",
@@ -69,7 +76,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "oasdiff-flatten",
@@ -78,7 +86,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "redocly-stats",
@@ -87,7 +96,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "sarif-helpers",
@@ -96,7 +106,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": true,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "semgrep-sarif-merge",
@@ -105,7 +116,8 @@
     "runtime_validated": false,
     "adapter_status": "REQUIRED_FOR_EXECUTION",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   },
   {
     "id": "sarif-object-model",
@@ -114,6 +126,7 @@
     "runtime_validated": false,
     "adapter_status": "UNVERIFIED",
     "standalone_fixture_validated": false,
-    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH"
+    "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
+    "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE"
   }
 ]

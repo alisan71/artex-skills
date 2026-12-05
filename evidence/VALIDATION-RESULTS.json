@@ -1,10 +1,9 @@
 {
   "baseline_reconciled": "PASS",
   "inventory_consistency": "PASS",
-  "source_hashes": "PASS",
   "local_links": "PASS",
   "public_content_screen": "PASS",
-  "python_passed": 17,
-  "pinned_go_passed": 9,
+  "actual_backend_passed": 1,
+  "python_regressions_passed": 17,
   "full_native_runtime_verified": false
 }
