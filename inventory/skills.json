@@ -605,5 +605,38 @@
     "phase7_area": "reporting",
     "phase7_rationale": "Useful reporting structure, with no deterministic execution advantage.",
     "phase7_license_notice": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/LICENSE"
+  },
+  {
+    "id": "artex-pro-markdown-fences",
+    "repository": "wpsec/ARTEX-Pro",
+    "path": "tools/report-eval/evaluate.py",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "reference": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py",
+    "category": "Deterministic executable utility",
+    "input": "Bounded UTF-8 Markdown stdin",
+    "output": "JSON formatting metadata and exit code",
+    "requirements": [
+      "Python 3 standard library"
+    ],
+    "network": "none",
+    "permissions": "stdin and stdout",
+    "authentication": "none",
+    "deterministic": true,
+    "llm": "NO_LLM_REQUIRED",
+    "paid_services": false,
+    "executable": true,
+    "prompt_only": false,
+    "tests": "tests/test_artex_pro_report_fences.py",
+    "compatibility": "ADAPTER_REQUIRED",
+    "disposition": "REUSE_WITH_ADAPTER",
+    "licensing": "MODIFICATION_ALLOWED_WITH_OBLIGATIONS",
+    "limitations": "Formatting check only",
+    "security_review": "Input bounded; stdout contains counts and verdict only",
+    "phase3_validation": null,
+    "name": "Markdown fence check",
+    "phase7_selection": null,
+    "phase7_area": null,
+    "phase7_rationale": null,
+    "phase7_license_notice": null
   }
 ]

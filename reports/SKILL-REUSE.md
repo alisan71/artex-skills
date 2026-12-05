@@ -1,0 +1,5 @@
+# Skill and orchestration reuse
+
+The pinned tree records 12 skill documents. The host includes bundle-load and archive-upload tests. The skill notices distinguish Strix-derived Apache material, other adapted instructions, and OWASP taxonomy terms. No bulk skill snapshot was copied. [Bundle tests](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/bundled_skills_test.go) · [Upload tests](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/skill_upload_test.go) · [Skill notices](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/skills/THIRD-PARTY-NOTICES.txt)
+
+Norma v0.4.13 compatibility remains unverified for ARTEX-Pro bundles. Reuse the published Phase 7 pack and the current ARTEX runner test evidence for bounded offline processing. The Markdown formatting check is an independent stdin utility and needs a small bounded staged-file handoff for runner use. It requires no Norma dependency for standalone operation.

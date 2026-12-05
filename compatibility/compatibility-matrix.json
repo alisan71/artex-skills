@@ -214,5 +214,17 @@
     "phase5_runtime_evidence": null,
     "phase6_runtime_evidence": null,
     "phase7_selection": "REFERENCE_ONLY"
+  },
+  {
+    "id": "artex-pro-markdown-fences",
+    "status": "ADAPTER_REQUIRED",
+    "source": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py",
+    "runtime_validated": false,
+    "adapter_status": "REQUIRED_FOR_EXECUTION",
+    "standalone_fixture_validated": true,
+    "phase4_runtime_evidence": null,
+    "phase5_runtime_evidence": null,
+    "phase6_runtime_evidence": null,
+    "phase7_selection": null
   }
 ]

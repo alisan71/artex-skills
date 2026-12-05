@@ -641,12 +641,14 @@
       "components": [
         "sarif-helpers",
         "redocly-stats",
-        "cloudflare-findings-validator"
+        "cloudflare-findings-validator",
+        "artex-pro-markdown-fences"
       ],
       "sources": [
         "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
         "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
-        "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs"
+        "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs",
+        "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py"
       ],
       "preferred_reviewed_candidate": "sarif-helpers"
     },

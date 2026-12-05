@@ -17,3 +17,4 @@ cloudflare-coverage-validator,ADAPTER_REQUIRED,https://github.com/cloudflare/sec
 codeql-db-quality,ADAPTER_REQUIRED,https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/scripts/check_db_quality.py,false,UNVERIFIED,false,,,,DEFERRED
 manifest-dependency-auditor,ADAPTER_REQUIRED,https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/dep_scanner.py,false,UNVERIFIED,false,,,,REJECTED_AS_SHIPPED
 report-regressions,UNVERIFIED,https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/report-regressions/SKILL.md,false,UNVERIFIED,false,,,,REFERENCE_ONLY
+artex-pro-markdown-fences,ADAPTER_REQUIRED,https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py,false,REQUIRED_FOR_EXECUTION,true,,,,

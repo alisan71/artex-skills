@@ -8,13 +8,13 @@
   "unavailable": 2,
   "redirected": 2,
   "source_blobs": 127,
-  "cataloged_components": 18,
-  "executable_components": 16,
+  "cataloged_components": 19,
+  "executable_components": 17,
   "prompt_only_cataloged": 1,
   "native_verified": 0,
-  "confirmed_adapter_count": 12,
+  "confirmed_adapter_count": 13,
   "compatibility_unverified": 2,
-  "no_llm_required": 17,
+  "no_llm_required": 18,
   "redistributed_files": 0,
   "verified_redistributable_components": 0,
   "components_with_open_findings": 2,
@@ -43,5 +43,8 @@
   "phase6_python_regression_tests_passed": 17,
   "phase7_selected": 6,
   "phase7_skill_document_paths": 3450,
-  "phase7_distinct_skill_document_blobs": 3331
+  "phase7_distinct_skill_document_blobs": 3331,
+  "phase8_extracted_components": 1,
+  "phase8_pinned_source_blobs": 26,
+  "phase8_local_tests_passed": 20
 }

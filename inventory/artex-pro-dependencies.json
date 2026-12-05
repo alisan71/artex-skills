@@ -1,0 +1,113 @@
+[
+  {
+    "component": "zap-lifecycle",
+    "runtime": [
+      "ZAP 2.17.0",
+      "ZAP MCP add-on 0.4.0",
+      "JVM",
+      "Go application lifecycle"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_process_linux.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_process_linux_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/Dockerfile",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/THIRD_PARTY_NOTICES.md"
+    ],
+    "redistribution": "REFERENCE_ONLY"
+  },
+  {
+    "component": "mcp-http-sse",
+    "runtime": [
+      "Go",
+      "Norma v0.4.3",
+      "ARTEX-Pro DB/registry"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/mcphttp/client.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/mcphttp/client_sse_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcpdiscover.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcp_secrets.go"
+    ],
+    "redistribution": "REFERENCE_ONLY"
+  },
+  {
+    "component": "mcp-stdio",
+    "runtime": [
+      "Go",
+      "Norma v0.4.3"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcpdiscover.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/go.mod"
+    ],
+    "redistribution": "REFERENCE_ONLY"
+  },
+  {
+    "component": "browser-playwright",
+    "runtime": [
+      "Node.js",
+      "Playwright CLI",
+      "Playwright MCP",
+      "Chromium"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/skills/playwright-cli/SKILL.md",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/Dockerfile"
+    ],
+    "redistribution": "LICENSE_UNCLEAR"
+  },
+  {
+    "component": "bundled-skill-loader",
+    "runtime": [
+      "Go",
+      "Norma v0.4.3",
+      "ARTEX-Pro host and archive handling"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/bundled_skills_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/skill_zip.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/skill_upload_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/skills/THIRD-PARTY-NOTICES.txt",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/go.mod"
+    ],
+    "redistribution": "REFERENCE_ONLY"
+  },
+  {
+    "component": "process-supervision",
+    "runtime": [
+      "Go",
+      "OS signal APIs"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_process_linux.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap.go"
+    ],
+    "redistribution": "REFERENCE_ONLY"
+  },
+  {
+    "component": "report-export",
+    "runtime": [
+      "Go host database models or Python evaluator dependencies"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/report/report.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/report/findings.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py"
+    ],
+    "redistribution": "REFERENCE_ONLY"
+  },
+  {
+    "component": "markdown-fences",
+    "runtime": [
+      "Python 3 standard library"
+    ],
+    "source": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/LICENSE",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/NOTICE.md"
+    ],
+    "redistribution": "MODIFICATION_ALLOWED_WITH_OBLIGATIONS"
+  }
+]

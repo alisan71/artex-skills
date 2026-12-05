@@ -1,11 +1,8 @@
 {
   "baseline_checksum": "PASS",
   "json_csv_consistency": "PASS",
-  "catalog_counts_and_source_references": "PASS",
-  "new_source_blob_and_sha256_checks": "PASS",
-  "local_links_and_publication_screen": "PASS",
-  "local_regression_passed": 16,
-  "container_tests_skipped": 1,
-  "upstream_code_executed": false,
-  "upstream_source_redistributed": false
+  "source_blob_and_attribution_checks": "PASS",
+  "local_links_and_screen": "PASS",
+  "local_tests_passed": 20,
+  "optional_container_tests_skipped": 1
 }

@@ -1,0 +1,18 @@
+{
+  "baseline": "bb834c500a81ad38d46e775b30ed6b0817440dea",
+  "upstream_commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+  "status": "PARTIAL",
+  "tracked_tree_entries": 835,
+  "pinned_component_blobs": 26,
+  "extracted_components": 1,
+  "python_tests_passed": 20,
+  "python_tests_failed": 0,
+  "optional_upstream_container_test_skipped": 1,
+  "upstream_programs_executed": false,
+  "standalone_extraction_validated": true,
+  "zap_runtime_validated": false,
+  "browser_runtime_validated": false,
+  "mcp_runtime_validated": false,
+  "norma_runtime_validated": false,
+  "open_findings": 3
+}

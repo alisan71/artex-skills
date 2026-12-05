@@ -1,0 +1,169 @@
+[
+  {
+    "id": "zap-lifecycle",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_process_linux.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_process_linux_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/Dockerfile",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/THIRD_PARTY_NOTICES.md"
+    ],
+    "license_decision": "REFERENCE_ONLY",
+    "contract": "Application-owned local ZAP process startup, readiness and teardown. No standalone structured alert export contract was established.",
+    "dependencies": [
+      "ZAP 2.17.0",
+      "ZAP MCP add-on 0.4.0",
+      "JVM",
+      "Go application lifecycle"
+    ],
+    "configuration": "Embedded opt-in process startup",
+    "security_and_adaptation": "Separate live security-tool invocation from offline evidence import. Image references are version tags. Operator-side lifecycle, a verified artifact format and a passive-only boundary remain open.",
+    "test_status": "Upstream test source located; no upstream code executed",
+    "ready": false
+  },
+  {
+    "id": "mcp-http-sse",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/mcphttp/client.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/mcphttp/client_sse_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcpdiscover.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcp_secrets.go"
+    ],
+    "license_decision": "REFERENCE_ONLY",
+    "contract": "Transport-specific connection/discovery clients and schema wrappers in an application registry.",
+    "dependencies": [
+      "Go",
+      "Norma v0.4.3",
+      "ARTEX-Pro DB/registry"
+    ],
+    "configuration": "Connection transport and authentication metadata",
+    "security_and_adaptation": "Do not treat discovered tools as trusted capabilities. Reuse an existing confined client if a read-only evidence contract is established.",
+    "test_status": "Legacy-SSE test source present; no transport runtime tests",
+    "ready": false
+  },
+  {
+    "id": "mcp-stdio",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcpdiscover.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/go.mod"
+    ],
+    "license_decision": "REFERENCE_ONLY",
+    "contract": "Configured child process and environment passed to Norma stdio transport.",
+    "dependencies": [
+      "Go",
+      "Norma v0.4.3"
+    ],
+    "configuration": "Program and argument list configured by operator",
+    "security_and_adaptation": "Requires a separately approved executable, environment filtering and bounded I/O. No reuse approval for general agent invocation.",
+    "test_status": "No stdio runtime test",
+    "ready": false
+  },
+  {
+    "id": "browser-playwright",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/skills/playwright-cli/SKILL.md",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/Dockerfile"
+    ],
+    "license_decision": "LICENSE_UNCLEAR",
+    "contract": "CLI guidance packaged with separate browser MCP tooling. No standalone confined HAR worker was established.",
+    "dependencies": [
+      "Node.js",
+      "Playwright CLI",
+      "Playwright MCP",
+      "Chromium"
+    ],
+    "configuration": "Supplied capture files are suitable for the existing verified HAR pipeline",
+    "security_and_adaptation": "Build uses floating browser packages. Pin package and browser digests before licensing or runtime clearance. Keep raw HAR and session state private.",
+    "test_status": "No browser runtime test",
+    "ready": false
+  },
+  {
+    "id": "bundled-skill-loader",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/bundled_skills_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/skill_zip.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/skill_upload_test.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/skills/THIRD-PARTY-NOTICES.txt",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/go.mod"
+    ],
+    "license_decision": "REFERENCE_ONLY",
+    "contract": "Skill directory and archive tests around the host loader and agent instructions.",
+    "dependencies": [
+      "Go",
+      "Norma v0.4.3",
+      "ARTEX-Pro host and archive handling"
+    ],
+    "configuration": "Bundled package discovery",
+    "security_and_adaptation": "Recheck per-file rights and v0.4.13 execution requirements. Metadata loading and companion execution need separate evidence.",
+    "test_status": "Upstream tests inspected; no package loaded",
+    "ready": false
+  },
+  {
+    "id": "process-supervision",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap_process_linux.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/cmd/artex/zap.go"
+    ],
+    "license_decision": "REFERENCE_ONLY",
+    "contract": "Host-owned child termination and scratch cleanup tied to the application.",
+    "dependencies": [
+      "Go",
+      "OS signal APIs"
+    ],
+    "configuration": "Platform-dependent process ownership",
+    "security_and_adaptation": "No independent process package adopted. Existing pinned ARTEX runner already supplies bounded fixture execution and timeout handling.",
+    "test_status": "No new lifecycle runtime test",
+    "ready": false
+  },
+  {
+    "id": "report-export",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/report/report.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/report/findings.go",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py"
+    ],
+    "license_decision": "REFERENCE_ONLY",
+    "contract": "Host-specific Go Markdown and CSV exporters plus a larger evaluator with offline and live branches.",
+    "dependencies": [
+      "Go host database models or Python evaluator dependencies"
+    ],
+    "configuration": "Host report DTO and evidence corpus",
+    "security_and_adaptation": "Preserve existing Evidence Projection v1.0. Separate raw report material from any public output; review filesystem and rendering constraints before adapting the full exporter.",
+    "test_status": "New full-export tests not run",
+    "ready": false
+  },
+  {
+    "id": "markdown-fences",
+    "repository": "wpsec/ARTEX-Pro",
+    "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+    "sources": [
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/LICENSE",
+      "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/NOTICE.md"
+    ],
+    "license_decision": "MODIFICATION_ALLOWED_WITH_OBLIGATIONS",
+    "contract": "Bounded UTF-8 Markdown on stdin. Emits JSON fence counts and balance plus an exit status.",
+    "dependencies": [
+      "Python 3 standard library"
+    ],
+    "configuration": "None; caller controls stdin",
+    "security_and_adaptation": "No filesystem inputs, network or subprocesses. Metadata only; a nonzero result flags unbalanced fences or invalid input. No claim of full Markdown parsing.",
+    "test_status": "Four original synthetic tests passed",
+    "ready": true
+  }
+]

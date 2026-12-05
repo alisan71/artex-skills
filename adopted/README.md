@@ -9,3 +9,5 @@ This is a pinned adoption index. Six selected implementations are grouped by the
 - [Reporting](reporting/README.md) validates findings and coverage ledgers.
 
 Adoption lists include exact source and applicable notice links. The repository redistributes no upstream source. Install or copy selected files only from an independently verified upstream checkout and observe its downstream obligations. The pack groups are limited to selected components with recorded evidence. See [adoption gates](../reports/SKILL-ADOPTION-PLAN.md).
+
+[ARTEX-Pro report formatting check](artex-pro/README.md) is available as a standalone, licensed extraction.

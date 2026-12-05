@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/wpsec/ARTEX-Pro",
+  "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+  "component": "markdown-fences",
+  "original": "https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/tools/report-eval/evaluate.py#L502-L518",
+  "license": "AGPL-3.0-only",
+  "changes": "Unmodified helper body extracted into standalone source with authored size-bounded stdin and JSON CLI. License and project notice included verbatim.",
+  "runtime_dependencies": [
+    "Python 3 standard library"
+  ],
+  "manifest": "evidence/PHASE8-SOURCE-MANIFEST.json"
+}

@@ -1,0 +1,5 @@
+# MCP integration assessment
+
+ARTEX-Pro separates Norma-backed stdio from its HTTP and legacy SSE paths. Its discovery layer returns registered tool descriptors. Initialization, listing, invocation and close handling appear in the HTTP client. Legacy SSE establishes a separate receiving stream and correlates responses. Transport compatibility and permission enforcement require testing with the intended pinned runtime. [Dispatch](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/server/mcpdiscover.go) · [HTTP and SSE](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/mcphttp/client.go) · [SSE test source](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/mcphttp/client_sse_test.go)
+
+The upstream dependency is Norma v0.4.3. The destination research pins v0.4.13. Leave clients and automatic tool registration unadopted. Evidence transport can be assessed separately with a fixed, read-only contract, schema checks and bounded results. [Module manifest](https://github.com/wpsec/ARTEX-Pro/blob/1bc088e1a0edab7db58d6eaafa63c58dda3dfef6/go.mod)

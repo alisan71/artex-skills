@@ -7,3 +7,7 @@ Across 47 repository records, the 45 accessible pinned trees contain 3450 regula
 Haralyzer and the already exercised authorization and SARIF entries are best for immediate isolated evidence use. Full native compatibility remains unverified. No upstream code ran during Phase 7 and no upstream source was redistributed. The three prior security findings remain open.
 
 [Adopted pack](../adopted/README.md) · [Selection report](SKILL-SELECTION.md) · [Gap analysis](REUSE-AND-GAP-ANALYSIS.md) · [Discovery screen](../inventory/skill-discovery-screen.json)
+
+## Phase 8 component extraction
+
+**PARTIAL.** One independently usable AGPL extraction passed four synthetic tests. The Markdown fence check accepts bounded UTF-8 on stdin and returns formatting metadata. Standalone ZAP, browser, and MCP runtime integrations remain unverified. Phase 8 preserves prior evidence and leaves all three security findings open. [Extraction report](ARTEX-PRO-EXTRACTION.md) · [Test evidence](../evidence/PHASE8-RESULTS.json)
