@@ -1,0 +1,306 @@
+{
+  "method": "git ls-remote --symref against recorded canonical URLs; GitHub REST metadata corroborates failed HEAD queries and recorded redirects",
+  "observed_at": "2026-12-05T20:06:04.981621+00:00",
+  "records": [
+    {
+      "seed": "wpsec/ARTEX-Pro",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6"
+    },
+    {
+      "seed": "chu0119/Pojun",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "488d04273c8638f72573f17137aca7844ff049e1"
+    },
+    {
+      "seed": "chu0119/pojun-skill",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "ecc5dad9f036d3ac19382883459f1ad63c9ae275"
+    },
+    {
+      "seed": "ADENH/artex-skill",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "b82e18f4e59e916702a14255586f76d78b6516f6"
+    },
+    {
+      "seed": "EnglandLobster/artex-cli",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "832a1113678a7e8b5542f1b8a3c899bd31eb9113"
+    },
+    {
+      "seed": "detreaba/artex-community-skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d"
+    },
+    {
+      "seed": "blah-blah-cell/artex-nexus",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "29e79568cd852be7e15fa5b44a929b187bb48ad3"
+    },
+    {
+      "seed": "BaaRai/ARTEX",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "8f2fd634be17e58995043159813642654e3c22c5"
+    },
+    {
+      "seed": "TATHPE/ARTEX-Endfield",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "0f8cdcdee80550881c8940c5c8a4747b84852650"
+    },
+    {
+      "seed": "azrielnan/artex-ko-main",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "cee8a909fad7d23f997c4accdb6106d59365e1dd"
+    },
+    {
+      "seed": "skilfoy/ARTEX-English",
+      "status": "RESOLVED",
+      "default_branch": "next",
+      "head": "8836884c74b03945f78cf0d46fa9b6772591a926"
+    },
+    {
+      "seed": "hmruu/ARTEX-Magisk",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "c8187084c74bbe0b53be439d84af6fee85071f24"
+    },
+    {
+      "seed": "EvilFreelancer/secas",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "e2172a0d1aa0e20ef83f5694febc66145cdbc338"
+    },
+    {
+      "seed": "trilwu/secskills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84"
+    },
+    {
+      "seed": "hardw00t/ai-security-arsenal",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "a1a68f7010a9c97b22336dcbcfde539c492a7109"
+    },
+    {
+      "seed": "0xAnalyst/hermes-cyber-skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "44b0745facf95d6d1cb89a42e97f263fbc316adc"
+    },
+    {
+      "seed": "Njones17/AI-agent-master-cyber-skills-list",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "e3fd80168f9f5c7ddd8d74bf81d803d001abda8a"
+    },
+    {
+      "seed": "mukul975/Anthropic-Cybersecurity-Skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "54a798831d2266a3ca61ce68a7acb80b81160d57"
+    },
+    {
+      "seed": "0x-Professor/Agent-Skills-Hub",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "837d16fafb88e161142d02928387cb7f9057b842"
+    },
+    {
+      "seed": "timsonner/agent-skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "2e67989ab64a08b97a81e1e55488a9f31d4fba4e"
+    },
+    {
+      "seed": "alirezarezvani/claude-skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+    },
+    {
+      "seed": "superagent-ai/skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "0da315b873ed141025fa601ed6e0ebe0c878d5af"
+    },
+    {
+      "seed": "transilienceai/communitytools",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "95fdc128af4ca1ae16b3226f9430f1bad97b0656"
+    },
+    {
+      "seed": "Masriyan/Claude-Code-CyberSecurity-Skill",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "47f4cbb03eb3fdd4142a4b9b67e77f90c6df985c02160c15b971297c978e44f1",
+      "metadata_status": 200,
+      "metadata_repository": "Masriyan/Claude-Code-CyberSecurity-Skill",
+      "metadata_default_branch": "main",
+      "metadata_redirect": false,
+      "confirmed_by": [
+        "git ls-remote --symref",
+        "GitHub REST commit"
+      ]
+    },
+    {
+      "seed": "pitimon/claude-cybersecurity-skill",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "3d0aaa981039c3612ea63f82ead0fca488181ee3"
+    },
+    {
+      "seed": "briiirussell/cybersecurity-skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "b19875422c1388db8c14d91ba7c1f8343e98c48b"
+    },
+    {
+      "seed": "AgriciDaniel/claude-cybersecurity",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "416c17fa09a234a1a34709d31b335d30196b9899",
+      "metadata_status": 200,
+      "metadata_repository": "AgriciDaniel/pya",
+      "metadata_default_branch": "main",
+      "metadata_redirect": true
+    },
+    {
+      "seed": "SnailSploit/Claude-Red",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "6196ba7464662de34e8744d359f175d1a7bca530"
+    },
+    {
+      "seed": "Eyadkelleh/awesome-skills-security",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "ae26985eb60c2b9e1f1b95f7af0e5c438ff85e6d"
+    },
+    {
+      "seed": "0xSteph/pentest-ai-agents",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "e5d7aa02c4c0c29a90e4789034b45e0cb7488e89"
+    },
+    {
+      "seed": "blacklanternsecurity/red-run",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "f5c070ccd4f5b1ce055f8e7ce93af8cc85b9f932"
+    },
+    {
+      "seed": "frendysanusi/claude-pentest-skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "fb9aaaa0c7316fdbb5b2635f70b38edb742e6324",
+      "metadata_status": 200,
+      "metadata_repository": "frendysanusi/agent-pentest-skills",
+      "metadata_default_branch": "main",
+      "metadata_redirect": true
+    },
+    {
+      "seed": "Stickman230/claude-pentest",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "0987f0355d1b9916c1f69ee007d75c6e3c64c625"
+    },
+    {
+      "seed": "narlyseorg/superhackers",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "5757f243c805ff84bbe45769e51584984e82e710"
+    },
+    {
+      "seed": "trailofbits/claude-skills",
+      "status": "QUERY_FAILED",
+      "default_branch": null,
+      "head": null,
+      "metadata_status": 404
+    },
+    {
+      "seed": "Autumn-27/ARTEX",
+      "status": "QUERY_FAILED",
+      "default_branch": null,
+      "head": null,
+      "metadata_status": 404
+    },
+    {
+      "seed": "reckless-huang/ARTEX",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "2c3ca4b194bfc3aa343588a0439b40ff3b362b13"
+    },
+    {
+      "seed": "trailofbits/skills",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "149d7b21f4067765b82e67029730b42d228ef4b4"
+    },
+    {
+      "seed": "cisco-ai-defense/skill-scanner",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "88da640e39d8620b49b31c36e2e45ad3ad8e9d08"
+    },
+    {
+      "seed": "NVIDIA/SkillSpector",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "9af01233e8f77a83c230829787e243e56d5c24e7"
+    },
+    {
+      "seed": "cloudflare/security-audit-skill",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+    },
+    {
+      "seed": "microsoft/sarif-python-om",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "f99b8edb126e2a4ad8a61ffee63113887a6af035"
+    },
+    {
+      "seed": "oasdiff/oasdiff",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "4f4be2455f22b81560263486f1686ee7b0b0b620"
+    },
+    {
+      "seed": "redocly/redocly-cli",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1"
+    },
+    {
+      "seed": "BaaRai/Norma",
+      "status": "RESOLVED",
+      "default_branch": "main",
+      "head": "ab72477cc131c52c93dc843f4513c8e280a821c8"
+    },
+    {
+      "seed": "haralyzer/haralyzer",
+      "status": "RESOLVED",
+      "default_branch": "master",
+      "head": "29ffe0d2e26dc97b2adaa329328beb228ba8c356"
+    },
+    {
+      "seed": "postmanlabs/postman-collection",
+      "status": "RESOLVED",
+      "default_branch": "develop",
+      "head": "42072b6c56ea9dc1c13406e974673151e8daa0b5"
+    }
+  ]
+}
