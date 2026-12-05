@@ -8,6 +8,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 	"time"
 )
@@ -61,11 +62,11 @@ func TestNativeAPITestingEvidence(t *testing.T) {
 	client := NewClient(server.URL, "disposable-fixture-key")
 	ctx, cancel := context.WithTimeout(context.Background(), 60*time.Second)
 	defer cancel()
-	run := func(name string) ExecResponse {
+	runSkill := func(t *testing.T, skill, name string) ExecResponse {
 		t.Helper()
 		res, err := client.Exec(ctx, id, ExecRequest{Workdir: "/workspace", TimeoutMS: 10000,
 			Argv: []string{"/usr/local/bin/python", "-IBS", "/fixture/tools/evidence/api_testing.py",
-				"api-coverage-analyzer", "--staged", name}})
+				skill, "--staged", name}})
 		if err != nil {
 			t.Fatal("runner exec:", err)
 		}
@@ -75,6 +76,7 @@ func TestNativeAPITestingEvidence(t *testing.T) {
 		}
 		return res
 	}
+	run := func(name string) ExecResponse { return runSkill(t, "api-coverage-analyzer", name) }
 	var report struct {
 		Schema   string `json:"schema_version"`
 		Coverage []struct {
@@ -95,4 +97,30 @@ func TestNativeAPITestingEvidence(t *testing.T) {
 			t.Fatal("invalid staged name accepted")
 		}
 	}
+	invalid := map[string]string{
+		"malformed.json": "{",
+		"oversized.json": strings.Repeat("x", (256<<10)+1),
+		"duplicate.json": `{"assessment_id":"fixture","assessment_id":"other"}`,
+	}
+	for name, value := range invalid {
+		path := filepath.Join(stage, name)
+		if err := os.WriteFile(path, []byte(value), 0644); err != nil {
+			t.Fatal(err)
+		}
+		if err := os.Chmod(path, 0644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	for _, skill := range []string{"api-coverage-analyzer", "api-test-case-generator", "api-authorization-auditor",
+		"stateful-api-workflow-tester", "api-regression-completion-auditor"} {
+		t.Run(skill, func(t *testing.T) {
+			for _, name := range []string{"link.json", "../input.json", "malformed.json", "oversized.json", "duplicate.json"} {
+				rejected := runSkill(t, skill, name)
+				if rejected.ExitCode != 2 || rejected.Stdout != "{\"error\":\"invalid_api_evidence\"}\n" {
+					t.Fatalf("%s accepted", name)
+				}
+			}
+		})
+	}
+
 }
