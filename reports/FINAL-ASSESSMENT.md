@@ -1,7 +1,9 @@
 # Final assessment
 
-**PARTIAL.** Phase 6 verified the pinned native panel HTTP handler against PostgreSQL 16.16. Two stored independent users could not log in through the panel, which authenticated the shared ARTEX operator. Native task metadata remained available after application state was reloaded over a fresh database connection. The actual Docker worker regression passed separately.
+**PARTIAL.** Phase 7 prepared six pinned, metadata-only adoption candidates. The selection reuses prior HAR, authorization and SARIF fixture evidence, advances saved browser controls, and adds two deterministic reporting validators for isolated validation.
 
-Owner-scoped staging, execution and evidence retrieval are blocked by the shared-login model. Durable execution-to-artifact binding, persisted result and timeout state, restart recovery of an evidence result, replay, cancellation and concurrency remain unverified. Full panel-to-backend integration and multi-principal safety remain unverified. All three upstream findings remain open. No upstream source was redistributed.
+Across 47 repository records, the 45 accessible pinned trees contain 3450 regular SKILL.md paths with 3331 distinct Git blob identities. These are document counts. The source-reviewed catalog has 18 distinct components, including 16 executable or library components, 1 prompt-only component and 17 with no LLM requirement for the reviewed use. The unscreened corpus cannot be assigned reliable execution, relevance or LLM counts.
 
-[Panel integration](PHASE6-NATIVE-PANEL-INTEGRATION.md) · [Gate evidence](../evidence/PHASE6-RESULTS.json) · [Progress ledger](../inventory/progress-ledger.json)
+Haralyzer and the already exercised authorization and SARIF entries are best for immediate isolated evidence use. Full native compatibility remains unverified. No upstream code ran during Phase 7 and no upstream source was redistributed. The three prior security findings remain open.
+
+[Adopted pack](../adopted/README.md) · [Selection report](SKILL-SELECTION.md) · [Gap analysis](REUSE-AND-GAP-ANALYSIS.md) · [Discovery screen](../inventory/skill-discovery-screen.json)

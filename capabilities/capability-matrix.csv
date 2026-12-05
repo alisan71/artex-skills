@@ -1,66 +1,66 @@
-id,capability,status,components,sources
-A-01,Scope normalization,UNVERIFIED,[],[]
-A-02,Authorization and policy validation,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]"
-A-03,Assessment planning,UNVERIFIED,[],[]
-A-04,Target inventory import,UNVERIFIED,[],[]
-A-05,Existing evidence import,PARTIALLY_AVAILABLE,"[""authorization-matrix"", ""browser-controls"", ""sbom-check"", ""haralyzer"", ""sarif-helpers""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"", ""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"", ""https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"", ""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py""]"
-A-06,Assessment state management,UNVERIFIED,[],[]
-B-01,HTTP evidence parsing,PARTIALLY_AVAILABLE,"[""browser-controls"", ""haralyzer""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"", ""https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py""]"
-B-02,HAR processing,AVAILABLE_WITH_ADAPTER,"[""haralyzer""]","[""https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py""]"
-B-03,OpenAPI 3.0 parsing,PARTIALLY_AVAILABLE,"[""redocly-stats"", ""oasdiff-flatten""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"", ""https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go""]"
-B-04,OpenAPI 3.1 parsing,PARTIALLY_AVAILABLE,"[""redocly-stats""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]"
-B-05,Swagger 2.0 parsing,PARTIALLY_AVAILABLE,"[""redocly-stats""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]"
-B-06,Postman collection parsing,AVAILABLE_WITH_ADAPTER,"[""postman-collection""]","[""https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js""]"
-B-07,Endpoint normalization,UNVERIFIED,[],[]
-B-08,Route inventory,UNVERIFIED,[],[]
-B-09,Parameter inventory,PARTIALLY_AVAILABLE,"[""postman-collection"", ""redocly-stats""]","[""https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js"", ""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]"
-B-10,Request and response schema analysis,UNVERIFIED,[],[]
-B-11,JavaScript route extraction,UNVERIFIED,[],[]
-B-12,API documentation processing,UNVERIFIED,[],[]
-B-13,Endpoint deduplication,UNVERIFIED,[],[]
-C-01,Authentication evidence analysis,UNVERIFIED,[],[]
-C-02,Session lifecycle analysis,UNVERIFIED,[],[]
-C-03,Cookie and token configuration review,UNVERIFIED,[],[]
-C-04,Role and permission modeling,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]"
-C-05,Authorization matrix generation,UNVERIFIED,[],[]
-C-06,Object ownership modeling,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]"
-C-07,Tenant isolation analysis,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]"
-C-08,Access-control evidence comparison,AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]"
-D-01,Input validation review,UNVERIFIED,[],[]
-D-02,Injection-related source review,UNVERIFIED,[],[]
-D-03,Business logic analysis,UNVERIFIED,[],[]
-D-04,Workflow consistency analysis,UNVERIFIED,[],[]
-D-05,Client-side security review,PARTIALLY_AVAILABLE,"[""browser-controls""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py""]"
-D-06,Sensitive information exposure review,PARTIALLY_AVAILABLE,"[""secret-scanner""]","[""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py""]"
-D-07,Security configuration review,PARTIALLY_AVAILABLE,"[""browser-controls"", ""framework-patch-review"", ""runtime-patch-review""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py""]"
-D-08,File-handling security review,UNVERIFIED,[],[]
-D-09,Dependency and component security analysis,PARTIALLY_AVAILABLE,"[""framework-patch-review"", ""runtime-patch-review"", ""sbom-check""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py"", ""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py""]"
-E-01,OWASP ZAP,UNVERIFIED,[],[]
-E-02,Burp Suite,UNVERIFIED,[],[]
-E-03,Nuclei,UNVERIFIED,[],[]
-E-04,ProjectDiscovery utilities,UNVERIFIED,[],[]
-E-05,Semgrep,UNVERIFIED,[],[]
-E-06,CodeQL,UNVERIFIED,[],[]
-E-07,Trivy,UNVERIFIED,[],[]
-E-08,Gitleaks,UNVERIFIED,[],[]
-E-09,OSV-Scanner,UNVERIFIED,[],[]
-E-10,Playwright,UNVERIFIED,[],[]
-E-11,Browser automation tools,UNVERIFIED,[],[]
-E-12,OpenAPI tooling,AVAILABLE_WITH_ADAPTER,"[""redocly-stats"", ""oasdiff-flatten""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"", ""https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go""]"
-E-13,HTTP evidence processing tools,PARTIALLY_AVAILABLE,"[""browser-controls""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py""]"
-F-01,Evidence normalization,PARTIALLY_AVAILABLE,"[""sarif-helpers""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py""]"
-F-02,Evidence deduplication,PARTIALLY_AVAILABLE,"[""sarif-helpers"", ""semgrep-sarif-merge""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"", ""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py""]"
-F-03,Finding correlation,PARTIALLY_AVAILABLE,"[""sarif-helpers""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py""]"
-F-04,False-positive reduction,UNVERIFIED,[],[]
-F-05,Finding confidence scoring,UNVERIFIED,[],[]
-F-06,Root-cause analysis,UNVERIFIED,[],[]
-F-07,Severity assessment,UNVERIFIED,[],[]
-F-08,CVSS support,UNVERIFIED,[],[]
-F-09,CWE mapping,UNVERIFIED,[],[]
-F-10,OWASP mapping,UNVERIFIED,[],[]
-F-11,Remediation recommendations,UNVERIFIED,[],[]
-F-12,Regression evidence,UNVERIFIED,[],[]
-F-13,Coverage analysis,PARTIALLY_AVAILABLE,"[""sbom-check"", ""redocly-stats""]","[""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"", ""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]"
-F-14,Report generation,PARTIALLY_AVAILABLE,"[""sarif-helpers"", ""redocly-stats""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"", ""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]"
-F-15,Evidence integrity,UNVERIFIED,[],[]
-F-16,Reproducibility,UNVERIFIED,[],[]
+id,capability,status,components,sources,preferred_reviewed_candidate
+A-01,Scope normalization,UNVERIFIED,[],[],
+A-02,Authorization and policy validation,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]",
+A-03,Assessment planning,UNVERIFIED,[],[],
+A-04,Target inventory import,UNVERIFIED,[],[],
+A-05,Existing evidence import,PARTIALLY_AVAILABLE,"[""authorization-matrix"", ""browser-controls"", ""sbom-check"", ""haralyzer"", ""sarif-helpers""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"", ""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"", ""https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"", ""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py""]",
+A-06,Assessment state management,UNVERIFIED,[],[],
+B-01,HTTP evidence parsing,PARTIALLY_AVAILABLE,"[""browser-controls"", ""haralyzer""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"", ""https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py""]",haralyzer
+B-02,HAR processing,AVAILABLE_WITH_ADAPTER,"[""haralyzer""]","[""https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py""]",haralyzer
+B-03,OpenAPI 3.0 parsing,PARTIALLY_AVAILABLE,"[""redocly-stats"", ""oasdiff-flatten""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"", ""https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go""]",
+B-04,OpenAPI 3.1 parsing,PARTIALLY_AVAILABLE,"[""redocly-stats""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]",
+B-05,Swagger 2.0 parsing,PARTIALLY_AVAILABLE,"[""redocly-stats""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]",
+B-06,Postman collection parsing,AVAILABLE_WITH_ADAPTER,"[""postman-collection""]","[""https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js""]",postman-collection
+B-07,Endpoint normalization,UNVERIFIED,[],[],
+B-08,Route inventory,UNVERIFIED,[],[],
+B-09,Parameter inventory,PARTIALLY_AVAILABLE,"[""postman-collection"", ""redocly-stats""]","[""https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js"", ""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts""]",
+B-10,Request and response schema analysis,UNVERIFIED,[],[],
+B-11,JavaScript route extraction,UNVERIFIED,[],[],
+B-12,API documentation processing,UNVERIFIED,[],[],
+B-13,Endpoint deduplication,UNVERIFIED,[],[],
+C-01,Authentication evidence analysis,UNVERIFIED,[],[],
+C-02,Session lifecycle analysis,UNVERIFIED,[],[],
+C-03,Cookie and token configuration review,UNVERIFIED,[],[],
+C-04,Role and permission modeling,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]",
+C-05,Authorization matrix generation,UNVERIFIED,[],[],
+C-06,Object ownership modeling,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]",
+C-07,Tenant isolation analysis,PARTIALLY_AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]",
+C-08,Access-control evidence comparison,AVAILABLE,"[""authorization-matrix""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py""]",authorization-matrix
+D-01,Input validation review,UNVERIFIED,[],[],
+D-02,Injection-related source review,UNVERIFIED,[],[],
+D-03,Business logic analysis,UNVERIFIED,[],[],
+D-04,Workflow consistency analysis,UNVERIFIED,[],[],
+D-05,Client-side security review,PARTIALLY_AVAILABLE,"[""browser-controls""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py""]",browser-controls
+D-06,Sensitive information exposure review,PARTIALLY_AVAILABLE,"[""secret-scanner""]","[""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py""]",
+D-07,Security configuration review,PARTIALLY_AVAILABLE,"[""browser-controls"", ""framework-patch-review"", ""runtime-patch-review""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py""]",
+D-08,File-handling security review,UNVERIFIED,[],[],
+D-09,Dependency and component security analysis,PARTIALLY_AVAILABLE,"[""framework-patch-review"", ""runtime-patch-review"", ""sbom-check"", ""manifest-dependency-auditor""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py"", ""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py"", ""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"", ""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/dep_scanner.py""]",
+E-01,OWASP ZAP,UNVERIFIED,[],[],
+E-02,Burp Suite,UNVERIFIED,[],[],
+E-03,Nuclei,UNVERIFIED,[],[],
+E-04,ProjectDiscovery utilities,UNVERIFIED,[],[],
+E-05,Semgrep,PARTIALLY_AVAILABLE,"[""sarif-helpers"", ""semgrep-sarif-merge""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"", ""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py""]",sarif-helpers
+E-06,CodeQL,PARTIALLY_AVAILABLE,"[""codeql-db-quality""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/scripts/check_db_quality.py""]",codeql-db-quality
+E-07,Trivy,UNVERIFIED,[],[],
+E-08,Gitleaks,UNVERIFIED,[],[],
+E-09,OSV-Scanner,UNVERIFIED,[],[],
+E-10,Playwright,UNVERIFIED,[],[],
+E-11,Browser automation tools,UNVERIFIED,[],[],
+E-12,OpenAPI tooling,AVAILABLE_WITH_ADAPTER,"[""redocly-stats"", ""oasdiff-flatten""]","[""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"", ""https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go""]",redocly-stats
+E-13,HTTP evidence processing tools,PARTIALLY_AVAILABLE,"[""browser-controls""]","[""https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py""]",
+F-01,Evidence normalization,PARTIALLY_AVAILABLE,"[""sarif-helpers""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py""]",sarif-helpers
+F-02,Evidence deduplication,PARTIALLY_AVAILABLE,"[""sarif-helpers"", ""semgrep-sarif-merge""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"", ""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py""]",sarif-helpers
+F-03,Finding correlation,PARTIALLY_AVAILABLE,"[""sarif-helpers""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py""]",
+F-04,False-positive reduction,UNVERIFIED,[],[],
+F-05,Finding confidence scoring,UNVERIFIED,[],[],
+F-06,Root-cause analysis,UNVERIFIED,[],[],
+F-07,Severity assessment,UNVERIFIED,[],[],
+F-08,CVSS support,UNVERIFIED,[],[],
+F-09,CWE mapping,UNVERIFIED,[],[],
+F-10,OWASP mapping,UNVERIFIED,[],[],
+F-11,Remediation recommendations,UNVERIFIED,[],[],
+F-12,Regression evidence,PROMPT_ONLY,"[""report-regressions""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/report-regressions/SKILL.md""]",report-regressions
+F-13,Coverage analysis,PARTIALLY_AVAILABLE,"[""sbom-check"", ""redocly-stats"", ""cloudflare-coverage-validator""]","[""https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"", ""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"", ""https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-coverage-ledger.cjs""]",cloudflare-coverage-validator
+F-14,Report generation,PARTIALLY_AVAILABLE,"[""sarif-helpers"", ""redocly-stats"", ""cloudflare-findings-validator""]","[""https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"", ""https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"", ""https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs""]",sarif-helpers
+F-15,Evidence integrity,PARTIALLY_AVAILABLE,"[""cloudflare-findings-validator""]","[""https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs""]",cloudflare-findings-validator
+F-16,Reproducibility,UNVERIFIED,[],[],

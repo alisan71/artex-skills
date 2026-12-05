@@ -970,5 +970,176 @@
     "blob": "8dc0b53edce1b1930426d884fc3f12cadb68fbf5",
     "sha256": "80d69fb826bc8742a3e321619030781621ab5c33c74dd1df48fbb5f2d4f57c55",
     "url": "https://github.com/BaaRai/ARTEX/blob/0c818cad9d1814454114454a7bafb90535301d85/docker-compose.yml"
+  },
+  {
+    "repository": "cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "LICENSE",
+    "bytes": 1078,
+    "blob": "6dbc9ecb3a5b9080e95b962869e8c7ab16cfdc20",
+    "sha256": "e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391",
+    "url": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE"
+  },
+  {
+    "repository": "cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "skills/security-audit/report-schema.json",
+    "bytes": 14494,
+    "blob": "55815a3687a45fff63d8ebf20068611bd6ad6d9a",
+    "sha256": "6575c9de4a62255699ea052ebf9a49ebfb373a32891bcd89af6f55cc84b35519",
+    "url": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/report-schema.json"
+  },
+  {
+    "repository": "cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "skills/security-audit/validate-coverage-ledger.cjs",
+    "bytes": 33522,
+    "blob": "0ef58657bef18b26a92321df6c8e3d31bc8e6659",
+    "sha256": "2eb280bd2e33c002916f86db9b29f9edfedb6454e5db973c766290465b868ac8",
+    "url": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-coverage-ledger.cjs"
+  },
+  {
+    "repository": "cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "skills/security-audit/validate-coverage-ledger.test.cjs",
+    "bytes": 28483,
+    "blob": "b1444f57e1b021a61175733b8c356171861c8701",
+    "sha256": "cfb9df26b03469a4279a70e7664a2a5434dd6f8c2c204e91f9b0aeb9dd71e648",
+    "url": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-coverage-ledger.test.cjs"
+  },
+  {
+    "repository": "cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "skills/security-audit/validate-findings.cjs",
+    "bytes": 28806,
+    "blob": "2843feceddb7e30bf10d6e4f7bbe6640e4c57799",
+    "sha256": "e85f232e36bfac0f866f244da50376692d6b45c690beadcb00608b0e6c8b5283",
+    "url": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs"
+  },
+  {
+    "repository": "cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "skills/security-audit/validate-findings.test.cjs",
+    "bytes": 26384,
+    "blob": "8d245b226bbe2fdf28b46b3203b99c2824039d2d",
+    "sha256": "b92001117a92c4161d43777a0ba2fa182a8a4d97f2304cc8c0cee5331497b73b",
+    "url": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.test.cjs"
+  },
+  {
+    "repository": "EvilFreelancer/secas",
+    "commit": "e2172a0d1aa0e20ef83f5694febc66145cdbc338",
+    "path": ".agents/skills/reporting-security-findings/SKILL.md",
+    "bytes": 13656,
+    "blob": "256c8d56202218e18ef7e9dd02a5162543aed86c",
+    "sha256": "daee5c56c1bffbafcb779a337c7c0c703aab71a024a2d7bccd342e04bc654a86",
+    "url": "https://github.com/EvilFreelancer/secas/blob/e2172a0d1aa0e20ef83f5694febc66145cdbc338/.agents/skills/reporting-security-findings/SKILL.md"
+  },
+  {
+    "repository": "EvilFreelancer/secas",
+    "commit": "e2172a0d1aa0e20ef83f5694febc66145cdbc338",
+    "path": "LICENSE",
+    "bytes": 11341,
+    "blob": "d83a4748d62381bb101952243c428f1f544c5a14",
+    "sha256": "011edbe438be4810a17ea350e8e4228ab9a298819147a4b88c446ca30cda6570",
+    "url": "https://github.com/EvilFreelancer/secas/blob/e2172a0d1aa0e20ef83f5694febc66145cdbc338/LICENSE"
+  },
+  {
+    "repository": "trilwu/secskills",
+    "commit": "ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84",
+    "path": "LICENSE",
+    "bytes": 1064,
+    "blob": "a0b5fbae1851c642f9e66803dbb2c4c2dfdf5dc1",
+    "sha256": "bb58968b63e7f32acfdf05be3afc320c2e8efc15eba42fa493d1ea0d0b5acadf",
+    "url": "https://github.com/trilwu/secskills/blob/ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84/LICENSE"
+  },
+  {
+    "repository": "trilwu/secskills",
+    "commit": "ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84",
+    "path": "secskills-core/skills/reporting-security-findings/SKILL.md",
+    "bytes": 13656,
+    "blob": "256c8d56202218e18ef7e9dd02a5162543aed86c",
+    "sha256": "daee5c56c1bffbafcb779a337c7c0c703aab71a024a2d7bccd342e04bc654a86",
+    "url": "https://github.com/trilwu/secskills/blob/ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84/secskills-core/skills/reporting-security-findings/SKILL.md"
+  },
+  {
+    "repository": "trailofbits/skills",
+    "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+    "path": "plugins/regression-hunt/skills/report-regressions/SKILL.md",
+    "bytes": 2381,
+    "blob": "0cbc7ff6516953d5207e8c13ea796f4c5f6a0b58",
+    "sha256": "cf17208f4a444f6be10b8661a5a60c9f893c4cce750e9cf7b2b78dfe44725c13",
+    "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/report-regressions/SKILL.md"
+  },
+  {
+    "repository": "trailofbits/skills",
+    "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+    "path": "plugins/static-analysis/skills/codeql/scripts/check_db_quality.py",
+    "bytes": 15069,
+    "blob": "7ada3a5881f28bc798511597e1b0ed000c13a6ab",
+    "sha256": "fca99a149eb4689730b7d3a3314527a5716823fb5f19b6b79114f4949b726c36",
+    "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/scripts/check_db_quality.py"
+  },
+  {
+    "repository": "trailofbits/skills",
+    "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+    "path": "plugins/static-analysis/skills/codeql/scripts/test_check_db_quality.py",
+    "bytes": 20247,
+    "blob": "ef904fcf98374e64ffff226d778bf0dfff11e12b",
+    "sha256": "842c78079bb0a033f7e3ec0d2608ac5913906c87e96132e85fb38577eb170c29",
+    "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/scripts/test_check_db_quality.py"
+  },
+  {
+    "repository": "trailofbits/skills",
+    "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+    "path": "plugins/testing-handbook-skills/skills/coverage-analysis/SKILL.md",
+    "bytes": 21004,
+    "blob": "7e171db0ccb636a40c7ae3683f91fee1c6a91272",
+    "sha256": "9f71cfaffec44f159aa333924a25cdbe3eebd221cc7c0b0175fb93794d3ecacc",
+    "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/testing-handbook-skills/skills/coverage-analysis/SKILL.md"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering/skills/dependency-auditor/SKILL.md",
+    "bytes": 4861,
+    "blob": "44c6ebd8de35dea1325cd2ed479f8ba462555fd8",
+    "sha256": "3ee895af21c1dff87cc8852c21f246b897d28a7ec9290d7b077dcaf0816d61f9",
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/SKILL.md"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering/skills/dependency-auditor/scripts/dep_scanner.py",
+    "bytes": 31256,
+    "blob": "8a5998a267505f7aa9659f81eb8b9eee5afd360c",
+    "sha256": "309abbb1fb20df6dfcea77ac0e963bd61953cb4b46de8c1a6d10cae6d88546cd",
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/dep_scanner.py"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering/skills/dependency-auditor/scripts/license_checker.py",
+    "bytes": 44397,
+    "blob": "a2d88681ac4ae870909b7a50f89d61e676d13bac",
+    "sha256": "7fa7b6d19cc8de7d38850c24d1c8970fafac9df6bd4f44f883056745bd410dc8",
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/license_checker.py"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering/skills/dependency-auditor/scripts/upgrade_planner.py",
+    "bytes": 42650,
+    "blob": "9a1ef96216b9f05ff5f753d6d83d4ac6cb4c6ecc",
+    "sha256": "fcaf65475a3376c53c345ad27137a06a99c67184a7b328129021d69f48cc870b",
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/upgrade_planner.py"
+  },
+  {
+    "repository": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "engineering/skills/dependency-auditor/test-inventory.json",
+    "bytes": 9916,
+    "blob": "c24543129fef3b568994d9272e83ee69f5c00b4a",
+    "sha256": "9eb7db72e3c66d324efe411b11f702ebedd42ac8fa89ffe7ead338b902450fd3",
+    "url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/test-inventory.json"
   }
 ]

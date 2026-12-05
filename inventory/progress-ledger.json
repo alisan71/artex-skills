@@ -168,18 +168,24 @@
     {
       "repository": "EvilFreelancer/secas",
       "pinned_sha": "e2172a0d1aa0e20ef83f5694febc66145cdbc338",
-      "inspection": "TREE_ONLY",
-      "reason": "Metadata and tree only",
-      "evidence_paths": [],
+      "inspection": "PARTIAL",
+      "reason": "Metadata and tree only Phase 7 reviewed selected defensive analysis or reporting files.",
+      "evidence_paths": [
+        ".agents/skills/reporting-security-findings/SKILL.md",
+        "LICENSE"
+      ],
       "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
     {
       "repository": "trilwu/secskills",
       "pinned_sha": "ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84",
-      "inspection": "TREE_ONLY",
-      "reason": "Metadata and tree only",
-      "evidence_paths": [],
+      "inspection": "PARTIAL",
+      "reason": "Metadata and tree only Phase 7 reviewed selected defensive analysis or reporting files.",
+      "evidence_paths": [
+        "LICENSE",
+        "secskills-core/skills/reporting-security-findings/SKILL.md"
+      ],
       "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
@@ -241,11 +247,16 @@
       "repository": "alirezarezvani/claude-skills",
       "pinned_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
       "inspection": "PARTIAL",
-      "reason": "Secret scanner and SBOM checker with existing findings revalidated",
+      "reason": "Secret scanner and SBOM checker with existing findings revalidated Phase 7 reviewed selected defensive analysis or reporting files.",
       "evidence_paths": [
         "LICENSE",
         "engineering-team/skills/senior-security/scripts/secret_scanner.py",
-        "ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
+        "ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
+        "engineering/skills/dependency-auditor/SKILL.md",
+        "engineering/skills/dependency-auditor/scripts/dep_scanner.py",
+        "engineering/skills/dependency-auditor/scripts/license_checker.py",
+        "engineering/skills/dependency-auditor/scripts/upgrade_planner.py",
+        "engineering/skills/dependency-auditor/test-inventory.json"
       ],
       "remaining_work": "Inspect additional relevant defensive skills and check file-level provenance and license exceptions.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
@@ -398,14 +409,18 @@
       "repository": "trailofbits/skills",
       "pinned_sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
       "inspection": "PARTIAL",
-      "reason": "SARIF helper and Semgrep SARIF merger with test source; one pinned entry point exercised with synthetic offline fixtures.",
+      "reason": "SARIF helper and Semgrep SARIF merger with test source; one pinned entry point exercised with synthetic offline fixtures. Phase 7 reviewed selected defensive analysis or reporting files.",
       "evidence_paths": [
         "LICENSE",
         "plugins/static-analysis/skills/sarif-parsing/SKILL.md",
         "plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
         "plugins/static-analysis/skills/sarif-parsing/resources/test_sarif_helpers.py",
         "plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py",
-        "plugins/static-analysis/skills/semgrep/scripts/test_merge_sarif.py"
+        "plugins/static-analysis/skills/semgrep/scripts/test_merge_sarif.py",
+        "plugins/regression-hunt/skills/report-regressions/SKILL.md",
+        "plugins/static-analysis/skills/codeql/scripts/check_db_quality.py",
+        "plugins/static-analysis/skills/codeql/scripts/test_check_db_quality.py",
+        "plugins/testing-handbook-skills/skills/coverage-analysis/SKILL.md"
       ],
       "remaining_work": "Inspect other defensive plugins and their upstream dependencies and licenses.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
@@ -431,9 +446,16 @@
     {
       "repository": "cloudflare/security-audit-skill",
       "pinned_sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
-      "inspection": "TREE_ONLY",
-      "reason": "Metadata and tree only",
-      "evidence_paths": [],
+      "inspection": "PARTIAL",
+      "reason": "Metadata and tree only Phase 7 reviewed selected defensive analysis or reporting files.",
+      "evidence_paths": [
+        "LICENSE",
+        "skills/security-audit/report-schema.json",
+        "skills/security-audit/validate-coverage-ledger.cjs",
+        "skills/security-audit/validate-coverage-ledger.test.cjs",
+        "skills/security-audit/validate-findings.cjs",
+        "skills/security-audit/validate-findings.test.cjs"
+      ],
       "remaining_work": "Screen the pinned tree for defensive components, then review relevant code, configurations and rights.",
       "completion_criteria": "All relevant executable components, entry points, dependencies, permissions and trust boundaries inspected at the pinned revision, with license and security evidence."
     },
@@ -548,5 +570,6 @@
   "phase3_baseline": "6220d197f9d825fe93fc0ccd144a0d958381554b",
   "phase4_baseline": "f25ede162cacd4565717e8e6acbd295446c24939",
   "phase5_baseline": "1ac10336dc95e981963987afa5f0cd935f1dc8d7",
-  "phase6_baseline": "829f1bc8d60fdca4742dc6c61972bd966741f7b1"
+  "phase6_baseline": "829f1bc8d60fdca4742dc6c61972bd966741f7b1",
+  "phase7_baseline": "50217f4f0b9d4cec97a7b535398e02375f0211c8"
 }

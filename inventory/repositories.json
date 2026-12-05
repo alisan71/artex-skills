@@ -384,8 +384,8 @@
     "skill_paths": 49,
     "script_paths": 3,
     "tree_truncated": false,
-    "source_blobs_inspected": 0,
-    "inspection": "TREE_ONLY",
+    "source_blobs_inspected": 2,
+    "inspection": "PARTIAL",
     "redistribution": "METADATA_ONLY",
     "error": null
   },
@@ -414,8 +414,8 @@
     "skill_paths": 94,
     "script_paths": 4,
     "tree_truncated": false,
-    "source_blobs_inspected": 0,
-    "inspection": "TREE_ONLY",
+    "source_blobs_inspected": 2,
+    "inspection": "PARTIAL",
     "redistribution": "METADATA_ONLY",
     "error": null
   },
@@ -624,7 +624,7 @@
     "skill_paths": 435,
     "script_paths": 955,
     "tree_truncated": false,
-    "source_blobs_inspected": 3,
+    "source_blobs_inspected": 8,
     "inspection": "PARTIAL",
     "redistribution": "METADATA_ONLY",
     "error": null
@@ -1134,7 +1134,7 @@
     "skill_paths": 99,
     "script_paths": 299,
     "tree_truncated": false,
-    "source_blobs_inspected": 6,
+    "source_blobs_inspected": 10,
     "inspection": "PARTIAL",
     "redistribution": "METADATA_ONLY",
     "error": null
@@ -1224,8 +1224,8 @@
     "skill_paths": 1,
     "script_paths": 0,
     "tree_truncated": false,
-    "source_blobs_inspected": 0,
-    "inspection": "TREE_ONLY",
+    "source_blobs_inspected": 6,
+    "inspection": "PARTIAL",
     "redistribution": "METADATA_ONLY",
     "error": null
   },

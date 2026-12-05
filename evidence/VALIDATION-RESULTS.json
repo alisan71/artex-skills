@@ -1,11 +1,11 @@
 {
-  "baseline_reconciled": "PASS",
-  "inventory_consistency": "PASS",
-  "local_links": "PASS",
-  "public_content_screen": "PASS",
-  "native_panel_passed": 1,
-  "native_docker_passed": 1,
-  "python_regressions_passed": 17,
-  "two_principal_gate": "FAIL",
-  "full_native_runtime_verified": false
+  "baseline_checksum": "PASS",
+  "json_csv_consistency": "PASS",
+  "catalog_counts_and_source_references": "PASS",
+  "new_source_blob_and_sha256_checks": "PASS",
+  "local_links_and_publication_screen": "PASS",
+  "local_regression_passed": 16,
+  "container_tests_skipped": 1,
+  "upstream_code_executed": false,
+  "upstream_source_redistributed": false
 }

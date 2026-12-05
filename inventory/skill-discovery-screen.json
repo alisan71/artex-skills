@@ -1,0 +1,384 @@
+{
+  "repositories": [
+    {
+      "repository": "wpsec/ARTEX-Pro",
+      "commit": "1bc088e1a0edab7db58d6eaafa63c58dda3dfef6",
+      "regular_skill_document_paths": 12,
+      "distinct_document_blobs": 12,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "chu0119/Pojun",
+      "commit": "31a334561e64c73d69ca78f7417ec17f15c7882f",
+      "regular_skill_document_paths": 35,
+      "distinct_document_blobs": 35,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "chu0119/pojun-skill",
+      "commit": "ecc5dad9f036d3ac19382883459f1ad63c9ae275",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "ADENH/artex-skill",
+      "commit": "b82e18f4e59e916702a14255586f76d78b6516f6",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "EnglandLobster/artex-cli",
+      "commit": "832a1113678a7e8b5542f1b8a3c899bd31eb9113",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "detreaba/artex-community-skills",
+      "commit": "6f5c5c9d37c2232550925381adcdd1fbe7cb864d",
+      "regular_skill_document_paths": 6,
+      "distinct_document_blobs": 6,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "blah-blah-cell/artex-nexus",
+      "commit": "29e79568cd852be7e15fa5b44a929b187bb48ad3",
+      "regular_skill_document_paths": 28,
+      "distinct_document_blobs": 16,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "BaaRai/ARTEX",
+      "commit": "0c818cad9d1814454114454a7bafb90535301d85",
+      "regular_skill_document_paths": 11,
+      "distinct_document_blobs": 11,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "TATHPE/ARTEX-Endfield",
+      "commit": "0f8cdcdee80550881c8940c5c8a4747b84852650",
+      "regular_skill_document_paths": 4,
+      "distinct_document_blobs": 4,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "azrielnan/artex-ko-main",
+      "commit": "cee8a909fad7d23f997c4accdb6106d59365e1dd",
+      "regular_skill_document_paths": 382,
+      "distinct_document_blobs": 382,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "skilfoy/ARTEX-English",
+      "commit": "8836884c74b03945f78cf0d46fa9b6772591a926",
+      "regular_skill_document_paths": 10,
+      "distinct_document_blobs": 10,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "hmruu/ARTEX-Magisk",
+      "commit": "c8187084c74bbe0b53be439d84af6fee85071f24",
+      "regular_skill_document_paths": 3,
+      "distinct_document_blobs": 3,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "EvilFreelancer/secas",
+      "commit": "e2172a0d1aa0e20ef83f5694febc66145cdbc338",
+      "regular_skill_document_paths": 49,
+      "distinct_document_blobs": 49,
+      "phase7_source_files": 2,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "trilwu/secskills",
+      "commit": "ca53957bcd8e3b83b5d4d190bb3ad008a4f15c84",
+      "regular_skill_document_paths": 94,
+      "distinct_document_blobs": 94,
+      "phase7_source_files": 2,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "hardw00t/ai-security-arsenal",
+      "commit": "a1a68f7010a9c97b22336dcbcfde539c492a7109",
+      "regular_skill_document_paths": 12,
+      "distinct_document_blobs": 12,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "0xAnalyst/hermes-cyber-skills",
+      "commit": "44b0745facf95d6d1cb89a42e97f263fbc316adc",
+      "regular_skill_document_paths": 19,
+      "distinct_document_blobs": 19,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "Njones17/AI-agent-master-cyber-skills-list",
+      "commit": "e3fd80168f9f5c7ddd8d74bf81d803d001abda8a",
+      "regular_skill_document_paths": 751,
+      "distinct_document_blobs": 751,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "mukul975/Anthropic-Cybersecurity-Skills",
+      "commit": "54a798831d2266a3ca61ce68a7acb80b81160d57",
+      "regular_skill_document_paths": 818,
+      "distinct_document_blobs": 818,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "0x-Professor/Agent-Skills-Hub",
+      "commit": "837d16fafb88e161142d02928387cb7f9057b842",
+      "regular_skill_document_paths": 44,
+      "distinct_document_blobs": 44,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "timsonner/agent-skills",
+      "commit": "2e67989ab64a08b97a81e1e55488a9f31d4fba4e",
+      "regular_skill_document_paths": 171,
+      "distinct_document_blobs": 171,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "regular_skill_document_paths": 435,
+      "distinct_document_blobs": 407,
+      "phase7_source_files": 5,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "superagent-ai/skills",
+      "commit": "0da315b873ed141025fa601ed6e0ebe0c878d5af",
+      "regular_skill_document_paths": 14,
+      "distinct_document_blobs": 14,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "transilienceai/communitytools",
+      "commit": "95fdc128af4ca1ae16b3226f9430f1bad97b0656",
+      "regular_skill_document_paths": 50,
+      "distinct_document_blobs": 50,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "Masriyan/Claude-Code-CyberSecurity-Skill",
+      "commit": "47f4cbb03eb3fdd4142a4b9b67e77f90c6df985c02160c15b971297c978e44f1",
+      "regular_skill_document_paths": 63,
+      "distinct_document_blobs": 39,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "pitimon/claude-cybersecurity-skill",
+      "commit": "3d0aaa981039c3612ea63f82ead0fca488181ee3",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "briiirussell/cybersecurity-skills",
+      "commit": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "regular_skill_document_paths": 42,
+      "distinct_document_blobs": 42,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "AgriciDaniel/pya",
+      "commit": "416c17fa09a234a1a34709d31b335d30196b9899",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "SnailSploit/Claude-Red",
+      "commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+      "regular_skill_document_paths": 79,
+      "distinct_document_blobs": 79,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "Eyadkelleh/awesome-skills-security",
+      "commit": "ae26985eb60c2b9e1f1b95f7af0e5c438ff85e6d",
+      "regular_skill_document_paths": 7,
+      "distinct_document_blobs": 7,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "0xSteph/pentest-ai-agents",
+      "commit": "e5d7aa02c4c0c29a90e4789034b45e0cb7488e89",
+      "regular_skill_document_paths": 0,
+      "distinct_document_blobs": 0,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "blacklanternsecurity/red-run",
+      "commit": "f5c070ccd4f5b1ce055f8e7ce93af8cc85b9f932",
+      "regular_skill_document_paths": 80,
+      "distinct_document_blobs": 80,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "frendysanusi/agent-pentest-skills",
+      "commit": "fb9aaaa0c7316fdbb5b2635f70b38edb742e6324",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "Stickman230/claude-pentest",
+      "commit": "0987f0355d1b9916c1f69ee007d75c6e3c64c625",
+      "regular_skill_document_paths": 7,
+      "distinct_document_blobs": 7,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "narlyseorg/superhackers",
+      "commit": "5757f243c805ff84bbe45769e51584984e82e710",
+      "regular_skill_document_paths": 22,
+      "distinct_document_blobs": 22,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "trailofbits/claude-skills",
+      "commit": null,
+      "regular_skill_document_paths": null,
+      "distinct_document_blobs": null,
+      "phase7_source_files": 0,
+      "scope": "BLOCKED"
+    },
+    {
+      "repository": "Autumn-27/ARTEX",
+      "commit": null,
+      "regular_skill_document_paths": null,
+      "distinct_document_blobs": null,
+      "phase7_source_files": 0,
+      "scope": "BLOCKED"
+    },
+    {
+      "repository": "reckless-huang/ARTEX",
+      "commit": "2c3ca4b194bfc3aa343588a0439b40ff3b362b13",
+      "regular_skill_document_paths": 3,
+      "distinct_document_blobs": 3,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "trailofbits/skills",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "regular_skill_document_paths": 99,
+      "distinct_document_blobs": 99,
+      "phase7_source_files": 4,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "cisco-ai-defense/skill-scanner",
+      "commit": "88da640e39d8620b49b31c36e2e45ad3ad8e9d08",
+      "regular_skill_document_paths": 38,
+      "distinct_document_blobs": 38,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "NVIDIA/SkillSpector",
+      "commit": "9af01233e8f77a83c230829787e243e56d5c24e7",
+      "regular_skill_document_paths": 34,
+      "distinct_document_blobs": 34,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "cloudflare/security-audit-skill",
+      "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "regular_skill_document_paths": 1,
+      "distinct_document_blobs": 1,
+      "phase7_source_files": 6,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "microsoft/sarif-python-om",
+      "commit": "f99b8edb126e2a4ad8a61ffee63113887a6af035",
+      "regular_skill_document_paths": 0,
+      "distinct_document_blobs": 0,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "oasdiff/oasdiff",
+      "commit": "4f4be2455f22b81560263486f1686ee7b0b0b620",
+      "regular_skill_document_paths": 0,
+      "distinct_document_blobs": 0,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "Redocly/redocly-cli",
+      "commit": "bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1",
+      "regular_skill_document_paths": 21,
+      "distinct_document_blobs": 17,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "BaaRai/Norma",
+      "commit": "ab72477cc131c52c93dc843f4513c8e280a821c8",
+      "regular_skill_document_paths": 0,
+      "distinct_document_blobs": 0,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "haralyzer/haralyzer",
+      "commit": "29ffe0d2e26dc97b2adaa329328beb228ba8c356",
+      "regular_skill_document_paths": 0,
+      "distinct_document_blobs": 0,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    },
+    {
+      "repository": "postmanlabs/postman-collection",
+      "commit": "42072b6c56ea9dc1c13406e974673151e8daa0b5",
+      "regular_skill_document_paths": 0,
+      "distinct_document_blobs": 0,
+      "phase7_source_files": 0,
+      "scope": "PINNED_TREE_COUNT_ONLY"
+    }
+  ],
+  "paths": 3450,
+  "distinct_blobs": 3331,
+  "duplicate_path_instances": 119,
+  "method": "Regular-file SKILL.md tree entries at existing pins. Exact Git blob equality. Structural discovery only; content relevance, executable status and modified-copy relationships remain unverified for unreviewed paths."
+}

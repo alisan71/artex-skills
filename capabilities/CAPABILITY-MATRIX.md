@@ -1,3 +1,3 @@
-# Capability coverage
+# Capability matrix
 
-The [matrix](capability-matrix.csv) covers all six requested domains. Availability describes the reviewed standalone checker. Native integration is tracked separately. UNVERIFIED rows need evidence before a build-or-reuse decision.
+The [matrix](capability-matrix.json) records observed coverage, pinned evidence and a preferred reviewed candidate where evidence permits. Preference means best among the reviewed set. Format acceptance, deterministic local processing and full native execution are separate claims. See the [selection report](../reports/SKILL-SELECTION.md) for reproduction and license constraints.

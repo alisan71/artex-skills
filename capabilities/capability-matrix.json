@@ -4,7 +4,8 @@
     "capability": "Scope normalization",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "A-02",
@@ -15,21 +16,24 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "A-03",
     "capability": "Assessment planning",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "A-04",
     "capability": "Target inventory import",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "A-05",
@@ -48,14 +52,16 @@
       "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
       "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py",
       "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "A-06",
     "capability": "Assessment state management",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-01",
@@ -68,7 +74,8 @@
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
       "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": "haralyzer"
   },
   {
     "id": "B-02",
@@ -79,7 +86,8 @@
     ],
     "sources": [
       "https://github.com/haralyzer/haralyzer/blob/29ffe0d2e26dc97b2adaa329328beb228ba8c356/haralyzer/assets.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": "haralyzer"
   },
   {
     "id": "B-03",
@@ -92,7 +100,8 @@
     "sources": [
       "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
       "https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-04",
@@ -103,7 +112,8 @@
     ],
     "sources": [
       "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-05",
@@ -114,7 +124,8 @@
     ],
     "sources": [
       "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-06",
@@ -125,21 +136,24 @@
     ],
     "sources": [
       "https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js"
-    ]
+    ],
+    "preferred_reviewed_candidate": "postman-collection"
   },
   {
     "id": "B-07",
     "capability": "Endpoint normalization",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-08",
     "capability": "Route inventory",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-09",
@@ -152,56 +166,64 @@
     "sources": [
       "https://github.com/postmanlabs/postman-collection/blob/42072b6c56ea9dc1c13406e974673151e8daa0b5/lib/collection/collection.js",
       "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-10",
     "capability": "Request and response schema analysis",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-11",
     "capability": "JavaScript route extraction",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-12",
     "capability": "API documentation processing",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "B-13",
     "capability": "Endpoint deduplication",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-01",
     "capability": "Authentication evidence analysis",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-02",
     "capability": "Session lifecycle analysis",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-03",
     "capability": "Cookie and token configuration review",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-04",
@@ -212,14 +234,16 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-05",
     "capability": "Authorization matrix generation",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-06",
@@ -230,7 +254,8 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-07",
@@ -241,7 +266,8 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "C-08",
@@ -252,35 +278,40 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/authorization-matrix/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": "authorization-matrix"
   },
   {
     "id": "D-01",
     "capability": "Input validation review",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-02",
     "capability": "Injection-related source review",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-03",
     "capability": "Business logic analysis",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-04",
     "capability": "Workflow consistency analysis",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-05",
@@ -291,7 +322,8 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": "browser-controls"
   },
   {
     "id": "D-06",
@@ -302,7 +334,8 @@
     ],
     "sources": [
       "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/senior-security/scripts/secret_scanner.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-07",
@@ -317,14 +350,16 @@
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py",
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py",
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-08",
     "capability": "File-handling security review",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "D-09",
@@ -333,90 +368,114 @@
     "components": [
       "framework-patch-review",
       "runtime-patch-review",
-      "sbom-check"
+      "sbom-check",
+      "manifest-dependency-auditor"
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/framework-patch-review/scripts/check.py",
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/runtime-patch-review/scripts/check.py",
-      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py"
-    ]
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
+      "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/dep_scanner.py"
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-01",
     "capability": "OWASP ZAP",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-02",
     "capability": "Burp Suite",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-03",
     "capability": "Nuclei",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-04",
     "capability": "ProjectDiscovery utilities",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-05",
     "capability": "Semgrep",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "sarif-helpers",
+      "semgrep-sarif-merge"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py"
+    ],
+    "preferred_reviewed_candidate": "sarif-helpers"
   },
   {
     "id": "E-06",
     "capability": "CodeQL",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "codeql-db-quality"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/scripts/check_db_quality.py"
+    ],
+    "preferred_reviewed_candidate": "codeql-db-quality"
   },
   {
     "id": "E-07",
     "capability": "Trivy",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-08",
     "capability": "Gitleaks",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-09",
     "capability": "OSV-Scanner",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-10",
     "capability": "Playwright",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-11",
     "capability": "Browser automation tools",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "E-12",
@@ -429,7 +488,8 @@
     "sources": [
       "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
       "https://github.com/oasdiff/oasdiff/blob/4f4be2455f22b81560263486f1686ee7b0b0b620/internal/flatten.go"
-    ]
+    ],
+    "preferred_reviewed_candidate": "redocly-stats"
   },
   {
     "id": "E-13",
@@ -440,7 +500,8 @@
     ],
     "sources": [
       "https://github.com/detreaba/artex-community-skills/blob/6f5c5c9d37c2232550925381adcdd1fbe7cb864d/skills/browser-controls/scripts/check.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-01",
@@ -451,7 +512,8 @@
     ],
     "sources": [
       "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": "sarif-helpers"
   },
   {
     "id": "F-02",
@@ -464,7 +526,8 @@
     "sources": [
       "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
       "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": "sarif-helpers"
   },
   {
     "id": "F-03",
@@ -475,70 +538,84 @@
     ],
     "sources": [
       "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
-    ]
+    ],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-04",
     "capability": "False-positive reduction",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-05",
     "capability": "Finding confidence scoring",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-06",
     "capability": "Root-cause analysis",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-07",
     "capability": "Severity assessment",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-08",
     "capability": "CVSS support",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-09",
     "capability": "CWE mapping",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-10",
     "capability": "OWASP mapping",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-11",
     "capability": "Remediation recommendations",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   },
   {
     "id": "F-12",
     "capability": "Regression evidence",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PROMPT_ONLY",
+    "components": [
+      "report-regressions"
+    ],
+    "sources": [
+      "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/report-regressions/SKILL.md"
+    ],
+    "preferred_reviewed_candidate": "report-regressions"
   },
   {
     "id": "F-13",
@@ -546,12 +623,15 @@
     "status": "PARTIALLY_AVAILABLE",
     "components": [
       "sbom-check",
-      "redocly-stats"
+      "redocly-stats",
+      "cloudflare-coverage-validator"
     ],
     "sources": [
       "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cra-readiness/skills/cra-readiness/scripts/sbom_check.py",
-      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
-    ]
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
+      "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-coverage-ledger.cjs"
+    ],
+    "preferred_reviewed_candidate": "cloudflare-coverage-validator"
   },
   {
     "id": "F-14",
@@ -559,25 +639,34 @@
     "status": "PARTIALLY_AVAILABLE",
     "components": [
       "sarif-helpers",
-      "redocly-stats"
+      "redocly-stats",
+      "cloudflare-findings-validator"
     ],
     "sources": [
       "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
-      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts"
-    ]
+      "https://github.com/Redocly/redocly-cli/blob/bd7d7d849a2d9f5505dcbd750a1ca426d5d9cee1/packages/cli/src/commands/stats/index.ts",
+      "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs"
+    ],
+    "preferred_reviewed_candidate": "sarif-helpers"
   },
   {
     "id": "F-15",
     "capability": "Evidence integrity",
-    "status": "UNVERIFIED",
-    "components": [],
-    "sources": []
+    "status": "PARTIALLY_AVAILABLE",
+    "components": [
+      "cloudflare-findings-validator"
+    ],
+    "sources": [
+      "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs"
+    ],
+    "preferred_reviewed_candidate": "cloudflare-findings-validator"
   },
   {
     "id": "F-16",
     "capability": "Reproducibility",
     "status": "UNVERIFIED",
     "components": [],
-    "sources": []
+    "sources": [],
+    "preferred_reviewed_candidate": null
   }
 ]

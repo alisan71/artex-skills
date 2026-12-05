@@ -26,5 +26,10 @@
       ],
       "decision": "Distinct implementations and equivalence rules. Keep both in the inventory. Recommend only the generic helper for the general import path."
     }
-  ]
+  ],
+  "phase7_exact_document_duplicate": {
+    "sha256": "daee5c56c1bffbafcb779a337c7c0c703aab71a024a2d7bccd342e04bc654a86",
+    "instances": 2,
+    "decision": "A pair of identical reporting prompts was excluded from the adoption shortlist. Exact equality does not establish authorship."
+  }
 }

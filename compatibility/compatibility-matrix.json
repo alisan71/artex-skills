@@ -8,7 +8,8 @@
     "standalone_fixture_validated": true,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "SELECTED"
   },
   {
     "id": "browser-controls",
@@ -19,7 +20,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "SELECTED"
   },
   {
     "id": "framework-patch-review",
@@ -30,7 +32,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "RESERVE"
   },
   {
     "id": "runtime-patch-review",
@@ -41,7 +44,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "RESERVE"
   },
   {
     "id": "secret-scanner",
@@ -52,7 +56,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "REJECTED_AS_SHIPPED"
   },
   {
     "id": "sbom-check",
@@ -63,7 +68,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "REJECTED_AS_SHIPPED"
   },
   {
     "id": "haralyzer",
@@ -74,7 +80,8 @@
     "standalone_fixture_validated": true,
     "phase4_runtime_evidence": "PINNED_RUNNER_TEST_BACKEND_AND_DOCKER_WORKER",
     "phase5_runtime_evidence": "ACTUAL_DOCKERBACKEND_SYNTHETIC_HAR",
-    "phase6_runtime_evidence": "PANEL_OWNER_FLOW_BLOCKED_SHARED_LOGIN"
+    "phase6_runtime_evidence": "PANEL_OWNER_FLOW_BLOCKED_SHARED_LOGIN",
+    "phase7_selection": "SELECTED"
   },
   {
     "id": "postman-collection",
@@ -85,7 +92,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "DEFERRED"
   },
   {
     "id": "oasdiff-flatten",
@@ -96,7 +104,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "DEFERRED"
   },
   {
     "id": "redocly-stats",
@@ -107,7 +116,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "DEFERRED"
   },
   {
     "id": "sarif-helpers",
@@ -118,7 +128,8 @@
     "standalone_fixture_validated": true,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "SELECTED"
   },
   {
     "id": "semgrep-sarif-merge",
@@ -129,7 +140,8 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "RESERVE"
   },
   {
     "id": "sarif-object-model",
@@ -140,6 +152,67 @@
     "standalone_fixture_validated": false,
     "phase4_runtime_evidence": "NOT_IN_PHASE4_RUNTIME_BATCH",
     "phase5_runtime_evidence": "OUTSIDE_PHASE5_SCOPE",
-    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE"
+    "phase6_runtime_evidence": "OUTSIDE_PHASE6_SCOPE",
+    "phase7_selection": "REFERENCE_ONLY"
+  },
+  {
+    "id": "cloudflare-findings-validator",
+    "status": "ADAPTER_REQUIRED",
+    "source": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-findings.cjs",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED",
+    "standalone_fixture_validated": false,
+    "phase4_runtime_evidence": null,
+    "phase5_runtime_evidence": null,
+    "phase6_runtime_evidence": null,
+    "phase7_selection": "SELECTED"
+  },
+  {
+    "id": "cloudflare-coverage-validator",
+    "status": "ADAPTER_REQUIRED",
+    "source": "https://github.com/cloudflare/security-audit-skill/blob/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit/validate-coverage-ledger.cjs",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED",
+    "standalone_fixture_validated": false,
+    "phase4_runtime_evidence": null,
+    "phase5_runtime_evidence": null,
+    "phase6_runtime_evidence": null,
+    "phase7_selection": "SELECTED"
+  },
+  {
+    "id": "codeql-db-quality",
+    "status": "ADAPTER_REQUIRED",
+    "source": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/scripts/check_db_quality.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED",
+    "standalone_fixture_validated": false,
+    "phase4_runtime_evidence": null,
+    "phase5_runtime_evidence": null,
+    "phase6_runtime_evidence": null,
+    "phase7_selection": "DEFERRED"
+  },
+  {
+    "id": "manifest-dependency-auditor",
+    "status": "ADAPTER_REQUIRED",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/dependency-auditor/scripts/dep_scanner.py",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED",
+    "standalone_fixture_validated": false,
+    "phase4_runtime_evidence": null,
+    "phase5_runtime_evidence": null,
+    "phase6_runtime_evidence": null,
+    "phase7_selection": "REJECTED_AS_SHIPPED"
+  },
+  {
+    "id": "report-regressions",
+    "status": "UNVERIFIED",
+    "source": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/report-regressions/SKILL.md",
+    "runtime_validated": false,
+    "adapter_status": "UNVERIFIED",
+    "standalone_fixture_validated": false,
+    "phase4_runtime_evidence": null,
+    "phase5_runtime_evidence": null,
+    "phase6_runtime_evidence": null,
+    "phase7_selection": "REFERENCE_ONLY"
   }
 ]
