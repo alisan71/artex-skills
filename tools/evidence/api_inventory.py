@@ -77,6 +77,59 @@ def openapi_parameters(op, path_item):
     return list(merged.values())
 
 
+def schema_contract(schema, depth=0):
+    """Fingerprint reviewed schema structure without copying descriptions or examples."""
+    schema = p.object_value(schema)
+    if depth >= 12:
+        raise ValueError("schema depth limit")
+    properties = p.object_value(schema.get("properties", {}))
+    if len(properties) > 64:
+        raise ValueError("schema property limit")
+    contract = {
+        "type": p.choice(schema["type"], TYPES) if "type" in schema else None,
+        "required": sorted(p.alias(name) for name in p.array(schema.get("required", []), 64)),
+        "properties": {p.alias(name): schema_contract(child, depth + 1)
+                       for name, child in sorted(properties.items())},
+    }
+    if "items" in schema:
+        contract["items"] = schema_contract(schema["items"], depth + 1)
+    if "$ref" in schema or set(schema) & {"allOf", "oneOf", "anyOf", "not"}:
+        raise ValueError("response schema must be resolved and inline")
+    return contract
+
+
+def openapi_responses(operation):
+    contracts = []
+    statuses = p.object_value(operation.get("responses", {}))
+    if len(statuses) > 64:
+        raise ValueError("response limit")
+    for status, response in sorted(statuses.items()):
+        if not re.fullmatch(r"[1-5](?:[0-9]{2}|XX)|default", status):
+            raise ValueError("invalid response status")
+        content = p.object_value(p.object_value(response).get("content", {}))
+        for mime, definition in sorted(content.items()):
+            if mime not in MIME:
+                continue
+            schema = p.object_value(definition).get("schema")
+            contracts.append({"status": status, "media_type": mime,
+                              "schema_sha256": p.stable_id([schema_contract(schema)])
+                              if schema is not None else None})
+    return contracts
+
+
+def response_contracts(row):
+    contracts = []
+    for item in rows(row, "response_contracts", 128):
+        status, digest = item.get("status"), item.get("schema_sha256")
+        if not isinstance(status, str) or not re.fullmatch(r"[1-5](?:[0-9]{2}|XX)|default", status):
+            raise ValueError("invalid response status")
+        if digest is not None and (not isinstance(digest, str) or not re.fullmatch("[a-f0-9]{64}", digest)):
+            raise ValueError("invalid schema digest")
+        contracts.append({"status": status, "media_type": p.choice(item.get("media_type"), MIME),
+                          "schema_sha256": digest})
+    return contracts
+
+
 def inventory(doc, target):
     observed = rows(doc, "operations")
     for item in rows(doc, "openapi", 16):
@@ -88,6 +141,7 @@ def inventory(doc, target):
                 op = p.object_value(path_item.get(verb.lower(), path_item.get(verb)))
                 observed.append({"method": verb, "path": path,
                                  "parameters": openapi_parameters(op, path_item),
+                                 "response_contracts": openapi_responses(op),
                                  "evidence": [dict(producer="openapi", source=source,
                                                    record_index=index)]})
     for projection in rows(doc, "projections", 16):
@@ -105,7 +159,9 @@ def inventory(doc, target):
     result = {}
     for row in p.array(observed, 256):
         op = operation(target, row)
-        endpoint = result.setdefault(op["endpoint_id"], {**op, "definitions": [], "evidence": []})
+        endpoint = result.setdefault(op["endpoint_id"], {**op, "definitions": [], "evidence": [],
+                                                         "response_contracts": []})
+        endpoint["response_contracts"].extend(response_contracts(row))
         if op["parameters"] not in endpoint["definitions"]:
             endpoint["definitions"].append(op["parameters"])
         endpoint["evidence"].extend(op["evidence"])
@@ -127,6 +183,8 @@ def inventory(doc, target):
                         endpoint["conflicting_parameters"].append({"location": location, "name": name})
                 combined[field] = next(iter(values)) if len(values) == 1 else None
             endpoint["parameters"].append(combined)
+        contracts = {p.stable_id(item): item for item in endpoint["response_contracts"]}
+        endpoint["response_contracts"] = [contracts[key] for key in sorted(contracts)]
         refs = {tuple(ref.values()): ref for ref in endpoint["evidence"]}
         endpoint["evidence"] = [refs[key] for key in sorted(refs)]
     return [result[key] for key in sorted(result)]
@@ -141,6 +199,23 @@ def http_url(value):
     if not isinstance(value, str) or any(ord(char) <= 32 or ord(char) == 127 for char in value):
         raise ValueError("invalid URL")
     return urlsplit(value)
+
+
+def json_shape(content):
+    """Observe top-level JSON types without retaining keys or scalar values."""
+    text = content.get("text")
+    if (content_type(content.get("mimeType")) not in {"application/json", "application/problem+json"}
+            or not isinstance(text, str) or content.get("encoding")):
+        return None, None
+    try:
+        value = p.parse_bytes(text.encode())
+    except ValueError:
+        return None, None
+    names = {str: "string", int: "integer", float: "number", bool: "boolean",
+             dict: "object", list: "array", type(None): "null"}
+    children = value.values() if isinstance(value, dict) else value if isinstance(value, list) else ()
+    return value, {"type": names[type(value)],
+                   "member_types": sorted({names[type(child)] for child in children})}
 
 
 def har(doc, target):
@@ -178,13 +253,11 @@ def har(doc, target):
                                if isinstance(r.get("name"), str)},
                      "body": {r.get("name") for r in rows(post, "params", 128)
                               if isinstance(r.get("name"), str)}}
-            if content_type(post.get("mimeType")) == "application/json" and isinstance(post.get("text"), str):
-                try:
-                    body = p.parse_bytes(post["text"].encode())
-                except ValueError:
-                    body = None
-                if isinstance(body, dict):
-                    names["body"].update(body)
+            body, request_shape = json_shape(post)
+            response_content = p.object_value(response.get("content", {}))
+            _, response_shape = json_shape(response_content)
+            if isinstance(body, dict):
+                names["body"].update(body)
             headers = {str(r.get("name", "")).lower() for r in rows(request, "headers", 128)}
             ref = dict(producer="har-import", source=source, record_index=index)
             op = operation(target, {"method": verb, "path": path,
@@ -194,8 +267,9 @@ def har(doc, target):
             status = response.get("status")
             observations.append({**op, "response_status": status if type(status) is int and
                                  100 <= status <= 599 else None,
-                                 "response_content_type": content_type(
-                                     p.object_value(response.get("content", {})).get("mimeType")),
+                                 "response_content_type": content_type(response_content.get("mimeType")),
+                                 "request_schema_observation": request_shape,
+                                 "response_schema_observation": response_shape,
                                  "authentication": "credential-indicator" if
                                  headers & {"authorization", "cookie", "x-api-key"} or request.get("cookies")
                                  else "unknown"})

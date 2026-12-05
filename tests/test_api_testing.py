@@ -84,6 +84,45 @@ class ApiTestingTests(unittest.TestCase):
         self.assertEqual(len(result["operations"][0]["evidence"]), 2)
         self.assertEqual(result["observations"][0]["response_content_type"], "application/json")
 
+    def test_har_schema_observations_do_not_retain_members(self):
+        entry = {"request": {"method": "POST", "url": "https://example.invalid/widgets",
+                             "postData": {"mimeType": "application/json",
+                                          "text": '{"SECRET":1,"private":{"nested":"SECRET"}}'}},
+                 "response": {"status": 201,
+                              "content": {"mimeType": "application/json", "text": '["SECRET",true]'}}}
+        report = self.skill("haralyzer", origin="https://example.invalid",
+                            routes=[{"method": "POST", "path": "/widgets"}],
+                            captures=[{"source": "fixture", "har": {"log": {"entries": [entry]}}}])
+        self.assertNotIn("SECRET", json.dumps(report))
+        observation = report["observations"][0]
+        self.assertEqual(observation["request_schema_observation"],
+                         {"type": "object", "member_types": ["integer", "object"]})
+        self.assertEqual(observation["response_schema_observation"],
+                         {"type": "array", "member_types": ["boolean", "string"]})
+
+    def test_response_schema_change_is_detected_without_execution(self):
+        def spec(kind):
+            schema = {"type": "object", "properties": {"state": {"type": kind}},
+                      "description": "SECRET"}
+            response = {"content": {"application/json": {"schema": schema}}}
+            return {"source": "spec", "document": {"paths": {"/widgets/{id}":
+                    {"get": {"responses": {"200": response}}}}}}
+
+        analysis = self.skill("api-coverage-analyzer", openapi=[spec("string")])
+        self.assertNotIn("SECRET", json.dumps(analysis))
+        self.assertEqual(analysis["operations"][0]["endpoint_id"], ENDPOINT)
+        self.assertEqual(analysis["coverage"][0]["execution_status"], "NOT_TESTED")
+        report = self.skill("api-regression-completion-auditor", openapi=[spec("number")],
+                            previous={"openapi": [spec("string")]})
+        self.assertEqual(report["changed_contracts"], [ENDPOINT])
+
+    def test_missing_and_invalid_exec_evidence_are_distinct(self):
+        for evidence, expected in [([], "MISSING"), ([REF], "INVALID")]:
+            report = self.skill("api-coverage-analyzer", operations=[OP],
+                                executions=[self.execution(evidence=evidence)])
+            self.assertEqual(report["executions"][0]["evidence_status"], expected)
+            self.assertEqual(report["executions"][0]["status"], "UNKNOWN")
+
     def test_generator_plans_never_become_execution(self):
         result = self.skill("api-test-case-generator", operations=[OP], authentication=AUTH)
         self.assertTrue(result["scenarios"])

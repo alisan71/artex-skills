@@ -92,7 +92,9 @@ def execution(row, endpoints, artifacts):
     assertions = [p.choice(a, RESULTS) for a in p.array(row.get("assertions", []), 64)]
     status = p.choice(row.get("execution_status"), {"COMPLETED", "ERROR", "INTERRUPTED"})
     verdict = "UNKNOWN"
-    if linked(evidence, artifacts, "execution"):
+    valid_evidence = linked(evidence, artifacts, "execution")
+    evidence_status = "LINKED" if valid_evidence else "INVALID" if evidence else "MISSING"
+    if valid_evidence:
         verdict = "EXECUTED"
         if status != "COMPLETED" or actual == "FAIL" or "FAIL" in assertions:
             verdict = "FAILED"
@@ -100,7 +102,7 @@ def execution(row, endpoints, artifacts):
             verdict = "VERIFIED"
     return {**result, "timestamp": timestamp, "evidence": evidence, "finding_refs": finding_refs,
             "execution_status": status, "expected_result": expected, "actual_result": actual,
-            "assertions": assertions, "status": verdict}
+            "assertions": assertions, "status": verdict, "evidence_status": evidence_status}
 
 
 def analyze(doc, target):
@@ -166,8 +168,10 @@ def regress(doc, target):
     historical_artifacts = registry(baseline)
     current_runs = {r["scenario_id"]: r for r in current["executions"]}
     old_runs = {r["scenario_id"]: r for r in previous["executions"]}
-    old_contract = {r["endpoint_id"]: r["parameters"] for r in previous["operations"]}
-    new_contract = {r["endpoint_id"]: r["parameters"] for r in current["operations"]}
+    old_contract = {r["endpoint_id"]: (r["parameters"], r["response_contracts"])
+                    for r in previous["operations"]}
+    new_contract = {r["endpoint_id"]: (r["parameters"], r["response_contracts"])
+                    for r in current["operations"]}
     missing = sorted(old_runs.keys() - current_runs.keys())
     regressions = sorted(key for key in old_runs.keys() & current_runs.keys()
                          if old_runs[key]["status"] == "VERIFIED"
@@ -197,9 +201,10 @@ def regress(doc, target):
     dropped = sorted(old_requirements - new_requirements)
     pending = [r for r in current["requirements"] if r["status"] not in {"VERIFIED", "NOT_APPLICABLE"}]
     conflicts = [r["endpoint_id"] for r in current["operations"] if r["conflicting_parameters"]]
+    invalid = sorted(key for key, row in current_runs.items() if row["evidence_status"] == "INVALID")
     return {"complete": bool(new_contract) and not any(
-                (missing, stale, regressions, failures, changed, incomplete, dropped, pending, conflicts)),
+                (missing, stale, regressions, failures, changed, incomplete, dropped, pending, conflicts, invalid)),
             "missing_historical_tests": missing, "stale_historical_tests": stale, "regressions": regressions,
-            "unresolved_failures": failures, "changed_contracts": changed,
+            "unresolved_failures": failures, "changed_contracts": changed, "invalid_execution_evidence": invalid,
             "endpoints_without_verified_requirements": incomplete, "pending_requirements": pending,
             "dropped_requirements": dropped, "conflicting_endpoints": conflicts}
