@@ -1,0 +1,1039 @@
+{
+  "schema_version": "1",
+  "score_weights": {
+    "gap": 25,
+    "reusability": 20,
+    "token": 15,
+    "quality": 15,
+    "security": 10,
+    "resources": 10,
+    "license": 5
+  },
+  "components": [
+    {
+      "id": "ZAP-COOKIE",
+      "repository": "zaproxy/zap-extensions",
+      "commit": "8de6f34c09a8af8e3111de6b0400362d79391e88",
+      "source": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRule.java",
+      "description": "Cookie attribute policy including SameSite checks",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "ZAP JVM and pscanrules, reference pattern only",
+      "license": "Apache-2.0",
+      "input": "Saved response and cookie attributes",
+      "output": "Rule alert with risk/confidence",
+      "runtime": "ZAP JVM and pscanrules, reference pattern only",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Browser header review lacks broad cookie policy",
+      "gap": "Passive HTTP gaps",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Support Secure and HttpOnly as separate versioned checks; test duplicates and malformed cookies without retaining values",
+      "supporting_tests": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRuleUnitTest.java"
+      ],
+      "evidence": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRule.java"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": {
+        "gap": 25,
+        "reusability": 16,
+        "token": 13,
+        "quality": 14,
+        "security": 8,
+        "resources": 9,
+        "license": 4
+      },
+      "score": 89,
+      "score_justification": {
+        "gap": "Passive HTTP gaps: Cookie attribute policy including SameSite checks. Baseline overlap: Browser header review lacks broad cookie policy.",
+        "reusability": "REUSE_AS_REFERENCE: boundary is saved response and cookie attributes to rule alert with risk/confidence; ZAP JVM and pscanrules, reference pattern only.",
+        "token": "May avoid repeated interpretation of saved response and cookie attributes; no savings measured.",
+        "quality": "Relevant pinned test source: addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRuleUnitTest.java; not executed.",
+        "security": "Support Secure and HttpOnly as separate versioned checks; test duplicates and malformed cookies without retaining values. No deployment control validated.",
+        "resources": "ZAP JVM and pscanrules, reference pattern only. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "ZAP-CACHE",
+      "repository": "zaproxy/zap-extensions",
+      "commit": "8de6f34c09a8af8e3111de6b0400362d79391e88",
+      "source": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRule.java",
+      "description": "Cache directive inspection with applicability conditions",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "ZAP JVM and pscanrules, reference pattern only",
+      "license": "Apache-2.0",
+      "input": "Saved request and response",
+      "output": "Cache policy alert",
+      "runtime": "ZAP JVM and pscanrules, reference pattern only",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "No unified passive cache rule ledger evidenced",
+      "gap": "Passive HTTP gaps",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Test public vs authenticated cache semantics, no finding on permitted public cache",
+      "supporting_tests": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRuleUnitTest.java"
+      ],
+      "evidence": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRule.java"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": {
+        "gap": 24,
+        "reusability": 16,
+        "token": 13,
+        "quality": 14,
+        "security": 8,
+        "resources": 9,
+        "license": 4
+      },
+      "score": 88,
+      "score_justification": {
+        "gap": "Passive HTTP gaps: Cache directive inspection with applicability conditions. Baseline overlap: No unified passive cache rule ledger evidenced.",
+        "reusability": "REUSE_AS_REFERENCE: boundary is saved request and response to cache policy alert; ZAP JVM and pscanrules, reference pattern only.",
+        "token": "May avoid repeated interpretation of saved request and response; no savings measured.",
+        "quality": "Relevant pinned test source: addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRuleUnitTest.java; not executed.",
+        "security": "Test public vs authenticated cache semantics, no finding on permitted public cache. No deployment control validated.",
+        "resources": "ZAP JVM and pscanrules, reference pattern only. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "ZAP-CONTENT",
+      "repository": "zaproxy/zap-extensions",
+      "commit": "8de6f34c09a8af8e3111de6b0400362d79391e88",
+      "source": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRule.java",
+      "description": "Response content-type presence rule",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "ZAP JVM and pscanrules, reference pattern only",
+      "license": "Apache-2.0",
+      "input": "Saved HTTP response",
+      "output": "Informational alert",
+      "runtime": "ZAP JVM and pscanrules, reference pattern only",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Browser-control metadata overlaps partially",
+      "gap": "Passive HTTP gaps",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Test empty/bodyless statuses; content-type presence is not semantic body consistency",
+      "supporting_tests": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRuleUnitTest.java"
+      ],
+      "evidence": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRule.java"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": {
+        "gap": 23,
+        "reusability": 16,
+        "token": 12,
+        "quality": 14,
+        "security": 8,
+        "resources": 9,
+        "license": 4
+      },
+      "score": 86,
+      "score_justification": {
+        "gap": "Passive HTTP gaps: Response content-type presence rule. Baseline overlap: Browser-control metadata overlaps partially.",
+        "reusability": "REUSE_AS_REFERENCE: boundary is saved http response to informational alert; ZAP JVM and pscanrules, reference pattern only.",
+        "token": "May avoid repeated interpretation of saved http response; no savings measured.",
+        "quality": "Relevant pinned test source: addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRuleUnitTest.java; not executed.",
+        "security": "Test empty/bodyless statuses; content-type presence is not semantic body consistency. No deployment control validated.",
+        "resources": "ZAP JVM and pscanrules, reference pattern only. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "MITM-COOKIES",
+      "repository": "mitmproxy/mitmproxy",
+      "commit": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
+      "source": "mitmproxy/net/http/cookies.py",
+      "description": "Deterministic HTTP cookie syntax handling",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python; isolate dependency closure first",
+      "license": "MIT",
+      "input": "Cookie and Set-Cookie strings",
+      "output": "Parsed fields and attributes",
+      "runtime": "Python; isolate dependency closure first",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Traffic capture remains ARTEX-owned",
+      "gap": "Passive HTTP gaps",
+      "integration_complexity": "medium",
+      "security_and_acceptance": "Test multiple headers and Expires commas; retain only allowlisted attribute observations",
+      "supporting_tests": [
+        "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/test/mitmproxy/net/http/test_cookies.py"
+      ],
+      "evidence": [
+        "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/net/http/cookies.py"
+      ],
+      "disposition": "REUSE_AS_LIBRARY",
+      "score_components": {
+        "gap": 23,
+        "reusability": 18,
+        "token": 11,
+        "quality": 14,
+        "security": 8,
+        "resources": 9,
+        "license": 5
+      },
+      "score": 88,
+      "score_justification": {
+        "gap": "Passive HTTP gaps: Deterministic HTTP cookie syntax handling. Baseline overlap: Traffic capture remains ARTEX-owned.",
+        "reusability": "REUSE_AS_LIBRARY: boundary is cookie and set-cookie strings to parsed fields and attributes; Python; isolate dependency closure first.",
+        "token": "May avoid repeated interpretation of cookie and set-cookie strings; no savings measured.",
+        "quality": "Relevant pinned test source: test/mitmproxy/net/http/test_cookies.py; not executed.",
+        "security": "Test multiple headers and Expires commas; retain only allowlisted attribute observations. No deployment control validated.",
+        "resources": "Python; isolate dependency closure first. Runtime consumption remains unmeasured.",
+        "license": "Root label MIT; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "ZAP-ENGINE",
+      "repository": "zaproxy/zaproxy",
+      "commit": "c59b316f021dc68a9e733a0903721b7c05864ed8",
+      "source": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanRuleManager.java",
+      "description": "Rule registry and lifecycle policy model",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "ZAP Java core and add-ons",
+      "license": "Apache-2.0",
+      "input": "Passive rule configuration and message queue",
+      "output": "Rule management and scan lifecycle",
+      "runtime": "ZAP Java core and add-ons",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Existing ZAP installation and ARTEX scope policy",
+      "gap": "Deterministic rule management",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Keep rule identity, threshold and disabled status explicit; baseline queue depth and cancellation",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanRuleManager.java"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 24,
+        "reusability": 11,
+        "token": 12,
+        "quality": 12,
+        "security": 8,
+        "resources": 7,
+        "license": 4
+      },
+      "score": 78,
+      "score_justification": {
+        "gap": "Deterministic rule management: Rule registry and lifecycle policy model. Baseline overlap: Existing ZAP installation and ARTEX scope policy.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is passive rule configuration and message queue to rule management and scan lifecycle; ZAP Java core and add-ons.",
+        "token": "May avoid repeated interpretation of passive rule configuration and message queue; no savings measured.",
+        "quality": "No component-specific fixture verified; not executed.",
+        "security": "Keep rule identity, threshold and disabled status explicit; baseline queue depth and cancellation. No deployment control validated.",
+        "resources": "ZAP Java core and add-ons. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": []
+    },
+    {
+      "id": "RED-REDACT",
+      "repository": "samugit83/redamon",
+      "commit": "bfa40dbe68e4504d3ea22113e8b258c237bd494b",
+      "source": "agentic/orchestrator_helpers/finding_redaction.py",
+      "description": "Known-value masking and heuristic finding text redaction",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python; isolate helper imports",
+      "license": "MIT",
+      "input": "Finding text and approved synthetic canaries",
+      "output": "Redacted title, description and evidence",
+      "runtime": "Python; isolate helper imports",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Existing alias allowlists are not semantic redaction",
+      "gap": "Evidence quality",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Test escaped values and false positives; retain raw evidence only in the owner-scoped store",
+      "supporting_tests": [
+        "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/tests/test_finding_redaction.py"
+      ],
+      "evidence": [
+        "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/orchestrator_helpers/finding_redaction.py"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": {
+        "gap": 24,
+        "reusability": 16,
+        "token": 12,
+        "quality": 14,
+        "security": 7,
+        "resources": 9,
+        "license": 5
+      },
+      "score": 87,
+      "score_justification": {
+        "gap": "Evidence quality: Known-value masking and heuristic finding text redaction. Baseline overlap: Existing alias allowlists are not semantic redaction.",
+        "reusability": "REUSE_AS_REFERENCE: boundary is finding text and approved synthetic canaries to redacted title, description and evidence; Python; isolate helper imports.",
+        "token": "May avoid repeated interpretation of finding text and approved synthetic canaries; no savings measured.",
+        "quality": "Relevant pinned test source: agentic/tests/test_finding_redaction.py; not executed.",
+        "security": "Test escaped values and false positives; retain raw evidence only in the owner-scoped store. No deployment control validated.",
+        "resources": "Python; isolate helper imports. Runtime consumption remains unmeasured.",
+        "license": "Root label MIT; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "STRIX-SARIF",
+      "repository": "usestrix/strix",
+      "commit": "8215c77901eb6db6aa31aa719483460b0b9cf8a4",
+      "source": "strix/report/sarif.py",
+      "description": "SARIF rendering of findings and coverage metadata",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python and report/model dependencies",
+      "license": "Apache-2.0",
+      "input": "Structured reports and repository context",
+      "output": "SARIF document",
+      "runtime": "Python and report/model dependencies",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Existing SARIF normalization is chiefly ingestion",
+      "gap": "Structured artifacts",
+      "integration_complexity": "medium",
+      "security_and_acceptance": "Conformance, stable IDs and stable URI mappings; never infer findings from coverage",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/sarif.py"
+      ],
+      "disposition": "REUSE_AS_OFFLINE_ADAPTER",
+      "score_components": {
+        "gap": 22,
+        "reusability": 15,
+        "token": 11,
+        "quality": 14,
+        "security": 8,
+        "resources": 8,
+        "license": 4
+      },
+      "score": 82,
+      "score_justification": {
+        "gap": "Structured artifacts: SARIF rendering of findings and coverage metadata. Baseline overlap: Existing SARIF normalization is chiefly ingestion.",
+        "reusability": "REUSE_AS_OFFLINE_ADAPTER: boundary is structured reports and repository context to sarif document; Python and report/model dependencies.",
+        "token": "May avoid repeated interpretation of structured reports and repository context; no savings measured.",
+        "quality": "No component-specific fixture verified; not executed.",
+        "security": "Conformance, stable IDs and stable URI mappings; never infer findings from coverage. No deployment control validated.",
+        "resources": "Python and report/model dependencies. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "STRIX-COV",
+      "repository": "usestrix/strix",
+      "commit": "8215c77901eb6db6aa31aa719483460b0b9cf8a4",
+      "source": "strix/report/coverage.py",
+      "description": "Explain coverage gaps from graph and run evidence",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python; graph shape is upstream-specific",
+      "license": "Apache-2.0",
+      "input": "Run entries and recorded agent graph",
+      "output": "Coverage document and outcome summaries",
+      "runtime": "Python; graph shape is upstream-specific",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "API coverage already tracks executed outcomes",
+      "gap": "Evidence quality",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Keep declared scope external to this report; summaries cannot discharge mandatory tests",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/coverage.py"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": {
+        "gap": 20,
+        "reusability": 15,
+        "token": 11,
+        "quality": 13,
+        "security": 8,
+        "resources": 8,
+        "license": 4
+      },
+      "score": 79,
+      "score_justification": {
+        "gap": "Evidence quality: Explain coverage gaps from graph and run evidence. Baseline overlap: API coverage already tracks executed outcomes.",
+        "reusability": "REUSE_AS_REFERENCE: boundary is run entries and recorded agent graph to coverage document and outcome summaries; Python; graph shape is upstream-specific.",
+        "token": "May avoid repeated interpretation of run entries and recorded agent graph; no savings measured.",
+        "quality": "No component-specific fixture verified; not executed.",
+        "security": "Keep declared scope external to this report; summaries cannot discharge mandatory tests. No deployment control validated.",
+        "resources": "Python; graph shape is upstream-specific. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "STRIX-BUDGET",
+      "repository": "usestrix/strix",
+      "commit": "8215c77901eb6db6aa31aa719483460b0b9cf8a4",
+      "source": "strix/llm/context_budget.py",
+      "description": "Context-window lookup and token-estimate fallback",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python; provider metadata/tokenizer dependency",
+      "license": "Apache-2.0",
+      "input": "Model ID and message text",
+      "output": "Context/output ceilings and estimate",
+      "runtime": "Python; provider metadata/tokenizer dependency",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "ARTEX budget ledger already exists",
+      "gap": "Context efficiency",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Test unknown-model conservative caps and compare estimator with recorded usage; no savings claimed",
+      "supporting_tests": [
+        "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/tests/test_context_budget.py"
+      ],
+      "evidence": [
+        "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/llm/context_budget.py"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 20,
+        "reusability": 17,
+        "token": 14,
+        "quality": 13,
+        "security": 8,
+        "resources": 8,
+        "license": 4
+      },
+      "score": 84,
+      "score_justification": {
+        "gap": "Context efficiency: Context-window lookup and token-estimate fallback. Baseline overlap: ARTEX budget ledger already exists.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is model id and message text to context/output ceilings and estimate; Python; provider metadata/tokenizer dependency.",
+        "token": "Avoids repeated history or context reconstruction; no savings measured.",
+        "quality": "Relevant pinned test source: tests/test_context_budget.py; not executed.",
+        "security": "Test unknown-model conservative caps and compare estimator with recorded usage; no savings claimed. No deployment control validated.",
+        "resources": "Python; provider metadata/tokenizer dependency. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "context_memory_candidate"
+      ]
+    },
+    {
+      "id": "PGPT-LEASE",
+      "repository": "GreyDGL/PentestGPT",
+      "commit": "e8b1bb77d1ac00329675cec3b060aba971ec1ac8",
+      "source": "pentestgpt_agent/src/pentestgpt_agent/memory.py",
+      "description": "Revisioned run-state and task lease persistence",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python and SQLite; pattern only",
+      "license": "MIT",
+      "input": "Run specs and attempts",
+      "output": "SQLite snapshots, observations and transitions",
+      "runtime": "Python and SQLite; pattern only",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "ARTEX has execution receipts; avoid parallel state store",
+      "gap": "Evidence quality",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Test stale writes, expiry, duplicate attempts and owner-bound restore",
+      "supporting_tests": [
+        "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/tests/test_memory.py"
+      ],
+      "evidence": [
+        "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/src/pentestgpt_agent/memory.py"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 22,
+        "reusability": 16,
+        "token": 10,
+        "quality": 14,
+        "security": 8,
+        "resources": 8,
+        "license": 5
+      },
+      "score": 83,
+      "score_justification": {
+        "gap": "Evidence quality: Revisioned run-state and task lease persistence. Baseline overlap: ARTEX has execution receipts; avoid parallel state store.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is run specs and attempts to sqlite snapshots, observations and transitions; Python and SQLite; pattern only.",
+        "token": "May avoid repeated interpretation of run specs and attempts; no savings measured.",
+        "quality": "Relevant pinned test source: pentestgpt_agent/tests/test_memory.py; not executed.",
+        "security": "Test stale writes, expiry, duplicate attempts and owner-bound restore. No deployment control validated.",
+        "resources": "Python and SQLite; pattern only. Runtime consumption remains unmeasured.",
+        "license": "Root label MIT; per-file and redistribution approval still required."
+      },
+      "categories": []
+    },
+    {
+      "id": "PENTAGI-CONTEXT",
+      "repository": "vxcontrol/pentagi",
+      "commit": "bfe9bf15a5748c71d265cad6c1ef8eab293ce98b",
+      "source": "backend/pkg/csum/chain_summary.go",
+      "description": "Recent-section retention and configurable compression",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Go; handler may call a model, offline baseline should not",
+      "license": "MIT",
+      "input": "Typed dialogue sections and callback",
+      "output": "Retained plus summarized sections",
+      "runtime": "Go; handler may call a model, offline baseline should not",
+      "llm_dependency": "optional/required for compression depending on provider",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "ARTEX already records context and token telemetry",
+      "gap": "Context efficiency",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Keep pinned provenance and required evidence IDs intact after compaction",
+      "supporting_tests": [
+        "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/csum/chain_summary_test.go"
+      ],
+      "evidence": [
+        "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/csum/chain_summary.go"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 19,
+        "reusability": 15,
+        "token": 14,
+        "quality": 14,
+        "security": 8,
+        "resources": 8,
+        "license": 5
+      },
+      "score": 83,
+      "score_justification": {
+        "gap": "Context efficiency: Recent-section retention and configurable compression. Baseline overlap: ARTEX already records context and token telemetry.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is typed dialogue sections and callback to retained plus summarized sections; Go; handler may call a model, offline baseline should not.",
+        "token": "Avoids repeated history or context reconstruction; no savings measured.",
+        "quality": "Relevant pinned test source: backend/pkg/csum/chain_summary_test.go; not executed.",
+        "security": "Keep pinned provenance and required evidence IDs intact after compaction. No deployment control validated.",
+        "resources": "Go; handler may call a model, offline baseline should not. Runtime consumption remains unmeasured.",
+        "license": "Root label MIT; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "context_memory_candidate"
+      ]
+    },
+    {
+      "id": "PA-CACHE",
+      "repository": "GH05TCREW/pentestagent",
+      "commit": "5bcf872186c12583cb4295b3f6e7cda80e92b59a",
+      "source": "pentestagent/llm/memory.py",
+      "description": "Token-aware conversation summary caching",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python, tokenizer/provider and optional model summarization",
+      "license": "MIT",
+      "input": "History and model configuration",
+      "output": "Budgeted message window",
+      "runtime": "Python, tokenizer/provider and optional model summarization",
+      "llm_dependency": "optional/required for compression depending on provider",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Extend existing ARTEX context views only",
+      "gap": "Context efficiency",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Owner/model/policy-scoped cache keys and invalidation on redaction or artifact revision",
+      "supporting_tests": [
+        "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/tests/unit/llm/test_memory.py"
+      ],
+      "evidence": [
+        "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/llm/memory.py"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 18,
+        "reusability": 15,
+        "token": 14,
+        "quality": 13,
+        "security": 7,
+        "resources": 7,
+        "license": 5
+      },
+      "score": 79,
+      "score_justification": {
+        "gap": "Context efficiency: Token-aware conversation summary caching. Baseline overlap: Extend existing ARTEX context views only.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is history and model configuration to budgeted message window; Python, tokenizer/provider and optional model summarization.",
+        "token": "Avoids repeated history or context reconstruction; no savings measured.",
+        "quality": "Relevant pinned test source: tests/unit/llm/test_memory.py; not executed.",
+        "security": "Owner/model/policy-scoped cache keys and invalidation on redaction or artifact revision. No deployment control validated.",
+        "resources": "Python, tokenizer/provider and optional model summarization. Runtime consumption remains unmeasured.",
+        "license": "Root label MIT; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "context_memory_candidate"
+      ]
+    },
+    {
+      "id": "OSM-POOL",
+      "repository": "j3ssie/osmedeus",
+      "commit": "6c9f6fd79a40b1ae6524cceb7061f60133f07219",
+      "source": "internal/template/context_pool.go",
+      "description": "Pool and clear transient template maps",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Go sync pool pattern",
+      "license": "MIT",
+      "input": "Scratch context maps",
+      "output": "Reusable or cloned maps",
+      "runtime": "Go sync pool pattern",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "No measured ARTEX allocation bottleneck evidenced",
+      "gap": "Resource-efficient reporting",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Profile first; verify no cross-assessment key or value retention",
+      "supporting_tests": [
+        "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/template/context_pool_test.go"
+      ],
+      "evidence": [
+        "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/template/context_pool.go"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 14,
+        "reusability": 17,
+        "token": 7,
+        "quality": 14,
+        "security": 8,
+        "resources": 9,
+        "license": 5
+      },
+      "score": 74,
+      "score_justification": {
+        "gap": "Resource-efficient reporting: Pool and clear transient template maps. Baseline overlap: No measured ARTEX allocation bottleneck evidenced.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is scratch context maps to reusable or cloned maps; Go sync pool pattern.",
+        "token": "May avoid repeated interpretation of scratch context maps; no savings measured.",
+        "quality": "Relevant pinned test source: internal/template/context_pool_test.go; not executed.",
+        "security": "Profile first; verify no cross-assessment key or value retention. No deployment control validated.",
+        "resources": "Go sync pool pattern. Runtime consumption remains unmeasured.",
+        "license": "Root label MIT; per-file and redistribution approval still required."
+      },
+      "categories": []
+    },
+    {
+      "id": "SHAN-SCHEMA",
+      "repository": "KeygraphHQ/shannon",
+      "commit": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "source": "apps/worker/src/services/report-output-schema.ts",
+      "description": "Typed reporting model distinguishing findings, coverage and limitations",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "TypeScript worker; document schema pattern only",
+      "license": "AGPL-3.0",
+      "input": "Validated finding and coverage records",
+      "output": "Typed report interchange",
+      "runtime": "TypeScript worker; document schema pattern only",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "ARTEX has existing reporting and findings surfaces",
+      "gap": "Evidence quality",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Freeze inputs by digest and distinguish structurally valid from independently confirmed evidence",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/services/report-output-schema.ts"
+      ],
+      "disposition": "ARCHITECTURAL_PATTERN_ONLY",
+      "score_components": {
+        "gap": 21,
+        "reusability": 15,
+        "token": 10,
+        "quality": 11,
+        "security": 8,
+        "resources": 8,
+        "license": 2
+      },
+      "score": 75,
+      "score_justification": {
+        "gap": "Evidence quality: Typed reporting model distinguishing findings, coverage and limitations. Baseline overlap: ARTEX has existing reporting and findings surfaces.",
+        "reusability": "ARCHITECTURAL_PATTERN_ONLY: boundary is validated finding and coverage records to typed report interchange; TypeScript worker; document schema pattern only.",
+        "token": "May avoid repeated interpretation of validated finding and coverage records; no savings measured.",
+        "quality": "No component-specific fixture verified; not executed.",
+        "security": "Freeze inputs by digest and distinguish structurally valid from independently confirmed evidence. No deployment control validated.",
+        "resources": "TypeScript worker; document schema pattern only. Runtime consumption remains unmeasured.",
+        "license": "Root label AGPL-3.0; per-file and redistribution approval still required."
+      },
+      "categories": []
+    },
+    {
+      "id": "TOB-CONTEXT",
+      "repository": "trailofbits/skills",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "source": "plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+      "description": "Structured passive code-review context guidance",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Skill instructions and reviewing agent; no direct external service required by frontmatter",
+      "license": "CC-BY-SA-4.0",
+      "input": "Owned code snapshot and scoped questions",
+      "output": "Review notes with code locations",
+      "runtime": "Skill instructions and reviewing agent; no direct external service required by frontmatter",
+      "llm_dependency": "reviewing model; no model execution in this assessment",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Existing artex-skills has review references and offline API checks",
+      "gap": "Evidence quality",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Attribution and share-alike, passive review scope, hostile text fixture; no installation by this review",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/audit-context-building/skills/audit-context-building/SKILL.md"
+      ],
+      "disposition": "REUSE_AS_SKILL",
+      "score_components": {
+        "gap": 20,
+        "reusability": 18,
+        "token": 11,
+        "quality": 10,
+        "security": 8,
+        "resources": 9,
+        "license": 2
+      },
+      "score": 78,
+      "score_justification": {
+        "gap": "Evidence quality: Structured passive code-review context guidance. Baseline overlap: Existing artex-skills has review references and offline API checks.",
+        "reusability": "REUSE_AS_SKILL: boundary is owned code snapshot and scoped questions to review notes with code locations; Skill instructions and reviewing agent; no direct external service required by frontmatter.",
+        "token": "May avoid repeated interpretation of owned code snapshot and scoped questions; no savings measured.",
+        "quality": "No component-specific fixture verified; not executed.",
+        "security": "Attribution and share-alike, passive review scope, hostile text fixture; no installation by this review. No deployment control validated.",
+        "resources": "Skill instructions and reviewing agent; no direct external service required by frontmatter. Runtime consumption remains unmeasured.",
+        "license": "Root label CC-BY-SA-4.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "compatible_skill_candidate"
+      ]
+    },
+    {
+      "id": "SEM-SARIF",
+      "repository": "semgrep/semgrep",
+      "commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
+      "source": "cli/src/semgrep/formatter/sarif.py",
+      "description": "Normalize local static-analysis findings through SARIF",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Existing approved Semgrep binary and licensed local rules",
+      "license": "LGPL-2.1",
+      "input": "Approved local OSS scan results",
+      "output": "SARIF diagnostics and source spans",
+      "runtime": "Existing approved Semgrep binary and licensed local rules",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Trail of Bits and local SARIF already normalize results",
+      "gap": "Structured artifacts",
+      "integration_complexity": "medium",
+      "security_and_acceptance": "Core/CLI version parity, stable IDs, no remote rule resolution and bounded paths",
+      "supporting_tests": [
+        "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/e2e/test_output_sarif.py"
+      ],
+      "evidence": [
+        "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/formatter/sarif.py"
+      ],
+      "disposition": "REUSE_AS_OFFLINE_ADAPTER",
+      "score_components": {
+        "gap": 19,
+        "reusability": 14,
+        "token": 11,
+        "quality": 14,
+        "security": 8,
+        "resources": 6,
+        "license": 2
+      },
+      "score": 74,
+      "score_justification": {
+        "gap": "Structured artifacts: Normalize local static-analysis findings through SARIF. Baseline overlap: Trail of Bits and local SARIF already normalize results.",
+        "reusability": "REUSE_AS_OFFLINE_ADAPTER: boundary is approved local oss scan results to sarif diagnostics and source spans; Existing approved Semgrep binary and licensed local rules.",
+        "token": "May avoid repeated interpretation of approved local oss scan results; no savings measured.",
+        "quality": "Relevant pinned test source: cli/tests/default/e2e/test_output_sarif.py; not executed.",
+        "security": "Core/CLI version parity, stable IDs, no remote rule resolution and bounded paths. No deployment control validated.",
+        "resources": "Existing approved Semgrep binary and licensed local rules. Runtime consumption remains unmeasured.",
+        "license": "Root label LGPL-2.1; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "ZAP-DEBUG",
+      "repository": "zaproxy/zap-extensions",
+      "commit": "8de6f34c09a8af8e3111de6b0400362d79391e88",
+      "source": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRule.java",
+      "description": "Recognize diagnostic text under passive evidence policy",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "ZAP JVM rules as reference",
+      "license": "Apache-2.0",
+      "input": "Bounded saved response body",
+      "output": "Candidate disclosure alert",
+      "runtime": "ZAP JVM rules as reference",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Existing redaction and finding validation are partial overlap",
+      "gap": "Passive HTTP gaps",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Test deliberately public documentation and scrub alert evidence text",
+      "supporting_tests": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRuleUnitTest.java"
+      ],
+      "evidence": [
+        "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRule.java"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": {
+        "gap": 21,
+        "reusability": 14,
+        "token": 10,
+        "quality": 14,
+        "security": 7,
+        "resources": 7,
+        "license": 4
+      },
+      "score": 77,
+      "score_justification": {
+        "gap": "Passive HTTP gaps: Recognize diagnostic text under passive evidence policy. Baseline overlap: Existing redaction and finding validation are partial overlap.",
+        "reusability": "REUSE_AS_REFERENCE: boundary is bounded saved response body to candidate disclosure alert; ZAP JVM rules as reference.",
+        "token": "May avoid repeated interpretation of bounded saved response body; no savings measured.",
+        "quality": "Relevant pinned test source: addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRuleUnitTest.java; not executed.",
+        "security": "Test deliberately public documentation and scrub alert evidence text. No deployment control validated.",
+        "resources": "ZAP JVM rules as reference. Runtime consumption remains unmeasured.",
+        "license": "Root label Apache-2.0; per-file and redistribution approval still required."
+      },
+      "categories": [
+        "defensive_reuse",
+        "deterministic_offline_candidate"
+      ]
+    },
+    {
+      "id": "MITM-HAR",
+      "repository": "mitmproxy/mitmproxy",
+      "commit": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
+      "source": "mitmproxy/io/har.py",
+      "description": "HAR-to-flow parsing",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python mitmproxy runtime",
+      "license": "MIT",
+      "input": "Saved HAR entries",
+      "output": "Rich HTTP flow objects",
+      "runtime": "Python mitmproxy runtime",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "ARTEX native HAR and existing offline projection",
+      "gap": "Structured artifacts",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Reuse fixture ideas only; never store raw body or authorization in normalized outputs",
+      "supporting_tests": [
+        "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/test/mitmproxy/io/test_har.py"
+      ],
+      "evidence": [
+        "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/io/har.py"
+      ],
+      "disposition": "ALREADY_COVERED",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "excluded_from_adoption"
+      ]
+    },
+    {
+      "id": "TOB-SARIF",
+      "repository": "trailofbits/skills",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "source": "plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
+      "description": "SARIF rule and occurrence helpers",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python; existing reviewed upstream",
+      "license": "CC-BY-SA-4.0",
+      "input": "Saved SARIF",
+      "output": "Normalized findings and rule metadata",
+      "runtime": "Python; existing reviewed upstream",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Already selected in artex-skills",
+      "gap": "Structured artifacts",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Keep normalizer single-sourced and provenance-aware",
+      "supporting_tests": [
+        "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/test_sarif_helpers.py"
+      ],
+      "evidence": [
+        "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
+      ],
+      "disposition": "ALREADY_COVERED",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "excluded_from_adoption"
+      ]
+    },
+    {
+      "id": "SEM-TAINT",
+      "repository": "semgrep/semgrep",
+      "commit": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
+      "source": "src/tainting/OSS_dataflow_tainting.ml",
+      "description": "Static rule-based dataflow engine",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "OCaml engine and parser ecosystem",
+      "license": "LGPL-2.1",
+      "input": "Parsed program and local taint rules",
+      "output": "Traces and matches",
+      "runtime": "OCaml engine and parser ecosystem",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Consumes SARIF through existing ingestion",
+      "gap": "Structured artifacts",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Do not embed engine; approved offline binary boundary only",
+      "supporting_tests": [
+        "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/engine/tests/Test_dataflow_tainting.ml"
+      ],
+      "evidence": [
+        "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/tainting/OSS_dataflow_tainting.ml"
+      ],
+      "disposition": "EXCESSIVE_DEPENDENCIES",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "excluded_from_adoption"
+      ]
+    },
+    {
+      "id": "VULN-SYMBOL",
+      "repository": "protectai/vulnhuntr",
+      "commit": "ead88c5adba4279dae5c56d65124c530a9a1c5ae",
+      "source": "vulnhuntr/symbol_finder.py",
+      "description": "Jedi symbol resolution and definition retrieval",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Jedi and Python",
+      "license": "AGPL-3.0",
+      "input": "Symbol query and local path",
+      "output": "Candidate code definitions",
+      "runtime": "Jedi and Python",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Repository context construction",
+      "gap": "Context efficiency",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "AGPL clearance and root-confined proof required for any linked implementation",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/symbol_finder.py"
+      ],
+      "disposition": "REUSE_AS_REFERENCE",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "defensive_reuse",
+        "context_memory_candidate"
+      ]
+    },
+    {
+      "id": "CAI-COMPACT",
+      "repository": "aliasrobotics/cai",
+      "commit": "6dc79257777f5f1c9500b4d2319935d34a47412e",
+      "source": "src/cai/util/session_compact.py",
+      "description": "Recent findings and compact handoff state",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python CAI runtime",
+      "license": "NOASSERTION",
+      "input": "Prior assistant and tool history",
+      "output": "Bounded derived summary state",
+      "runtime": "Python CAI runtime",
+      "llm_dependency": "optional/required for compression depending on provider",
+      "external_service_dependency": "none expected for proposed boundary; verify isolation",
+      "artex_equivalent": "Already has telemetry and budget accounting",
+      "gap": "Context efficiency",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Research-only additions and archived upstream; no code adoption",
+      "supporting_tests": [
+        "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/tests/util/test_session_compact.py"
+      ],
+      "evidence": [
+        "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/util/session_compact.py"
+      ],
+      "disposition": "LICENSE_BLOCKED",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "excluded_from_adoption"
+      ]
+    },
+    {
+      "id": "HEX-BRIDGE",
+      "repository": "0x4m4/hexstrike-ai",
+      "commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+      "source": "hexstrike_mcp.py",
+      "description": "MCP to server command-tool integration",
+      "implementation_status": "source-inspected; proposed boundary untested",
+      "dependencies": "Python MCP and live tool server",
+      "license": "MIT",
+      "input": "Tool calls",
+      "output": "Remote server outputs",
+      "runtime": "Python MCP and live tool server",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "required for upstream bridge",
+      "artex_equivalent": "Existing ARTEX runner and MCP",
+      "gap": "Scanner lifecycle",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "Broad execution interface, no independently necessary offline evidence capability",
+      "supporting_tests": [],
+      "evidence": [
+        "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/hexstrike_mcp.py"
+      ],
+      "disposition": "SECURITY_BLOCKED",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "excluded_from_adoption"
+      ]
+    },
+    {
+      "id": "HACKSYNTH",
+      "repository": "ur-whitelab/hacksynth",
+      "commit": null,
+      "source": null,
+      "description": "Requested source unavailable",
+      "implementation_status": "unverified",
+      "dependencies": "Unverified",
+      "license": null,
+      "input": "Unverified",
+      "output": "Unverified",
+      "runtime": "Unverified",
+      "llm_dependency": "none required for the proposed offline/reference boundary",
+      "external_service_dependency": "unverified",
+      "artex_equivalent": "Unverified",
+      "gap": "Unverified",
+      "integration_complexity": "low for reference, independent clearance needed",
+      "security_and_acceptance": "GitHub metadata 404 and Git repository not found; reassess only if canonical source is supplied",
+      "supporting_tests": [],
+      "evidence": [],
+      "disposition": "UNVERIFIED",
+      "score_components": null,
+      "score": null,
+      "score_justification": null,
+      "categories": [
+        "excluded_from_adoption"
+      ]
+    }
+  ]
+}

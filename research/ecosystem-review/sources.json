@@ -1,0 +1,2768 @@
+{
+  "schema_version": "1",
+  "method": "GitHub repository metadata, default HEAD or supplied ARTEX revision, pinned Git tree and bounded raw HTTPS text; no execution",
+  "repositories": [
+    {
+      "requested": "usestrix/strix",
+      "canonical": "usestrix/strix",
+      "sha": "8215c77901eb6db6aa31aa719483460b0b9cf8a4",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-04T20:13:50Z",
+      "commit_at": "2026-12-04T20:13:41Z",
+      "license": "Apache-2.0",
+      "release": {
+        "tag_name": "v1.8.0",
+        "published_at": "2026-11-30T16:36:14Z",
+        "html_url": "https://github.com/usestrix/strix/releases/tag/v1.8.0"
+      },
+      "truncated": false,
+      "id": "strix",
+      "canonical_url": "https://github.com/usestrix/strix",
+      "tree_paths": 571,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "7db9697134251e314bd8d39257fe170c98b3e2ad9b2ed67e97acaf9613e7b9e3",
+          "bytes": 11345,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "0baa29969c46e021c61d56e1c1f72b461628eb454b36988efc81d98b4c6d1690",
+          "bytes": 18622,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/README.md"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "09b30d39c963d100f7825662461b7fb8bd7cbcf0305e24b4346d1ea0d6786062",
+          "bytes": 14936,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/pyproject.toml"
+        },
+        {
+          "path": "skills/api-security-testing/SKILL.md",
+          "sha256": "bd04c90d87be2353ebefee33363af0818746345e25c80ed36f63fcdd2b25509c",
+          "bytes": 6331,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/api-security-testing/SKILL.md"
+        },
+        {
+          "path": "skills/application-security-testing/SKILL.md",
+          "sha256": "b3041c800a9a1d34e04164c5f700b6d12bbc237f098d760c09ec076c92d2a654",
+          "bytes": 4557,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/application-security-testing/SKILL.md"
+        },
+        {
+          "path": "skills/ci-security-scanning-with-strix/SKILL.md",
+          "sha256": "57801a50398cde76a50452ea6943afd2bf0dddb9ed470dc5aedadcf698b4700d",
+          "bytes": 9028,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/ci-security-scanning-with-strix/SKILL.md"
+        },
+        {
+          "path": "skills/find-security-vulnerabilities-in-code/SKILL.md",
+          "sha256": "e7c25f1a0aea437d011d96dd306736b644597b07aa5a6dbc5588eefaab248e0a",
+          "bytes": 4386,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/find-security-vulnerabilities-in-code/SKILL.md"
+        },
+        {
+          "path": "skills/fix-security-vulnerabilities-with-strix/SKILL.md",
+          "sha256": "bb1b351fd60c91e4875207f3fe4f35774ff5194261a00aea9f4752e459f24a9f",
+          "bytes": 5997,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/fix-security-vulnerabilities-with-strix/SKILL.md"
+        },
+        {
+          "path": "skills/managed-pentesting-with-strix/SKILL.md",
+          "sha256": "3e9240f28c082e70076f909e4c68614aa5d2e99424b8dbfa28e4aaa5eb8affd9",
+          "bytes": 24446,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/managed-pentesting-with-strix/SKILL.md"
+        },
+        {
+          "path": "skills/owasp-top-10-testing/SKILL.md",
+          "sha256": "02b1cbe60d40c44493309418c7824f1f681d9f32bf0299ca246892c46cb130af",
+          "bytes": 6245,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/owasp-top-10-testing/SKILL.md"
+        },
+        {
+          "path": "skills/penetration-testing-with-strix/SKILL.md",
+          "sha256": "d70bc1c9fc5c4557ae072467731eed0ff755a25d3e3aff958dc7d4a1ab615915",
+          "bytes": 10140,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/penetration-testing-with-strix/SKILL.md"
+        },
+        {
+          "path": "skills/web-app-penetration-testing/SKILL.md",
+          "sha256": "2e8df0b9233971c496d0c0c7660808fc717c08d4165455a0423229045389608a",
+          "bytes": 4320,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/skills/web-app-penetration-testing/SKILL.md"
+        },
+        {
+          "path": "strix/agents/factory.py",
+          "sha256": "36e16f392c1ebb73c87c47ddc6d34d7bdffa58739b4340eec17f110cfe4167f0",
+          "bytes": 33899,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/agents/factory.py"
+        },
+        {
+          "path": "strix/config/models.py",
+          "sha256": "3f4c207b1c45758b5073b2b1cd610b0cdbbd5780ac8928097547b08bfe4a4b25",
+          "bytes": 45202,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/config/models.py"
+        },
+        {
+          "path": "strix/core/sessions.py",
+          "sha256": "e836f128d88376accaaba37fac7cc8545fc46566199976efb0981389bb3c422b",
+          "bytes": 7393,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/core/sessions.py"
+        },
+        {
+          "path": "strix/llm/context_budget.py",
+          "sha256": "379f7c3274acc6616af5c0b6ce349188e4f1321122ec606e1e8c4719268d7797",
+          "bytes": 2861,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/llm/context_budget.py"
+        },
+        {
+          "path": "strix/report/coverage.py",
+          "sha256": "d41661775b450a6407e14e168aa73dd81f2330c8b75accda930d46472b071b87",
+          "bytes": 17524,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/coverage.py"
+        },
+        {
+          "path": "strix/report/dedupe.py",
+          "sha256": "dcb3e47903f0949fe3d470fe6856aa4960140498ecbc47993e9ddc469cce2410",
+          "bytes": 15540,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/dedupe.py"
+        },
+        {
+          "path": "strix/report/pricing.py",
+          "sha256": "2231723e20df6ae8bbfc92c67f2a6ad595aabcaacf08614f781c5ac0684629a0",
+          "bytes": 1885,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/pricing.py"
+        },
+        {
+          "path": "strix/report/sarif.py",
+          "sha256": "018131419d27494aaadd289b32c01b776caad6c42dd24e5eed4be0ef4a355543",
+          "bytes": 44821,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/sarif.py"
+        },
+        {
+          "path": "strix/report/usage.py",
+          "sha256": "20e823bd6b3294050ac55a0460dcec0c96254757b124f6a7f643318795b6fdfb",
+          "bytes": 15687,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/report/usage.py"
+        },
+        {
+          "path": "strix/runtime/backends.py",
+          "sha256": "d656cd1d4e1409c7e7d45bdb363b5108ee5e39cd2dad0d91d6deab0b35088795",
+          "bytes": 3580,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/runtime/backends.py"
+        },
+        {
+          "path": "strix/runtime/session_manager.py",
+          "sha256": "b14563619b71ddef7f0930a939063fbfd67d1b5a6dad2f13b6992d5fd2ea4ea6",
+          "bytes": 19573,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/runtime/session_manager.py"
+        },
+        {
+          "path": "strix/skills/README.md",
+          "sha256": "bb2a2ea889d71e709bb24e50c299f247db63e27a40733c86fc4ad8bd0be762dc",
+          "bytes": 4851,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/skills/README.md"
+        },
+        {
+          "path": "strix/skills/analysis/counterevidence.md",
+          "sha256": "21f3edf62e0d0aca00f0835e4ebd33bd2efd85d0890cc644649f99a7394691d4",
+          "bytes": 9265,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/skills/analysis/counterevidence.md"
+        },
+        {
+          "path": "strix/skills/analysis/fix_verification.md",
+          "sha256": "e2cf7f16cfcb3607c160310a19bb5cfa249d16d92bf4e363dbeac3a745f44e40",
+          "bytes": 22695,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/skills/analysis/fix_verification.md"
+        },
+        {
+          "path": "strix/skills/analysis/severity_calibration.md",
+          "sha256": "87fde3fa53590168c5b19f99239066c19f62158dc3c9aab83d097f923b487a58",
+          "bytes": 5620,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/skills/analysis/severity_calibration.md"
+        },
+        {
+          "path": "strix/skills/analysis/source_aware_discovery.md",
+          "sha256": "e91219d685215d5daaa1293214df927949d11568ab95be083482ef7bee0d6f42",
+          "bytes": 10895,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/strix/skills/analysis/source_aware_discovery.md"
+        },
+        {
+          "path": "tests/test_context_budget.py",
+          "sha256": "82d7d44084a10163272c145f8dd54e8920bd59811876e6a250891b5c543e9385",
+          "bytes": 2148,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/tests/test_context_budget.py"
+        },
+        {
+          "path": "uv.lock",
+          "sha256": "913c4705962ecc6dfeeb8fab6a431171ae0cee4ec0992aad9446f6eecab8cb67",
+          "bytes": 536213,
+          "error": null,
+          "url": "https://github.com/usestrix/strix/blob/8215c77901eb6db6aa31aa719483460b0b9cf8a4/uv.lock"
+        }
+      ]
+    },
+    {
+      "requested": "KeygraphHQ/shannon",
+      "canonical": "KeygraphHQ/shannon",
+      "sha": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-02T09:11:25Z",
+      "commit_at": "2026-12-02T08:47:22Z",
+      "license": "AGPL-3.0",
+      "release": {
+        "tag_name": "v3.7.0",
+        "published_at": "2026-12-02T09:11:26Z",
+        "html_url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0"
+      },
+      "truncated": false,
+      "id": "shannon",
+      "canonical_url": "https://github.com/KeygraphHQ/shannon",
+      "tree_paths": 410,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+          "bytes": 34523,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ca210171a48c2a492e009c567fc3f54e0218a7efd1c8b59ea8325036cbf409fc",
+          "bytes": 27848,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/README.md"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "d2e5f00255beb115b5cd7aea37bc1bad47d5f7f7f9bdb434b68eec27932655fa",
+          "bytes": 1529,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "apps/cli/src/model-spec.ts",
+          "sha256": "2273b8f4cc5015acbce79e73e32be007caefb35523977a32a819f3b3ff300b6b",
+          "bytes": 3349,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/cli/src/model-spec.ts"
+        },
+        {
+          "path": "apps/worker/configs/config-schema.json",
+          "sha256": "3a13d4eba6bc982d920ffb6aae891a38a3e1bba0afd90bda831888d455e1f8e8",
+          "bytes": 8229,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/configs/config-schema.json"
+        },
+        {
+          "path": "apps/worker/package.json",
+          "sha256": "64f251b19545788e42933c2f51ee3f0762e4cc2c0aba3dea8651b9d58544b37b",
+          "bytes": 2718,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/package.json"
+        },
+        {
+          "path": "apps/worker/src/ai/reconciliation/sast/context-extractor.ts",
+          "sha256": "5cf34ed9f2ca5283ed47d64793c84ec84fb55cb09b83321a38cf006a140e0ae9",
+          "bytes": 3006,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/reconciliation/sast/context-extractor.ts"
+        },
+        {
+          "path": "apps/worker/src/ai/reconciliation/sast/sarif-parser.ts",
+          "sha256": "f8beedb9ba97280281a67a6984f127464806a4a8c76ca118a8a74199805a079f",
+          "bytes": 12016,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/reconciliation/sast/sarif-parser.ts"
+        },
+        {
+          "path": "apps/worker/src/ai/sast/capella/finding-types.ts",
+          "sha256": "c6b1007f573fb1190e0184acdbd6a7d13c63f980406aafe02e88fd376d9964df",
+          "bytes": 7584,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/sast/capella/finding-types.ts"
+        },
+        {
+          "path": "apps/worker/src/ai/sast/capella/prompt-context.ts",
+          "sha256": "599068130daa91d40c9e53cedd4719ad41de8bea774659447fa7af857ffb8f42",
+          "bytes": 6463,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/sast/capella/prompt-context.ts"
+        },
+        {
+          "path": "apps/worker/src/ai/sast/capella/report.ts",
+          "sha256": "01dc766c7a71daea60c42e99f2e1ebfed2fb22e171b6228cf7abda0526b4bf53",
+          "bytes": 3273,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/sast/capella/report.ts"
+        },
+        {
+          "path": "apps/worker/src/ai/sast/capella/sarif-exporter.ts",
+          "sha256": "392357f0e65e6e24b65c5f56dd8a9e2e2732a2097926675cc9259321382a3248",
+          "bytes": 14491,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/sast/capella/sarif-exporter.ts"
+        },
+        {
+          "path": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
+          "sha256": "9ec8d2d5dc11cf144520c0102db5c8bf9df48349d43e2d1be35d6a60cc049e6b",
+          "bytes": 32695,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/ai/sast/capella/temporal/activities.ts"
+        },
+        {
+          "path": "apps/worker/src/services/report-checkpoints.ts",
+          "sha256": "fe69f328de7bc616efa55fe497de152401998f8f4d592f3ebab9de815602fda5",
+          "bytes": 9868,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/services/report-checkpoints.ts"
+        },
+        {
+          "path": "apps/worker/src/services/report-output-schema.ts",
+          "sha256": "f017edbe8a33a9eed79e9df53ddb25eeb1e39244fb6cd81d796a313a4bdf1c87",
+          "bytes": 5435,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/services/report-output-schema.ts"
+        },
+        {
+          "path": "apps/worker/src/session-manager.ts",
+          "sha256": "6c4ed8a442d3f23d671a79f21b8f2fb9a86c533d9ca36726feaacb05deed5f93",
+          "bytes": 9615,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/session-manager.ts"
+        },
+        {
+          "path": "apps/worker/src/temporal/activities.ts",
+          "sha256": "dbcfc9361f38889d40d78e1d86455b357251ed7c4517d8ca7c033bf9e36513be",
+          "bytes": 90393,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/temporal/activities.ts"
+        },
+        {
+          "path": "apps/worker/src/temporal/workflows.ts",
+          "sha256": "a4de443006aa6b90934fff0682cec2ce86d248ab6e5b3148da6463ae034ecfd7",
+          "bytes": 68087,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/apps/worker/src/temporal/workflows.ts"
+        },
+        {
+          "path": "docker-compose.yml",
+          "sha256": "ac5d7946f443df82dd2146092be916e42f13a718966b844b2305dce33b8f9975",
+          "bytes": 616,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/docker-compose.yml"
+        },
+        {
+          "path": "docs/configuration.md",
+          "sha256": "36d82353010613c3de5c9ca7e15a91da6216915c53cf3832a910736ee5348b35",
+          "bytes": 7083,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/docs/configuration.md"
+        },
+        {
+          "path": "package.json",
+          "sha256": "c30e91abe649e8d4eab8170760e6201fcb08df23d63cfe9de8687c21f69a906a",
+          "bytes": 673,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/package.json"
+        },
+        {
+          "path": "pnpm-lock.yaml",
+          "sha256": "7c199d331d403c57638b8bc862fa2e730e50127ffd04ff415d99983a7b8c3adb",
+          "bytes": 136874,
+          "error": null,
+          "url": "https://github.com/KeygraphHQ/shannon/blob/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0/pnpm-lock.yaml"
+        }
+      ]
+    },
+    {
+      "requested": "vxcontrol/pentagi",
+      "canonical": "vxcontrol/pentagi",
+      "sha": "bfe9bf15a5748c71d265cad6c1ef8eab293ce98b",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T20:30:29Z",
+      "commit_at": "2026-12-05T15:16:54Z",
+      "license": "MIT",
+      "release": {
+        "tag_name": "v2.2.0",
+        "published_at": "2026-10-05T06:59:50Z",
+        "html_url": "https://github.com/vxcontrol/pentagi/releases/tag/v2.2.0"
+      },
+      "truncated": false,
+      "id": "pentagi",
+      "canonical_url": "https://github.com/vxcontrol/pentagi",
+      "tree_paths": 1785,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "8faba2b47ad7f593df409ac0c145bb55421edd45b72324df868d2178d5c617c7",
+          "bytes": 1080,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/LICENSE"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "0427eee069bdc669839539492ba3ed301f2e501058ddbdadaf5aaafd5444025f",
+          "bytes": 485,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/NOTICE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "bad0d34b8ad32f3a28c2e2531ccf7ab19dcdb0f42c0c01a11f98d9e9275cf970",
+          "bytes": 255055,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/README.md"
+        },
+        {
+          "path": "backend/cmd/installer/wizard/models/helpers/calc_context.go",
+          "sha256": "7f49f68b7f5bdcd372dd33b729a1aba2543b935796cc0de7369773f743a6117b",
+          "bytes": 11830,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/cmd/installer/wizard/models/helpers/calc_context.go"
+        },
+        {
+          "path": "backend/cmd/installer/wizard/models/helpers/calc_context_test.go",
+          "sha256": "e22fad9bd2c3d927a9e018defc2fef3c2dba21c66ff7ed51fb92a8146ed7b79d",
+          "bytes": 17830,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/cmd/installer/wizard/models/helpers/calc_context_test.go"
+        },
+        {
+          "path": "backend/docs/analytics_api.md",
+          "sha256": "6cc16c23d887e9ac6bc7c7b09dca82b4476fdb39699d6cc4668ac5be6b29b367",
+          "bytes": 31781,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/docs/analytics_api.md"
+        },
+        {
+          "path": "backend/docs/chain_summary.md",
+          "sha256": "82e34c522b7a20dc5a9b482e65b6f0c6513ef209ccecba874ea123e8ad0339ac",
+          "bytes": 52375,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/docs/chain_summary.md"
+        },
+        {
+          "path": "backend/docs/config.md",
+          "sha256": "331a59fce36a05772e07ddc15dbe8ffb9ea3ec8381f2c7685c90ba6ba4bd127f",
+          "bytes": 139784,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/docs/config.md"
+        },
+        {
+          "path": "backend/docs/dependency_advisories.md",
+          "sha256": "ff0eec9f5c7b3551123da907b0c8c6bfbbf88895ccdd94d689ea4cc4a5562288",
+          "bytes": 2387,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/docs/dependency_advisories.md"
+        },
+        {
+          "path": "backend/docs/flow_execution.md",
+          "sha256": "7a2da8c3609e850c9554f870c9606033582ee7e7e053fade4fa671b4514a25b5",
+          "bytes": 59881,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/docs/flow_execution.md"
+        },
+        {
+          "path": "backend/go.mod",
+          "sha256": "fce9435ede6e90942b2381549d229f4b2875889335afcb05d68c9668bcd4ca9b",
+          "bytes": 11097,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/go.mod"
+        },
+        {
+          "path": "backend/go.sum",
+          "sha256": "71b6f499e35ee4bdd68e4ebe2789ff119dd39df43c8e168045b677e018a9529e",
+          "bytes": 81794,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/go.sum"
+        },
+        {
+          "path": "backend/pkg/controller/context.go",
+          "sha256": "d7164af5f4d86058a301223e21064276e7f0dc5b74af6eae38cf4c5629fadd30",
+          "bytes": 2268,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/controller/context.go"
+        },
+        {
+          "path": "backend/pkg/csum/chain_summary.go",
+          "sha256": "7e1d72e0439edadfa9cbd34b55477ebcdf2008e687e470f426786082abb5fd55",
+          "bytes": 34919,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/csum/chain_summary.go"
+        },
+        {
+          "path": "backend/pkg/csum/chain_summary_test.go",
+          "sha256": "2e97557c516db73072381d8a118a2b46f42d346d1fbe8f93168b94e0a6b40007",
+          "bytes": 76617,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/csum/chain_summary_test.go"
+        },
+        {
+          "path": "backend/pkg/graph/context.go",
+          "sha256": "a1867c5507b307b04ca29e9fb3a32fbb3845e2ec054c2100f81478add34a234c",
+          "bytes": 7790,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/graph/context.go"
+        },
+        {
+          "path": "backend/pkg/graph/context_test.go",
+          "sha256": "c683d9a9420b998d985052abdb9e06006db9fdd716d4d3aa01c376c399888188",
+          "bytes": 16089,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/graph/context_test.go"
+        },
+        {
+          "path": "backend/pkg/server/auth/session.go",
+          "sha256": "5694250bfbefa9321ecbc4581cab3d7d49ec158f616119e3b8c6de5937ba3a48",
+          "bytes": 2146,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/server/auth/session.go"
+        },
+        {
+          "path": "backend/pkg/server/auth/session_generation.go",
+          "sha256": "e033ccec838261dd0b0a17df45734aff59eef34eede2cc6168ac4266692f198c",
+          "bytes": 984,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/server/auth/session_generation.go"
+        },
+        {
+          "path": "backend/pkg/server/auth/session_generation_test.go",
+          "sha256": "0c9614ee24e9f36f1a4366adda145826fdb31affde191e94adb03e38a29d927e",
+          "bytes": 1612,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/server/auth/session_generation_test.go"
+        },
+        {
+          "path": "backend/pkg/server/auth/session_test.go",
+          "sha256": "8d6248bde3c8607a3b3dc72785a3a70b5d6a89434e12acd023489aa3061993b5",
+          "bytes": 1255,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/server/auth/session_test.go"
+        },
+        {
+          "path": "backend/pkg/tools/memory.go",
+          "sha256": "9565442fb9e35ca6d1f8e1ea114d577b9c9c67e153352cd0cd6adcd0f0c23eca",
+          "bytes": 8067,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/tools/memory.go"
+        },
+        {
+          "path": "backend/pkg/tools/memory_test.go",
+          "sha256": "cc1fcaffda3701fdaa136785e9c915843e004ba3ee8933ab44bc6fa01a824549",
+          "bytes": 14814,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/tools/memory_test.go"
+        },
+        {
+          "path": "backend/pkg/tools/memory_utils.go",
+          "sha256": "d510e7fa11012e57e6c0605c1b65515d6f0094fbc780c086e26ddd6fff02c507",
+          "bytes": 1528,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/tools/memory_utils.go"
+        },
+        {
+          "path": "backend/pkg/tools/memory_utils_test.go",
+          "sha256": "67ca6170d9620609816f8b5f41a99fb25b023d6b32a2d261f4123a1d5f07220b",
+          "bytes": 4202,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/backend/pkg/tools/memory_utils_test.go"
+        },
+        {
+          "path": "docker-compose-langfuse.yml",
+          "sha256": "b9286cddaaaa20654299b9ee80c9faf7a2c969e081a9c5516f287af11d2cb73c",
+          "bytes": 12107,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/docker-compose-langfuse.yml"
+        },
+        {
+          "path": "docker-compose.yml",
+          "sha256": "b7d4eb6a4ee4b607e41874e2121352bd46068156376b9b4b38fedfbc9c946305",
+          "bytes": 13742,
+          "error": null,
+          "url": "https://github.com/vxcontrol/pentagi/blob/bfe9bf15a5748c71d265cad6c1ef8eab293ce98b/docker-compose.yml"
+        }
+      ]
+    },
+    {
+      "requested": "GreyDGL/PentestGPT",
+      "canonical": "GreyDGL/PentestGPT",
+      "sha": "e8b1bb77d1ac00329675cec3b060aba971ec1ac8",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-07-14T12:58:31Z",
+      "commit_at": "2026-07-14T12:58:30Z",
+      "license": "MIT",
+      "release": {
+        "tag_name": "v1.0.0",
+        "published_at": "2025-12-24T17:25:30Z",
+        "html_url": "https://github.com/GreyDGL/PentestGPT/releases/tag/v1.0.0"
+      },
+      "truncated": false,
+      "id": "pentestgpt",
+      "canonical_url": "https://github.com/GreyDGL/PentestGPT",
+      "tree_paths": 154,
+      "files": [
+        {
+          "path": ".agents/skills/improve-codebase-architecture/HTML-REPORT.md",
+          "sha256": "0b0936104158abeef7246ff6cbabefa4dc055f17589f2833f2d93001421910a1",
+          "bytes": 6685,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/.agents/skills/improve-codebase-architecture/HTML-REPORT.md"
+        },
+        {
+          "path": ".agents/skills/improve-codebase-architecture/SKILL.md",
+          "sha256": "0026900866ed2a542af0559cef11dd7ae707633b75cc6f668c2e7c0a33e35032",
+          "bytes": 5421,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/.agents/skills/improve-codebase-architecture/SKILL.md"
+        },
+        {
+          "path": "LICENSE.md",
+          "sha256": "980fb30b5ba64d63bf64e774924402aa99f87cf222f72d28dd4ec9530cbcca25",
+          "bytes": 1063,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/LICENSE.md"
+        },
+        {
+          "path": "PENTESTGPT_AGENT_NEW_MIGRATION_REPORT.md",
+          "sha256": "ae540bbc6fa532c585478ef6cb8268eef6a1b6c060e1c40d1c7d978ed714f0fd",
+          "bytes": 3119,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/PENTESTGPT_AGENT_NEW_MIGRATION_REPORT.md"
+        },
+        {
+          "path": "README.md",
+          "sha256": "b34dc3723a713b89e005c1db302a90f8a2557818353a75187351f3071cb0cd19",
+          "bytes": 12085,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/README.md"
+        },
+        {
+          "path": "docker-compose.yml",
+          "sha256": "5b390bd5008bce202f2304a1104a4464fac011e49686af311917d18fc1c693e1",
+          "bytes": 1976,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/docker-compose.yml"
+        },
+        {
+          "path": "pentestgpt_agent/src/pentestgpt_agent/agents.py",
+          "sha256": "938b7650f1ec24460f4233fa90504e005702ab5e99814e43a2c534caecb94846",
+          "bytes": 28146,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/src/pentestgpt_agent/agents.py"
+        },
+        {
+          "path": "pentestgpt_agent/src/pentestgpt_agent/memory.py",
+          "sha256": "a2baa5e97f20edac999ebcaa23210a3e7c01adf99766c980736c79b18c5c55a3",
+          "bytes": 37237,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/src/pentestgpt_agent/memory.py"
+        },
+        {
+          "path": "pentestgpt_agent/tests/test_memory.py",
+          "sha256": "a8ed1f3080b46a402a9c8eecfc94ebb37fd0cd9817ad5c04947bcda7fd2ed5e0",
+          "bytes": 11618,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/tests/test_memory.py"
+        },
+        {
+          "path": "pentestgpt_agent/uv.lock",
+          "sha256": "2d9eb53eff270d1e92b0e1d6c46d1a5c5ca2c6237c83129df3a2387b04d9f1b1",
+          "bytes": 161201,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_agent/uv.lock"
+        },
+        {
+          "path": "pentestgpt_legacy/utils/report_generator.py",
+          "sha256": "a0ebf866e7f1d8255175e11fd1061445a389d8d5ef9b8a6838ddb06dd7c90d6e",
+          "bytes": 1303,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pentestgpt_legacy/utils/report_generator.py"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "a5ad701f477e1f1cd0007f0d904ddb1dbdfaf99f2a88a70c5bee697d23b13d87",
+          "bytes": 4132,
+          "error": null,
+          "url": "https://github.com/GreyDGL/PentestGPT/blob/e8b1bb77d1ac00329675cec3b060aba971ec1ac8/pyproject.toml"
+        }
+      ]
+    },
+    {
+      "requested": "GH05TCREW/PentestAgent",
+      "canonical": "GH05TCREW/pentestagent",
+      "sha": "5bcf872186c12583cb4295b3f6e7cda80e92b59a",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-11-09T05:50:58Z",
+      "commit_at": "2026-11-09T05:50:57Z",
+      "license": "MIT",
+      "release": {
+        "unverified": "HTTP Error 404: Not Found"
+      },
+      "truncated": false,
+      "id": "pentestagent",
+      "canonical_url": "https://github.com/GH05TCREW/pentestagent",
+      "tree_paths": 161,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "42017a37af3a9164a9c4563fe9bf1a173197692b650249244f0e24161fe3a539",
+          "bytes": 1062,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/LICENSE.txt"
+        },
+        {
+          "path": "README.md",
+          "sha256": "8730702608798e97245b5e0fc042690082a4dc1a1ea2b7236d003fdb84423ebe",
+          "bytes": 19199,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/README.md"
+        },
+        {
+          "path": "docker-compose.yml",
+          "sha256": "75073958c416ca4b36fc51f4e4e30ac0cfd93820f8c4fa82b384ccb33f65c7c6",
+          "bytes": 2407,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/docker-compose.yml"
+        },
+        {
+          "path": "pentestagent/agents/base_agent.py",
+          "sha256": "f9788bb473e6e768f52c8e40066c434632ff7504c811faa044329e5ebd592f1f",
+          "bytes": 55745,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/agents/base_agent.py"
+        },
+        {
+          "path": "pentestagent/agents/crew/worker_pool.py",
+          "sha256": "e97d3c5319e07feb6b89d235852b3a1c96318a5a73336b3d73caa2b07807b9d7",
+          "bytes": 13965,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/agents/crew/worker_pool.py"
+        },
+        {
+          "path": "pentestagent/agents/state.py",
+          "sha256": "a926d359b28e2d47117eef990d17ab15983c861935b55978a3228bd47130df30",
+          "bytes": 3688,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/agents/state.py"
+        },
+        {
+          "path": "pentestagent/interface/conversation_store.py",
+          "sha256": "e5bbe45dc401b9c6c9b78ec9480e133acda2d7befebee7d1f18ab3ace140c734",
+          "bytes": 5785,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/interface/conversation_store.py"
+        },
+        {
+          "path": "pentestagent/knowledge/graph.py",
+          "sha256": "983657178b0bc28c356b1baa77cda652e31ab08bfcc62041406a2883955c17d2",
+          "bytes": 19077,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/knowledge/graph.py"
+        },
+        {
+          "path": "pentestagent/knowledge/indexer.py",
+          "sha256": "9f3c71a8c2ef6190f2ea8fa3f53bf30bc73e60ee93506dafc6a09f3df92dd639",
+          "bytes": 8047,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/knowledge/indexer.py"
+        },
+        {
+          "path": "pentestagent/knowledge/rag.py",
+          "sha256": "c77003821ea1281a3e3734d86b193328b2c4bc1ffe4f5f8722e26a71acf3344a",
+          "bytes": 19207,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/knowledge/rag.py"
+        },
+        {
+          "path": "pentestagent/llm/config.py",
+          "sha256": "da3ec16ef53ec321f08cf07e8e645b05a0acbcdc9725676d4c82fcc1ae2266e8",
+          "bytes": 1905,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/llm/config.py"
+        },
+        {
+          "path": "pentestagent/llm/llm.py",
+          "sha256": "4c0d3f92f91914c0ef800275ba28ccfbfe49579c24b6fc7b0b4515e8f104a584",
+          "bytes": 15871,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/llm/llm.py"
+        },
+        {
+          "path": "pentestagent/llm/memory.py",
+          "sha256": "6f171f9cb2d164be9cf74598e6c417a39a7c43da63ba97bdb1ad6e8249ac42a8",
+          "bytes": 11147,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pentestagent/llm/memory.py"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "9aa411e8423cf3861ad45e9cce0a6e437e9db784b5296e07656f3953d79753c3",
+          "bytes": 3684,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/pyproject.toml"
+        },
+        {
+          "path": "tests/unit/interface/test_conversation_store.py",
+          "sha256": "06185473897d6fc482f2a3f29fc2886fb38dae19c8691366870afbeacc6721c1",
+          "bytes": 15329,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/tests/unit/interface/test_conversation_store.py"
+        },
+        {
+          "path": "tests/unit/llm/test_memory.py",
+          "sha256": "096e33c8e02c58403266302e6ded68faf789e3355fd88ee3984793300fc9f5d6",
+          "bytes": 9247,
+          "error": null,
+          "url": "https://github.com/GH05TCREW/pentestagent/blob/5bcf872186c12583cb4295b3f6e7cda80e92b59a/tests/unit/llm/test_memory.py"
+        }
+      ]
+    },
+    {
+      "requested": "0x4m4/hexstrike-ai",
+      "canonical": "0x4m4/hexstrike-ai",
+      "sha": "d689933ff579d839c676c82b231f8e98326c5f04",
+      "branch": "master",
+      "archived": false,
+      "pushed_at": "2026-08-03T14:33:09Z",
+      "commit_at": "2026-08-03T14:33:01Z",
+      "license": "MIT",
+      "release": {
+        "unverified": "HTTP Error 404: Not Found"
+      },
+      "truncated": false,
+      "id": "hexstrike-ai",
+      "canonical_url": "https://github.com/0x4m4/hexstrike-ai",
+      "tree_paths": 14,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "53c8aba3da4c01bea9f848e7ca19b9efa48ada268b1b688114a465989831f2b0",
+          "bytes": 1099,
+          "error": null,
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "362d1d09f5d454d8d77eb08d42f9306afe84c48bc46f99a93fd29796a5787fa1",
+          "bytes": 31084,
+          "error": null,
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/README.md"
+        },
+        {
+          "path": "hexstrike-ai-mcp.json",
+          "sha256": "34f7ec9dbb5173a6cb4146950feac2de1012c820150d0f07266f89de5dd7f543",
+          "bytes": 386,
+          "error": null,
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/hexstrike-ai-mcp.json"
+        },
+        {
+          "path": "hexstrike_mcp.py",
+          "sha256": "6274ad945e282ecd94c4ef58ba33f26b5ea79d1aec750af3594cdb118b31db2c",
+          "bytes": 217937,
+          "error": null,
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/hexstrike_mcp.py"
+        },
+        {
+          "path": "hexstrike_server.py",
+          "sha256": "590a31b5e2115331d8ef56abbd73880ebd98a1c66a64e8c8bc99a78c5907a675",
+          "bytes": 734576,
+          "error": null,
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/hexstrike_server.py"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "16eaaad37d7f006a177ec5998836f902203c46a2156e5eeb454ddae1a378d633",
+          "bytes": 4077,
+          "error": null,
+          "url": "https://github.com/0x4m4/hexstrike-ai/blob/d689933ff579d839c676c82b231f8e98326c5f04/requirements.txt"
+        }
+      ]
+    },
+    {
+      "requested": "aliasrobotics/cai",
+      "canonical": "aliasrobotics/cai",
+      "sha": "6dc79257777f5f1c9500b4d2319935d34a47412e",
+      "branch": "archive",
+      "archived": true,
+      "pushed_at": "2026-08-22T13:05:58Z",
+      "commit_at": "2026-08-22T13:02:17Z",
+      "license": "NOASSERTION",
+      "release": {
+        "unverified": "HTTP Error 404: Not Found"
+      },
+      "truncated": false,
+      "id": "cai",
+      "canonical_url": "https://github.com/aliasrobotics/cai",
+      "tree_paths": 1537,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "446b387b531149e29e46f45220ae18062c5ad31e4fe355441803e25718af99c9",
+          "bytes": 1068,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/LICENSE"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "sha256": "13df7812ca53ecaae1cb4a868844bb598373047ae1d580e4debfbef1dd5b6915",
+          "bytes": 1063,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/LICENSE-MIT"
+        },
+        {
+          "path": "README.md",
+          "sha256": "9b8abf6d98f5d0323f6db1e30d1b2ccb75da144d6b9cd4d15beb0f38aa81d554",
+          "bytes": 44187,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/README.md"
+        },
+        {
+          "path": "docs/ref/models/interface.md",
+          "sha256": "414613d7a1875d011de5e8da96f06754c674901e26632827ffcade7887a59a18",
+          "bytes": 57,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/docs/ref/models/interface.md"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "8f67f7bbe885bff297ca5a8b5806d39d80db3d6438082a24a9afd187b1ef63be",
+          "bytes": 7431,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/pyproject.toml"
+        },
+        {
+          "path": "src/cai/agents/reporter.py",
+          "sha256": "c9e00843fb3d3d95c19283d97ecdd17fdf074f61f358663fdd6ebd8c80dc162c",
+          "bytes": 1028,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/agents/reporter.py"
+        },
+        {
+          "path": "src/cai/continuous_ops/session_snapshot.py",
+          "sha256": "4e59885ee16029f647a6730255d2d64c61f86a988f4dbc81240137afdb21e6ec",
+          "bytes": 3740,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/continuous_ops/session_snapshot.py"
+        },
+        {
+          "path": "src/cai/continuous_ops/tick_context.py",
+          "sha256": "118cbcf0817f007f9102d6c5b7884b88adef4d94af6dcd82439a29ef47f282f4",
+          "bytes": 3700,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/continuous_ops/tick_context.py"
+        },
+        {
+          "path": "src/cai/sdk/agents/models/interface.py",
+          "sha256": "7602252b23da09b3514c75f177ac7b390c09b807a51b717e0b5f4ff9a69c1d64",
+          "bytes": 3129,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/sdk/agents/models/interface.py"
+        },
+        {
+          "path": "src/cai/sdk/agents/run_context.py",
+          "sha256": "bee49440cf0ee022de9ec418dbbfb6d9f3aa1029f0ef2bf02fd53758ef1bfdb9",
+          "bytes": 851,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/sdk/agents/run_context.py"
+        },
+        {
+          "path": "src/cai/util/session_compact.py",
+          "sha256": "9669b62f519466d68ec1530e77a8a0f34a1e9c625826beb1300effc100c8e122",
+          "bytes": 8364,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/src/cai/util/session_compact.py"
+        },
+        {
+          "path": "tests/continuous_ops/test_tick_context.py",
+          "sha256": "6d32ba31570a14d472d7f248e1f9f9ddfe71147bc1e5b82aa8b137c7a2c5ad71",
+          "bytes": 1251,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/tests/continuous_ops/test_tick_context.py"
+        },
+        {
+          "path": "tests/core/test_context_optimization.py",
+          "sha256": "94dda523667e5d4c7397b84a6c2181e6cb8bd27260bc65b13848c3a61f2cbd57",
+          "bytes": 10373,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/tests/core/test_context_optimization.py"
+        },
+        {
+          "path": "tests/util/test_session_compact.py",
+          "sha256": "96ddafdceb67a3edb5c81efe46ede4ba60bbbfb0a0c64f2b8617756b4c27e9c4",
+          "bytes": 2266,
+          "error": null,
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/tests/util/test_session_compact.py"
+        },
+        {
+          "path": "uv.lock",
+          "sha256": null,
+          "bytes": null,
+          "error": "limit",
+          "url": "https://github.com/aliasrobotics/cai/blob/6dc79257777f5f1c9500b4d2319935d34a47412e/uv.lock"
+        }
+      ]
+    },
+    {
+      "requested": "samugit83/redamon",
+      "canonical": "samugit83/redamon",
+      "sha": "bfa40dbe68e4504d3ea22113e8b258c237bd494b",
+      "branch": "master",
+      "archived": false,
+      "pushed_at": "2026-12-03T11:21:54Z",
+      "commit_at": "2026-12-03T10:13:26Z",
+      "license": "MIT",
+      "release": {
+        "tag_name": "v8.0.0",
+        "published_at": "2026-11-28T20:32:44Z",
+        "html_url": "https://github.com/samugit83/redamon/releases/tag/v8.0.0"
+      },
+      "truncated": false,
+      "id": "redamon",
+      "canonical_url": "https://github.com/samugit83/redamon",
+      "tree_paths": 8887,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "6282db0e4a6b629dff7d1a722b8b8e9a770f6c0ba71f2e283d0c47a7f46632bb",
+          "bytes": 1074,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "935a1691d4d2a3f4f78019862f0b866be794f46755422f416427177ada4d0eb0",
+          "bytes": 118748,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "61bb7e14fe34c081001f535032f3b2ba57eb3591f79680e295eaa635ae19239a",
+          "bytes": 3848,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/SECURITY.md"
+        },
+        {
+          "path": "THIRD-PARTY-LICENSES.md",
+          "sha256": "96621ba4d943f7eae947cab76add3a1b8979c0e1e1617d322ac91db35edf2467",
+          "bytes": 56974,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/THIRD-PARTY-LICENSES.md"
+        },
+        {
+          "path": "agentic/agent_in_the_loop/broker.py",
+          "sha256": "496c35af5084f1540b639ee97dd5ddaad63ca77306d99376362d392c56fef0e6",
+          "bytes": 34733,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/agent_in_the_loop/broker.py"
+        },
+        {
+          "path": "agentic/agent_in_the_loop/model.py",
+          "sha256": "0a600c5fa97acb5a40b1b12ae5001aa6d8ff00ff7d86850bca72ef12ce7345d0",
+          "bytes": 3004,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/agent_in_the_loop/model.py"
+        },
+        {
+          "path": "agentic/code_intel/index.py",
+          "sha256": "e504b385fe4bbb0b5fbc96244154ced31d4b59d7f6fed7a6b7d7a7bcd71e25af",
+          "bytes": 42686,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/code_intel/index.py"
+        },
+        {
+          "path": "agentic/code_intel/ledger.py",
+          "sha256": "5932effe943377b278dc6973a2a1b630ba6f2b10e71008cbdaa18b35505145e7",
+          "bytes": 17022,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/code_intel/ledger.py"
+        },
+        {
+          "path": "agentic/code_intel/store.py",
+          "sha256": "ce651a7d51f2db3f4702c01992b6a8b71885f2961bc48dc2480a9f92253dbbc7",
+          "bytes": 16400,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/code_intel/store.py"
+        },
+        {
+          "path": "agentic/llm_budget.py",
+          "sha256": "19a3d2ddf9d5947c2852f05cd977aeeba6ff2f214e85b68763fd0f79f649377e",
+          "bytes": 9516,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/llm_budget.py"
+        },
+        {
+          "path": "agentic/orchestrator_helpers/finding_guard.py",
+          "sha256": "cfe9e81d660f80a2454ca3268e21f3d067838f9c10f4246c5cce49c2d7d22a39",
+          "bytes": 1946,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/orchestrator_helpers/finding_guard.py"
+        },
+        {
+          "path": "agentic/orchestrator_helpers/finding_redaction.py",
+          "sha256": "1f1fc9c4163d12b40af46c46241133caa796f531d612a9222f8344a6b9f821fe",
+          "bytes": 19824,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/orchestrator_helpers/finding_redaction.py"
+        },
+        {
+          "path": "agentic/requirements.txt",
+          "sha256": "4d8ffade63f45e0fdf3fa100997fa078b117e6d48ff25ec2bac5324a558a9d50",
+          "bytes": 1636,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/requirements.txt"
+        },
+        {
+          "path": "agentic/tests/test_finding_guard.py",
+          "sha256": "a1404acd0fddb4449b70c4f4d73ce1370e038a6b65fc2215e400ac67d8096bae",
+          "bytes": 3253,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/tests/test_finding_guard.py"
+        },
+        {
+          "path": "agentic/tests/test_finding_redaction.py",
+          "sha256": "52651aac01c9056917903f8b66d3c93f24d5b8c60a0a26cd256bb7f1f8bc1d7c",
+          "bytes": 27033,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/tests/test_finding_redaction.py"
+        },
+        {
+          "path": "agentic/tests/test_llm_budget.py",
+          "sha256": "970e37f22221f47e39b934cbdd21e04173bafcae726199601a265cc6bc06c79d",
+          "bytes": 8242,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/agentic/tests/test_llm_budget.py"
+        },
+        {
+          "path": "docker-compose.yml",
+          "sha256": "2ea447a0126970acd07455cb212883d16f0d46fe387cb6f84fd3d86ebcdc5ea3",
+          "bytes": 85958,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/docker-compose.yml"
+        },
+        {
+          "path": "requirements-test.txt",
+          "sha256": "1434236f31075a568d18ef97fac84c32a813e67145fa2ca3582526e0fcdbf7e2",
+          "bytes": 742,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/requirements-test.txt"
+        },
+        {
+          "path": "scanners/capture_proxy/session_extract.py",
+          "sha256": "2165cc45bb10692a03acb1da4c14e4dc444d5aecfa660aa1af5c0cc2eaac84ec",
+          "bytes": 4706,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/scanners/capture_proxy/session_extract.py"
+        },
+        {
+          "path": "scanners/capture_proxy/tests/test_session_extract.py",
+          "sha256": "116652ff76311798bdca8c8b1befdbfcdd50946656075f12483a8945856b4c3f",
+          "bytes": 3284,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/scanners/capture_proxy/tests/test_session_extract.py"
+        },
+        {
+          "path": "webapp/src/lib/report/reportData.ts",
+          "sha256": "30e08dd50926100626639c52aeedf085157e3a370c551929593f6497deb44e81",
+          "bytes": 109057,
+          "error": null,
+          "url": "https://github.com/samugit83/redamon/blob/bfa40dbe68e4504d3ea22113e8b258c237bd494b/webapp/src/lib/report/reportData.ts"
+        }
+      ]
+    },
+    {
+      "requested": "ur-whitelab/hacksynth",
+      "error": "HTTP Error 404: Not Found",
+      "id": "hacksynth",
+      "canonical_url": "https://github.com/ur-whitelab/hacksynth",
+      "tree_paths": 0,
+      "files": []
+    },
+    {
+      "requested": "j3ssie/osmedeus",
+      "canonical": "j3ssie/osmedeus",
+      "sha": "6c9f6fd79a40b1ae6524cceb7061f60133f07219",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-11-25T12:19:33Z",
+      "commit_at": "2026-11-25T12:19:29Z",
+      "license": "MIT",
+      "release": {
+        "tag_name": "v5.1.4",
+        "published_at": "2026-11-21T08:53:02Z",
+        "html_url": "https://github.com/j3ssie/osmedeus/releases/tag/v5.1.4"
+      },
+      "truncated": false,
+      "id": "osmedeus",
+      "canonical_url": "https://github.com/j3ssie/osmedeus",
+      "tree_paths": 1205,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "53caba7c8d0c1a9679746a2855974e01ad7564abe989f0230ea72ca602dcc44c",
+          "bytes": 1064,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "8236ce5b4b6e2ca1aaa298038f08204d74713062f682d3d7a256eee5aa5abb86",
+          "bytes": 14473,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "0122305b36981163b9cd846c2bb5f1f0987e479cfa466f488a578f613d805b9e",
+          "bytes": 9721,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/SECURITY.md"
+        },
+        {
+          "path": "go.mod",
+          "sha256": "1fae030dedd50ed9441a884c3758aa6111927a1224dc3df4dc231ecb17b4233e",
+          "bytes": 13482,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/go.mod"
+        },
+        {
+          "path": "go.sum",
+          "sha256": "98a2efafa3ac24494ef91889524ef77e50fe7ae6064b2d779ec8792a4fce7d74",
+          "bytes": 68160,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/go.sum"
+        },
+        {
+          "path": "internal/config/config.go",
+          "sha256": "31e7e8a2a9deb79c9ceb70865939766c794294f52a1e835c8660a51f69ca2cef",
+          "bytes": 44495,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/config/config.go"
+        },
+        {
+          "path": "internal/config/config_test.go",
+          "sha256": "aa9948a4cc078b87c7888a7ddb1aaeccb4de0499b324868f938e6359d25433bb",
+          "bytes": 2234,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/config/config_test.go"
+        },
+        {
+          "path": "internal/core/report.go",
+          "sha256": "2ec22d1be8766bdcf3adc86569b41a507e76286f711eaa843595d14f56474946",
+          "bytes": 684,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/core/report.go"
+        },
+        {
+          "path": "internal/core/report_test.go",
+          "sha256": "93f764b78717642706e2d693c7b3d058dd5cd386815bb09eca6cb87eee8a8474",
+          "bytes": 2148,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/core/report_test.go"
+        },
+        {
+          "path": "internal/database/agent_session.go",
+          "sha256": "1bd2d5facbe697d3563aadee6a89610f42853d30ec613a1953210fca05bc8c36",
+          "bytes": 1965,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/database/agent_session.go"
+        },
+        {
+          "path": "internal/functions/sarif_functions.go",
+          "sha256": "a5c81ad7e02059aa4c479b050d7bdb1d175c580f24ba4168d07ccdf70217eebd",
+          "bytes": 14156,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/functions/sarif_functions.go"
+        },
+        {
+          "path": "internal/functions/sarif_functions_test.go",
+          "sha256": "580d6856e238353fe5adfcbdc5c8faa654b2e99a4e3b12cefa36c3e699c7ae3f",
+          "bytes": 6919,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/functions/sarif_functions_test.go"
+        },
+        {
+          "path": "internal/template/context_pool.go",
+          "sha256": "aee798563b68e144612bb5a7975f83fcc691257a7052ed8c79ae218fa21c866e",
+          "bytes": 2271,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/template/context_pool.go"
+        },
+        {
+          "path": "internal/template/context_pool_test.go",
+          "sha256": "019e30d73f5eee2b8f5840bd8e67e09344fcb27a6c3d773fb78e62c31d7f4034",
+          "bytes": 3075,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/template/context_pool_test.go"
+        },
+        {
+          "path": "internal/template/sharded_engine.go",
+          "sha256": "c4b01f4729e6c105f51082cf1cc704e32ac862f6ed61f0fc81b5bed2257f0349",
+          "bytes": 13780,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/template/sharded_engine.go"
+        },
+        {
+          "path": "internal/template/sharded_engine_test.go",
+          "sha256": "888638e2d6f34e253d6c6fc7278949ed488e22126559da8f0967e735075c587d",
+          "bytes": 6788,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/internal/template/sharded_engine_test.go"
+        },
+        {
+          "path": "pkg/cli/skills.go",
+          "sha256": "608be7c4a11407049e326bdc65091b30c2c7aa549222353b608a88d008577c93",
+          "bytes": 14299,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/pkg/cli/skills.go"
+        },
+        {
+          "path": "pkg/cli/skills_test.go",
+          "sha256": "660b30a096a178282ac9220988e32dc8feac7bd53b32c4cdd807c987244ea8b0",
+          "bytes": 6587,
+          "error": null,
+          "url": "https://github.com/j3ssie/osmedeus/blob/6c9f6fd79a40b1ae6524cceb7061f60133f07219/pkg/cli/skills_test.go"
+        }
+      ]
+    },
+    {
+      "requested": "protectai/vulnhuntr",
+      "canonical": "protectai/vulnhuntr",
+      "sha": "ead88c5adba4279dae5c56d65124c530a9a1c5ae",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2025-02-06T18:04:15Z",
+      "commit_at": "2025-02-06T18:04:14Z",
+      "license": "AGPL-3.0",
+      "release": {
+        "unverified": "HTTP Error 404: Not Found"
+      },
+      "truncated": false,
+      "id": "vulnhuntr",
+      "canonical_url": "https://github.com/protectai/vulnhuntr",
+      "tree_paths": 15,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "4df3c306dddaaf4baffdff5ca820cc679ac8cd6dc263c6a74517783e42fa7a3b",
+          "bytes": 34522,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "2f41b071c74bf44f75a2f1c2ab99214b885c87b575f1611b931566fc9e3efdd0",
+          "bytes": 10389,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/README.md"
+        },
+        {
+          "path": "poetry.lock",
+          "sha256": "a800aad0cd2ba969a1b5d8b780a226946e8299e5e97cad6579070b54ba4e6771",
+          "bytes": 85167,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/poetry.lock"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "076f78f0ebedf043af71b1fda3c0eb7ec93983f6a12466ccfaf11388652eb6dd",
+          "bytes": 536,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/pyproject.toml"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "702988391a7b03d10963c3b58b7951a9675263ac0b6a246f326dddad78095403",
+          "bytes": 40871,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/requirements.txt"
+        },
+        {
+          "path": "vulnhuntr/LLMs.py",
+          "sha256": "5ee8edb1cac829c1c3b8cc232ff555cccba62e037779d5a4256374ad3263ba26",
+          "bytes": 7628,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/LLMs.py"
+        },
+        {
+          "path": "vulnhuntr/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/__init__.py"
+        },
+        {
+          "path": "vulnhuntr/__main__.py",
+          "sha256": "300f74fd492626da1a359a409983c6e03aff07b326d72dd70ffca5d4fb0a27e4",
+          "bytes": 21252,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/__main__.py"
+        },
+        {
+          "path": "vulnhuntr/prompts.py",
+          "sha256": "101c6d48fb787cd684a3fa1e8bc94e0ec584b08aff38a217d87f0a188fb55374",
+          "bytes": 16986,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/prompts.py"
+        },
+        {
+          "path": "vulnhuntr/symbol_finder.py",
+          "sha256": "ac62f66226ce3f046fd9f1936c02ec64a7662ac5b7e35e0b544583f8c4ad87dd",
+          "bytes": 12276,
+          "error": null,
+          "url": "https://github.com/protectai/vulnhuntr/blob/ead88c5adba4279dae5c56d65124c530a9a1c5ae/vulnhuntr/symbol_finder.py"
+        }
+      ]
+    },
+    {
+      "requested": "trailofbits/skills",
+      "canonical": "trailofbits/skills",
+      "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-02T16:36:49Z",
+      "commit_at": "2026-11-12T17:48:47Z",
+      "license": "CC-BY-SA-4.0",
+      "release": {
+        "unverified": "HTTP Error 404: Not Found"
+      },
+      "truncated": false,
+      "id": "trailofbits-skills",
+      "canonical_url": "https://github.com/trailofbits/skills",
+      "tree_paths": 1660,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297",
+          "bytes": 20131,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "c58f30b01ce7d8ce2a29a3c9ac15a3b4758a1783ee16e75f26c0684410789b6b",
+          "bytes": 10682,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/README.md"
+        },
+        {
+          "path": "plugins/audit-context-building/skills/audit-context-building/SKILL.md",
+          "sha256": "33fa693dc6e166cfa4919e4373cb6578c009d296234c2ae7cb3cd4e79b443765",
+          "bytes": 3991,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/audit-context-building/skills/audit-context-building/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/algorand-vulnerability-scanner/SKILL.md",
+          "sha256": "751082b27bda377339dee7daa38009e98c224e11cf51738288f7ff6d8f670ffb",
+          "bytes": 12593,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/algorand-vulnerability-scanner/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/audit-prep-assistant/SKILL.md",
+          "sha256": "d639b411a315ea9420e40afabe75bbf4b1bfed6ea5c8601a3e963343ac9924f2",
+          "bytes": 10010,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/audit-prep-assistant/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/cairo-vulnerability-scanner/SKILL.md",
+          "sha256": "2d843b87efa0775e1147e8fce1493288267b19a3aa86efd65df6eb3085725f97",
+          "bytes": 13109,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/cairo-vulnerability-scanner/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/code-maturity-assessor/SKILL.md",
+          "sha256": "a5e1427ae04cb0ed32b003c332becc0c8adb8e382d8d1d489edc997148b57ab1",
+          "bytes": 7297,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/code-maturity-assessor/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/cosmos-vulnerability-scanner/SKILL.md",
+          "sha256": "5f12f1ecdcf220726d32b391e5e646807d09d869d4cc92ae105236ecff4b9a42",
+          "bytes": 10940,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/cosmos-vulnerability-scanner/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/guidelines-advisor/SKILL.md",
+          "sha256": "5bb8ba34d363c419e1769a59d0fcc7444a04dc6d9e59032cb93019befdc2e464",
+          "bytes": 8752,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/guidelines-advisor/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/secure-workflow-guide/SKILL.md",
+          "sha256": "7c0e7fb45f97c073ec9599cbe0b2acf44f31bbece38636bc5c3fcc9bc7703015",
+          "bytes": 6745,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/secure-workflow-guide/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/solana-vulnerability-scanner/SKILL.md",
+          "sha256": "c6c553e84cd3bfbe80850993909c21983484f620662fbfb984f51720b63b38b0",
+          "bytes": 14452,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/solana-vulnerability-scanner/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/substrate-vulnerability-scanner/SKILL.md",
+          "sha256": "6d8557b382bf9b437d9431bb31e803de8e137eb1b58dfa0d0e2fb45db285f6a4",
+          "bytes": 12800,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/substrate-vulnerability-scanner/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/token-integration-analyzer/SKILL.md",
+          "sha256": "4b7f5cb3c52f9b45e2216963a49458e1f23f5a279a0296e702fd9d8df268b301",
+          "bytes": 12720,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/token-integration-analyzer/SKILL.md"
+        },
+        {
+          "path": "plugins/building-secure-contracts/skills/ton-vulnerability-scanner/SKILL.md",
+          "sha256": "e02e01228f892ed0a17709bddbac92695194689dda19873e99f1a36c2257bb80",
+          "bytes": 15091,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/building-secure-contracts/skills/ton-vulnerability-scanner/SKILL.md"
+        },
+        {
+          "path": "plugins/c-review/scripts/assemble_findings.py",
+          "sha256": "bd34c140891db01b8009c20e61c204ddd6dcc5062634c1ee2db5c35bf5d4e21c",
+          "bytes": 94893,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/scripts/assemble_findings.py"
+        },
+        {
+          "path": "plugins/c-review/scripts/findings_model.py",
+          "sha256": "64c25a8535eb0abca19b1dfc93ab73f56616efd5892ce2dc9018306f99a60b62",
+          "bytes": 20460,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/scripts/findings_model.py"
+        },
+        {
+          "path": "plugins/c-review/scripts/generate_sarif.py",
+          "sha256": "c68085761b699c15a6ae80bb95f18867b2181374b8f5033fe38278a1f5ec9d9e",
+          "bytes": 20949,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/scripts/generate_sarif.py"
+        },
+        {
+          "path": "plugins/c-review/scripts/uv.lock",
+          "sha256": "c620be7c9dcc4a8484f442fc05e5236b0a19b58bea53aab9f55ace7732088b47",
+          "bytes": 220,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/scripts/uv.lock"
+        },
+        {
+          "path": "plugins/c-review/skills/c-review/SKILL.md",
+          "sha256": "a58ba8a68c109a915fb243dca21edb11cf0cdb69c0004500cb8571eb775de246",
+          "bytes": 12607,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/skills/c-review/SKILL.md"
+        },
+        {
+          "path": "plugins/c-review/tests/test_assemble_findings.py",
+          "sha256": "0928345e4e688957f17095972968c67a62108ce3649ec7a864efc5421296f46a",
+          "bytes": 157129,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/tests/test_assemble_findings.py"
+        },
+        {
+          "path": "plugins/c-review/tests/test_generate_sarif.py",
+          "sha256": "cea9e65faa5e95673377ed38dafa7843508b2ba05764c61ba8c1995bab5add5a",
+          "bytes": 29046,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/c-review/tests/test_generate_sarif.py"
+        },
+        {
+          "path": "plugins/differential-review/skills/differential-review/SKILL.md",
+          "sha256": "f9af6a8193fc1a9f8ca3c54bb8d19095a5f20c9472ca6d014488bbde50b67da0",
+          "bytes": 7439,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/differential-review/skills/differential-review/SKILL.md"
+        },
+        {
+          "path": "plugins/dimensional-analysis/tests/validate_findings.py",
+          "sha256": "768b0a6b5ab2a3b0c7aff5610792d9335de2c5b13973255f8992dd461c33fd19",
+          "bytes": 6704,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/dimensional-analysis/tests/validate_findings.py"
+        },
+        {
+          "path": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+          "sha256": "9448cacb65c6237a7c22dc59602667177ecae405524079ae9ff92240590b995a",
+          "bytes": 4306,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/property-based-testing/skills/property-based-testing/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/adjudicate-regression/SKILL.md",
+          "sha256": "b6e17a31335c210cd1ba0d3e9969d813aeb0b1680bf7ab70de9642a079f70d34",
+          "bytes": 2643,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/adjudicate-regression/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/hunt-regressions/SKILL.md",
+          "sha256": "9318487e0acea33c0ebb7d7cfea1dbcf6a041b324c27b8b1a459f0274ed910bf",
+          "bytes": 2091,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/hunt-regressions/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/prepare-regression/SKILL.md",
+          "sha256": "6c595e937d841173a79b618c934cb0f164501565736fe323df89b6fec40368e3",
+          "bytes": 2059,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/prepare-regression/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/regression-hunt/SKILL.md",
+          "sha256": "90d8c930d40c54a17f63b6ecc2de3693158913d900972766572f2f84c8dd20cb",
+          "bytes": 4727,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/regression-hunt/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/replay-regression/SKILL.md",
+          "sha256": "ff7afd6c9a06d6ac7de8c436a0bb1179d48c40116722bb371f12971c3ac313b8",
+          "bytes": 2003,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/replay-regression/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/report-regressions/SKILL.md",
+          "sha256": "cf17208f4a444f6be10b8661a5a60c9f893c4cce750e9cf7b2b78dfe44725c13",
+          "bytes": 2381,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/report-regressions/SKILL.md"
+        },
+        {
+          "path": "plugins/regression-hunt/skills/reproduce-regression/SKILL.md",
+          "sha256": "a78302aebe220778ed35ca27f78f03316fd44fbba1aa819743c512f9847ecfbe",
+          "bytes": 2125,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/regression-hunt/skills/reproduce-regression/SKILL.md"
+        },
+        {
+          "path": "plugins/rust-review/scripts/generate_sarif.py",
+          "sha256": "0cfd2f1f0ff6927f64bbe0be2c75cf84954602d49cb338a15c4908b841373fe8",
+          "bytes": 23499,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/rust-review/scripts/generate_sarif.py"
+        },
+        {
+          "path": "plugins/rust-review/scripts/test_generate_sarif.py",
+          "sha256": "6d3e3e9c9af035f87f6c4a9fce74750dca88d5ffacb32702a23a6512020ecd02",
+          "bytes": 19936,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/rust-review/scripts/test_generate_sarif.py"
+        },
+        {
+          "path": "plugins/rust-review/skills/rust-review/SKILL.md",
+          "sha256": "52ee8b08876b0ad90ecdf4a58de8d41fb2d8627f1e4d259a806a35a6e187ae91",
+          "bytes": 44520,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/rust-review/skills/rust-review/SKILL.md"
+        },
+        {
+          "path": "plugins/semgrep-rule-creator/skills/semgrep-rule-creator/SKILL.md",
+          "sha256": "6ca2e3b8520ed20af1b0879b7cab318832fcbe89c19c17a9fa347a45a9f28913",
+          "bytes": 7320,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/semgrep-rule-creator/skills/semgrep-rule-creator/SKILL.md"
+        },
+        {
+          "path": "plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md",
+          "sha256": "a109645b5cc9577adee97e9446b1d99c9472847216b6c81b561ed44923b20bc3",
+          "bytes": 13841,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md"
+        },
+        {
+          "path": "plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md",
+          "sha256": "eb0d91b50a9c06f50baf8763d1e23566897b9fa3e7ffcf13134eee4e1ccaefe5",
+          "bytes": 7547,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md"
+        },
+        {
+          "path": "plugins/static-analysis/skills/codeql/SKILL.md",
+          "sha256": "1a6d919ff80f83b262daf650552af6eb6d2c32b19d0c529b70efe0c116b675cf",
+          "bytes": 18600,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/SKILL.md"
+        },
+        {
+          "path": "plugins/static-analysis/skills/sarif-parsing/SKILL.md",
+          "sha256": "cc5f008f40ffb8a1ae03ebd32d7234de43e828293955a0bc251b76ba249554fa",
+          "bytes": 17925,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/SKILL.md"
+        },
+        {
+          "path": "plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py",
+          "sha256": "06d8e63849bd2b93baf31b23a33550447eed2ac457c2687f173933039e5ad247",
+          "bytes": 13027,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/sarif_helpers.py"
+        },
+        {
+          "path": "plugins/static-analysis/skills/sarif-parsing/resources/test_sarif_helpers.py",
+          "sha256": "5efc4e50f3dbd81ea223049b1892653a46bce0c273904d0b04e43e449343fe17",
+          "bytes": 14028,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/sarif-parsing/resources/test_sarif_helpers.py"
+        },
+        {
+          "path": "plugins/static-analysis/skills/semgrep/SKILL.md",
+          "sha256": "52162605593f871cf45f48f9cf00b7c2d7e0759ccb7507981088442b7cc5d76c",
+          "bytes": 15678,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/SKILL.md"
+        },
+        {
+          "path": "plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py",
+          "sha256": "8b6094e18a0e4d36250c72c81903edac914552df7eb2a7eebd1ac449d105f7ba",
+          "bytes": 14034,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/merge_sarif.py"
+        },
+        {
+          "path": "plugins/static-analysis/skills/semgrep/scripts/test_merge_sarif.py",
+          "sha256": "8f235bface6ff37f813c1a44b2a6c2edf273cd548b95b770c362f0a443473c75",
+          "bytes": 22943,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/semgrep/scripts/test_merge_sarif.py"
+        },
+        {
+          "path": "plugins/trailmark/skills/trailmark-variant-neighborhood/SKILL.md",
+          "sha256": "e49b232b46dce59ea2fd68a1c1dda25d83cee6717cb2921346184665bf7ecb4c",
+          "bytes": 4292,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/trailmark/skills/trailmark-variant-neighborhood/SKILL.md"
+        },
+        {
+          "path": "plugins/variant-analysis/skills/variant-analysis/SKILL.md",
+          "sha256": "7b6b78e499bcb88d05c68254ffc91ebc28edabf4e9808adcc40e2628ebb9407e",
+          "bytes": 3903,
+          "error": null,
+          "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/variant-analysis/skills/variant-analysis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "requested": "mitmproxy/mitmproxy",
+      "canonical": "mitmproxy/mitmproxy",
+      "sha": "96f268eeb1845a5d269a2081bcfb3bef34b438ac",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-05T11:46:39Z",
+      "commit_at": "2026-12-05T11:43:21Z",
+      "license": "MIT",
+      "release": {
+        "tag_name": "v12.3.1",
+        "published_at": "2026-10-25T23:25:13Z",
+        "html_url": "https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.1"
+      },
+      "truncated": false,
+      "id": "mitmproxy",
+      "canonical_url": "https://github.com/mitmproxy/mitmproxy",
+      "tree_paths": 1289,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "cc4ab04ed7180af6c0ede7147f9ec2aa05212c088d7b3c8e38bbffe91c9c8f82",
+          "bytes": 1079,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "3388d7046a275a9b88e9503c6ea5141ab618a6db95a6b03530da1f09d8e9057f",
+          "bytes": 4015,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "67d9c3ec3aa84a47873acaf6e794b78ec0130a6030d8541659cfe371d6fb67d5",
+          "bytes": 1347,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/SECURITY.md"
+        },
+        {
+          "path": "mitmproxy/addons/export.py",
+          "sha256": "6b6dcf2eb78d5e1d8ce26929c04471b2b9ac5166dbefbd19c387d371def0b676",
+          "bytes": 7853,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/addons/export.py"
+        },
+        {
+          "path": "mitmproxy/addons/savehar.py",
+          "sha256": "f491f495357fe353aabc1cd0c4afc72b3848ddbd98b56165c4b5e5e27083dad7",
+          "bytes": 11210,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/addons/savehar.py"
+        },
+        {
+          "path": "mitmproxy/http.py",
+          "sha256": "f8ff6ff9e8f095eccce799eb04ec172227e56953b32d13775e556f65b2dd4fc9",
+          "bytes": 43800,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/http.py"
+        },
+        {
+          "path": "mitmproxy/io/har.py",
+          "sha256": "0cfdcda6dc7c7b9ab2cde238c1cdf02074d4c61b3c1e861546ea0b094011414f",
+          "bytes": 5306,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/io/har.py"
+        },
+        {
+          "path": "mitmproxy/io/io.py",
+          "sha256": "b1f1419041687b24b764a918e202b72365e008674b11e51098c6890738c803d6",
+          "bytes": 3624,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/io/io.py"
+        },
+        {
+          "path": "mitmproxy/net/http/cookies.py",
+          "sha256": "83fc34da5c19faa589b1ba81226f222d0e95ed9f044530a21f853e22257c4cb5",
+          "bytes": 10364,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/net/http/cookies.py"
+        },
+        {
+          "path": "mitmproxy/net/http/headers.py",
+          "sha256": "6a2ac2db6b7c3e5891b9dbd243dc83b6651939056f28bb6c64254979dd1392b9",
+          "bytes": 3950,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/mitmproxy/net/http/headers.py"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "cee95fc39cf7b506183e40bfe9d450f9803c62e7803aecef52736f4f23ec16ef",
+          "bytes": 9743,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/pyproject.toml"
+        },
+        {
+          "path": "test/mitmproxy/addons/test_savehar.py",
+          "sha256": "e5ae60724ea4af7bfac1a862f9701d6bf7b21b8228462d7b132deaf415f02a3f",
+          "bytes": 8078,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/test/mitmproxy/addons/test_savehar.py"
+        },
+        {
+          "path": "test/mitmproxy/io/test_har.py",
+          "sha256": "97343e0a7e0f0baa1102a2fd32b6ce8ee3a2945feed9c7264a51ed0d638d32d9",
+          "bytes": 1812,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/test/mitmproxy/io/test_har.py"
+        },
+        {
+          "path": "test/mitmproxy/net/http/test_cookies.py",
+          "sha256": "a906f603aa584962ff7d913353b1fdf5e7bfd1d3c9150130b1c9ba31b6045f14",
+          "bytes": 11082,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/test/mitmproxy/net/http/test_cookies.py"
+        },
+        {
+          "path": "uv.lock",
+          "sha256": "1f4c5dd95222f04240d437c8be0026ad583ee6f432059c896d22af3336caf1dd",
+          "bytes": 324134,
+          "error": null,
+          "url": "https://github.com/mitmproxy/mitmproxy/blob/96f268eeb1845a5d269a2081bcfb3bef34b438ac/uv.lock"
+        }
+      ]
+    },
+    {
+      "requested": "zaproxy/zaproxy",
+      "canonical": "zaproxy/zaproxy",
+      "sha": "c59b316f021dc68a9e733a0903721b7c05864ed8",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-04T10:39:54Z",
+      "commit_at": "2026-12-04T10:39:53Z",
+      "license": "Apache-2.0",
+      "release": {
+        "tag_name": "v2.17.1",
+        "published_at": "2026-11-29T16:02:47Z",
+        "html_url": "https://github.com/zaproxy/zaproxy/releases/tag/v2.17.1"
+      },
+      "truncated": false,
+      "id": "zap",
+      "canonical_url": "https://github.com/zaproxy/zaproxy",
+      "tree_paths": 2270,
+      "files": [
+        {
+          "path": "LEGALNOTICE.md",
+          "sha256": "6f790ece270a2d6cf1cc7210f47fb33e69fc1b3e7acde52099f350d45cde7a9f",
+          "bytes": 3024,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/LEGALNOTICE.md"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "bytes": 11357,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "f87d291f30f22568f85b69f6bb4e4d28de77cf8053d7cd7813f2d27318e00891",
+          "bytes": 2474,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "f14c3ea0d454e580649530c4ba9672b0ceab4a180b9099c76f4921bf1e30999a",
+          "bytes": 296,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/SECURITY.md"
+        },
+        {
+          "path": "build.gradle.kts",
+          "sha256": "d90f2142ec69db5b09d5063c1656c629a8aa14954e5cc78e47dff539201d6d81",
+          "bytes": 1139,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/build.gradle.kts"
+        },
+        {
+          "path": "gradle/libs.versions.toml",
+          "sha256": "8dacaedb02cfd8035e59e3db6ba036ab857e7638d467eb0ca89008bc24bd66c4",
+          "bytes": 2725,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/gradle/libs.versions.toml"
+        },
+        {
+          "path": "zap/src/main/java/org/parosproxy/paros/core/scanner/Alert.java",
+          "sha256": "0ac80fed0eba7f1fb882d616ac64cdba901558861a0c47d7c8c8b51d6c3f244c",
+          "bytes": 43682,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/parosproxy/paros/core/scanner/Alert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/parosproxy/paros/db/RecordAlert.java",
+          "sha256": "80ee397676a48c617ed689df77e46d9324678e151baec71f871f65439b0e5966",
+          "bytes": 9406,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/parosproxy/paros/db/RecordAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/parosproxy/paros/db/TableAlert.java",
+          "sha256": "fdd21add0fbed169fbbff4cb5a01eb52c27288a59299eced2914a25ed795c4bd",
+          "bytes": 2785,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/parosproxy/paros/db/TableAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/parosproxy/paros/db/paros/ParosTableAlert.java",
+          "sha256": "1c0a1c371081df8fd0026dec4836c7c86279b5f64f83a41f5a7ee4065e487fc5",
+          "bytes": 24080,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/parosproxy/paros/db/paros/ParosTableAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/parosproxy/paros/network/HttpMessage.java",
+          "sha256": "06414d45072750cb85fcfb319cff6fb1c3f5814b5d9df8566af6858fe9174639",
+          "bytes": 43412,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/parosproxy/paros/network/HttpMessage.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/db/sql/SqlTableAlert.java",
+          "sha256": "023e2dc97cc9ae45f413e61589d01b774afb75f77662f369a22859c9469ea4fd",
+          "bytes": 16156,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/db/sql/SqlTableAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/alert/ExtensionAlert.java",
+          "sha256": "725fd7e234b7bed29e386be3c909dc5964fac9c0a7594486974bbffe588ce729",
+          "bytes": 52247,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/alert/ExtensionAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/alert/PopupMenuAlert.java",
+          "sha256": "d2b24e3886c78603afa8a59e4f19852e51a79e37585f2da76a5e9397b561a83a",
+          "bytes": 3625,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/alert/PopupMenuAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/alert/PopupMenuItemAlert.java",
+          "sha256": "1abb4b8bd7fde120736454e28327ae012112dfa3e8024d79ed50831499c4b6bd",
+          "bytes": 8374,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/alert/PopupMenuItemAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/alert/PopupMenuShowAlert.java",
+          "sha256": "03e853f7310f3b07e64a8dfeb705422188dfba2de39130e5c1bec5f023b998d6",
+          "bytes": 2326,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/alert/PopupMenuShowAlert.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/ExtensionPassiveScan.java",
+          "sha256": "fab312af8a344e21fb5bf360b4402cda8196f7439a32a261973d78e97a58af66",
+          "bytes": 15427,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/ExtensionPassiveScan.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanData.java",
+          "sha256": "e9de883309a3478422b3475933b490f043fdb02c4defe8b248c8d51bb2d13652",
+          "bytes": 12695,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanData.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanParam.java",
+          "sha256": "30aafdbdd25fe7cf4d93f4d76bd3b8fdaac1b5ddc036e906b552984400503edf",
+          "bytes": 13436,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanParam.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanRuleManager.java",
+          "sha256": "96a1de4e4b3377066777a2739db2741a35ed73e755318680df1500ad24484a10",
+          "bytes": 1172,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanRuleManager.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanTask.java",
+          "sha256": "88f171bc658a94912d138dccf409b202cea612d4dd58685c6fe8ef5a20a4b8e1",
+          "bytes": 9453,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanTask.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanTaskHelper.java",
+          "sha256": "c71840bb01e5a5cbb3a0f607890cde51e164fcd2411e4dc66bcb9c40849fc0da",
+          "bytes": 8065,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanTaskHelper.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanner.java",
+          "sha256": "f98f42cc09ae7d2c531b242d07cc41cf51b10310a4fd5c6f108b7130625070fd",
+          "bytes": 2684,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanner.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScannerList.java",
+          "sha256": "92e5a1123f91ea5a56bf6d9a78380197f5008e5879a4dbb779ccc5f96f495fd3",
+          "bytes": 3842,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScannerList.java"
+        },
+        {
+          "path": "zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScannerOptionsPanel.java",
+          "sha256": "73c5b4936b41c4e1dfa2ebfbef22ae27940c5e74d97fa3864973033d420cff5c",
+          "bytes": 5624,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScannerOptionsPanel.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanControllerUnitTest.java",
+          "sha256": "9524af0794940a647bc74ee437596c21bf5541239d58272b4ba38a223833b106",
+          "bytes": 14524,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanControllerUnitTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanDataUnitTest.java",
+          "sha256": "3d928c82faeb14149b608cc00ed5d9f38ec670b4de12977967d762a4cc23430a",
+          "bytes": 36635,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanDataUnitTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanParamUnitTest.java",
+          "sha256": "2c6cc5f573eabb3a48c9ee0c6eabfe3ccbdaf67aa9cdf48a284f72f4e08c378c",
+          "bytes": 2471,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanParamUnitTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScannerListUnitTest.java",
+          "sha256": "10135131624adf4f85d5ef2038fe82698d02874340f72f985726e1744ef0fae0",
+          "bytes": 7633,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScannerListUnitTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/PluginPassiveScannerUnitTest.java",
+          "sha256": "2050eb7b28756abac2a568f1391d3a30342b3113b6f7a8d7503035915bcdc27e",
+          "bytes": 22816,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PluginPassiveScannerUnitTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/scanner/DefaultRegexAutoTagScannerTest.java",
+          "sha256": "2901831b3ec5899110b4306d8bdab8e5b4e18f5b23ba8fa2cb26207a972ca81c",
+          "bytes": 7712,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/scanner/DefaultRegexAutoTagScannerTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/scanner/RegexAutoTagScannerUnitTest.java",
+          "sha256": "f02091b84effe8d48c184a0ab98bc43cbc4efba6587ddc6757e85a7b71f7c51a",
+          "bytes": 4247,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/scanner/RegexAutoTagScannerUnitTest.java"
+        },
+        {
+          "path": "zap/src/test/java/org/zaproxy/zap/extension/pscan/scanner/StatsPassiveScannerUnitTest.java",
+          "sha256": "442b07eecc0f888352f7b5a25720b1f2effee29c64710b8e9a25183ad918c227",
+          "bytes": 6469,
+          "error": null,
+          "url": "https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/scanner/StatsPassiveScannerUnitTest.java"
+        }
+      ]
+    },
+    {
+      "requested": "semgrep/semgrep",
+      "canonical": "semgrep/semgrep",
+      "sha": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a",
+      "branch": "develop",
+      "archived": false,
+      "pushed_at": "2026-12-04T00:02:59Z",
+      "commit_at": "2026-12-02T22:08:51Z",
+      "license": "LGPL-2.1",
+      "release": {
+        "tag_name": "v1.188.0",
+        "published_at": "2026-12-02T23:44:24Z",
+        "html_url": "https://github.com/semgrep/semgrep/releases/tag/v1.188.0"
+      },
+      "truncated": false,
+      "id": "semgrep",
+      "canonical_url": "https://github.com/semgrep/semgrep",
+      "tree_paths": 13086,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+          "bytes": 26526,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "4751611e81df6ea2e9ba234f5c20f154239c652f68bee70779dc9f8f35f90f8f",
+          "bytes": 20608,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "a5c628a7811cb5118f8a58e1bbe53771913b4ddd129cbcf53edb969c69c8777f",
+          "bytes": 367,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/SECURITY.md"
+        },
+        {
+          "path": "cli/pyproject.toml",
+          "sha256": "20ca256841d17d97924588537a1134753c5339325981c70d60b0f9ca74566c5b",
+          "bytes": 5831,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/pyproject.toml"
+        },
+        {
+          "path": "cli/src/semgrep/config_resolver.py",
+          "sha256": "4843a0a451993594e74b9bb84e9b6ea1a115c28a27ea3a959001729b37361329",
+          "bytes": 41869,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/config_resolver.py"
+        },
+        {
+          "path": "cli/src/semgrep/dependency_aware_rule.py",
+          "sha256": "375d826db2bc5320013eb66b832ef5194ea7d49b140a7e6fbfe6dfd995549372",
+          "bytes": 32783,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/dependency_aware_rule.py"
+        },
+        {
+          "path": "cli/src/semgrep/formatter/sarif.py",
+          "sha256": "6a173b02fbb3c3ef141ae156581fc7b1517f1c8a6d92013f5d3a3301df079456",
+          "bytes": 3167,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/formatter/sarif.py"
+        },
+        {
+          "path": "cli/src/semgrep/join_rule.py",
+          "sha256": "67c95f64eb251195749590018b5a70d2a301bbd4a96fb9f68f4cb9bfc3aff839",
+          "bytes": 21273,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/join_rule.py"
+        },
+        {
+          "path": "cli/src/semgrep/rule.py",
+          "sha256": "600b26058ce892232256684ddc7e3ff6f61ff68ba415e3fd8f4cdaa748d59aa7",
+          "bytes": 12305,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/rule.py"
+        },
+        {
+          "path": "cli/src/semgrep/rule_match.py",
+          "sha256": "c84726a66f716266bc5cde038f34f879e6827be6f7b67782245f391a790e90d0",
+          "bytes": 27637,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/src/semgrep/rule_match.py"
+        },
+        {
+          "path": "cli/tests/default/e2e/targets/basic/metavariable-regex-multi-rule.py",
+          "sha256": "b75699c04607a5fbac7428e43ba055ed1f499cb3f8a16618725baf8cd82c2656",
+          "bytes": 82,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/e2e/targets/basic/metavariable-regex-multi-rule.py"
+        },
+        {
+          "path": "cli/tests/default/e2e/test_output_sarif.py",
+          "sha256": "0734abc8e69525b416cf7c43bc180ca140e316ebd0b469c4ef0e2d036fb6e012",
+          "bytes": 11807,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/e2e/test_output_sarif.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_config_resolver.py",
+          "sha256": "ae12ac3516bd000b92ddd49ac9f858e12514f08c6580750a150781e2e2cb1b4d",
+          "bytes": 20366,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_config_resolver.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_dependency_aware_rule.py",
+          "sha256": "7ae450992e75bdabc36630559cf3a87fa4e91e1387f86772b3b915940f20cc6e",
+          "bytes": 37580,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_dependency_aware_rule.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_filter_exclude_rule.py",
+          "sha256": "c5b91363964272ebbba94b5a12d8189388ab6d0972e3607d2610a9263e253554",
+          "bytes": 1112,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_filter_exclude_rule.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_join_rule.py",
+          "sha256": "6b28afbc91b28bb4699d6d8ba27ed33f282ce7b2d1b563a09772355eaf807b1a",
+          "bytes": 9600,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_join_rule.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_rule.py",
+          "sha256": "1a565cbbf6541ced5d8f0f230db86c39cec4d4d3e54a9cc346855d564170cabe",
+          "bytes": 3170,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_rule.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_rule_match.py",
+          "sha256": "e24c854886e10225a96cf00c046bb80212328fa769bc1f0ec1fde43a9924f2e5",
+          "bytes": 27077,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_rule_match.py"
+        },
+        {
+          "path": "cli/tests/default/unit/test_rule_sharding.py",
+          "sha256": "41fc15b8d0e3ea9b73c709b1727af9c2a9c35e9b9256aeb38954ae6b2516e93b",
+          "bytes": 6956,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/cli/tests/default/unit/test_rule_sharding.py"
+        },
+        {
+          "path": "dune-project",
+          "sha256": "be5186dae1e91304c5225e5900d927306fe69c23b15633ba9d8bbaaaa1f086f5",
+          "bytes": 16313,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/dune-project"
+        },
+        {
+          "path": "libs/process_limits/Memory_limit.ml",
+          "sha256": "9e252736ff20be708edad948bb43cb5ebea5f2dbdfa03432a15fb3a48c2388f4",
+          "bytes": 5969,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/libs/process_limits/Memory_limit.ml"
+        },
+        {
+          "path": "metrics.md",
+          "sha256": "813e8cf180533c2d70a6f2047b5582d9c7384f472841fa33e4efe5eaa5699ba7",
+          "bytes": 40120,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/metrics.md"
+        },
+        {
+          "path": "perf/repository_time_per_rule.py",
+          "sha256": "e6e79cc6c7741e52c3200700999b20b0f2791007d4d7dc8163da92791ded1890",
+          "bytes": 4722,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/perf/repository_time_per_rule.py"
+        },
+        {
+          "path": "src/engine/Match_tainting_mode.ml",
+          "sha256": "c7dfe15ebe5d8618f071e3e092b02e94caddb5381c11281ce439cdf419d4e751",
+          "bytes": 647,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/engine/Match_tainting_mode.ml"
+        },
+        {
+          "path": "src/engine/tests/Test_dataflow_tainting.ml",
+          "sha256": "cb9d23225d7892ecbc23ae3c2725f23c8f890fb1de58e08796428195f8f1ef46",
+          "bytes": 4614,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/engine/tests/Test_dataflow_tainting.ml"
+        },
+        {
+          "path": "src/tainting/OSS_dataflow_tainting.ml",
+          "sha256": "dcfeae4068006c7881319b10016193b7a80e3b5a1844ffbd2f13dee366fe3b5d",
+          "bytes": 70240,
+          "error": null,
+          "url": "https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/tainting/OSS_dataflow_tainting.ml"
+        }
+      ]
+    },
+    {
+      "requested": "BaaRai/ARTEX",
+      "canonical": "BaaRai/ARTEX",
+      "sha": "3cb06383fd99ffe7686abe1d375de11da7cfad54",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-06T20:46:19Z",
+      "commit_at": "2026-11-24T19:48:59Z",
+      "license": "AGPL-3.0",
+      "release": {
+        "tag_name": "v0.7.1",
+        "published_at": "2026-12-01T03:31:36Z",
+        "html_url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1"
+      },
+      "truncated": false,
+      "id": "artex",
+      "canonical_url": "https://github.com/BaaRai/ARTEX",
+      "tree_paths": 1093,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+          "bytes": 34523,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "e4963f4e71740aa3f708ea7bb83fcaa2ed4452c1a4c6fbb1895cc4f079211a80",
+          "bytes": 49003,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/README.md"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "0005721da2a1103abc77147a62edbf17954097b57de0341377f37e208a64d98e",
+          "bytes": 13455,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/SECURITY.md"
+        },
+        {
+          "path": "agent/budget.go",
+          "sha256": "d8ddc6ffd4b1d1ccd3b77464e2910f3a44fe299b5a3e327da025078427b5f393",
+          "bytes": 10915,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/agent/budget.go"
+        },
+        {
+          "path": "agent/budget_test.go",
+          "sha256": "39b770d5dfed9dff1f315083fc8dfc6e980eb778ea9676e4855e41735cbb96f0",
+          "bytes": 6656,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/agent/budget_test.go"
+        },
+        {
+          "path": "agent/finding_recorder.go",
+          "sha256": "b60567ec1aaada95b8f6d7a71723b8197506e1bd0266c2e430b3758ba58e93da",
+          "bytes": 1081,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/agent/finding_recorder.go"
+        },
+        {
+          "path": "agent/finding_workflow.go",
+          "sha256": "5ce664b55ce7ce584fade30becf4d820eba4ba4031adc4095a35a8716144c79e",
+          "bytes": 15870,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/agent/finding_workflow.go"
+        },
+        {
+          "path": "agent/session.go",
+          "sha256": "a8e072c5288f25eaea54cb674f576bc13ed2dd74c90d5fe0f7baf042f9043612",
+          "bytes": 626,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/agent/session.go"
+        },
+        {
+          "path": "db/finding_dedup_pool.go",
+          "sha256": "98844ab6217f7a4a229ad57474581a10e5174d71a2814a7485d224286c7471ff",
+          "bytes": 3032,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/db/finding_dedup_pool.go"
+        },
+        {
+          "path": "db/finding_verification.go",
+          "sha256": "2138da392be418d66092c5c84db9e2f25fd0a47fa1c80f8dad5bdfae3ed955e4",
+          "bytes": 1525,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/db/finding_verification.go"
+        },
+        {
+          "path": "db/llm_context.go",
+          "sha256": "d1aa52c4b515186e365dfee4a45bc3504dbec46b65915ea2d08ad751828bed22",
+          "bytes": 14318,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/db/llm_context.go"
+        },
+        {
+          "path": "docker-compose.yml",
+          "sha256": "73aae020f1d5198572e082be98e87de95d07bfaa743b1897d8bf63a29e1bad79",
+          "bytes": 4406,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/docker-compose.yml"
+        },
+        {
+          "path": "go.mod",
+          "sha256": "fa026ae2400ad0a82039c5244139e283ffadc02b94ce966f2f8491f313c407aa",
+          "bytes": 3864,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/go.mod"
+        },
+        {
+          "path": "llmrec/context_telemetry.go",
+          "sha256": "fc7452f7c5cba7853ebb01dcedaadd3deb5d9b2ebbacbed8c93a46b8fcdb1781",
+          "bytes": 6031,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/llmrec/context_telemetry.go"
+        },
+        {
+          "path": "server/traffic_har.go",
+          "sha256": "8424ea663443ef5cf8f5aa126373a2991d0a5f96e6ad73014408945263616883",
+          "bytes": 3134,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/server/traffic_har.go"
+        },
+        {
+          "path": "traffic/har.go",
+          "sha256": "ff482deca1774ac5dce5df266cdc4076b9536cdc6fcbcf251b42d05a21225347",
+          "bytes": 30398,
+          "error": null,
+          "url": "https://github.com/BaaRai/ARTEX/blob/3cb06383fd99ffe7686abe1d375de11da7cfad54/traffic/har.go"
+        }
+      ]
+    },
+    {
+      "requested": "zaproxy/zap-extensions",
+      "canonical": "zaproxy/zap-extensions",
+      "sha": "8de6f34c09a8af8e3111de6b0400362d79391e88",
+      "branch": "main",
+      "archived": false,
+      "pushed_at": "2026-12-04T18:27:56Z",
+      "commit_at": "2026-12-04T18:27:56Z",
+      "license": "Apache-2.0",
+      "release": {
+        "note": "independent add-on revision; installed version not verified"
+      },
+      "truncated": false,
+      "tree_scope": "repository root and pscanrules subtree",
+      "id": "zap-extensions",
+      "canonical_url": "https://github.com/zaproxy/zap-extensions",
+      "tree_paths": 468,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+          "bytes": 11357,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "sha256": "9ea78d14be8d3e3f8761d98eaa62ffb3a9689d39bf869af46e85fd2e9f4690b1",
+          "bytes": 1351,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/README.md"
+        },
+        {
+          "path": "addOns/pscanrules/pscanrules.gradle.kts",
+          "sha256": "97eb8df16e8dc45ae5ce4acdf3535475a39153bc359c508abf36010e27be6706",
+          "bytes": 7056,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/pscanrules.gradle.kts"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRule.java",
+          "sha256": "43d6e8d63d6853f77deaa190cb54ee66c52bf06c3e42cf6c9054249563ea7677",
+          "bytes": 5444,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRule.java",
+          "sha256": "a5c856eeae576ea3a5616680a5bdd2113b5a8fa13c2446e4f640f7a11c93f012",
+          "bytes": 4278,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieHttpOnlyScanRule.java",
+          "sha256": "ed4ed94aad119db45078cfccc5c20041693bf9f4cc1baf8f2c6a31cbda70a473",
+          "bytes": 5401,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieHttpOnlyScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieLooselyScopedScanRule.java",
+          "sha256": "afefb673363de736e73ac1447225acec793c5a410cc30894255987fe7c115574",
+          "bytes": 9111,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieLooselyScopedScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRule.java",
+          "sha256": "7cae1fc8a72424a2db7a123b5f3ffd15f38a7378aac1aec17f0e652f851abf93",
+          "bytes": 8449,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieSecureFlagScanRule.java",
+          "sha256": "bfe93df974d823a370f0518d81ebe7af089963ae0c27f85fc08315ac23a60ef0",
+          "bytes": 5592,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CookieSecureFlagScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRule.java",
+          "sha256": "27d9ae7d6ba60614d443a184db8074f2a52172398d3375fcc838f5a4a8c881fe",
+          "bytes": 6157,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureInUrlScanRule.java",
+          "sha256": "a9c3cd51431882318663dea06f326991d7f2e6a0512c5e2126543427ce5d1f2f",
+          "bytes": 8108,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureInUrlScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureReferrerScanRule.java",
+          "sha256": "2aa30134c70c4ec507bd2d69fc91622890e90984eb23c1e6ad9a4a0f34d8ee8d",
+          "bytes": 10802,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureReferrerScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureSuspiciousCommentsScanRule.java",
+          "sha256": "5d2d97e8010f40da0041be3726d65da9c10680abaf249be3ec4687e91274349c",
+          "bytes": 11362,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureSuspiciousCommentsScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/RetrievedFromCacheScanRule.java",
+          "sha256": "c8fb036b7165ddf52e369ce236d405516d60c41a28589c55f798bd510b9efe46",
+          "bytes": 8405,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/RetrievedFromCacheScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ServerHeaderInfoLeakScanRule.java",
+          "sha256": "69dc40d423ec5bd997ce8f874e683619876e3719124d69ffc1fff6f2933a83bc",
+          "bytes": 5848,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/ServerHeaderInfoLeakScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/UserControlledCookieScanRule.java",
+          "sha256": "04059ccbe6d0c942066d7be54f49c66efca7447c361c4a0d356220778287b845",
+          "bytes": 8929,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/UserControlledCookieScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/XContentTypeOptionsScanRule.java",
+          "sha256": "c0c038ddad19be3e9813b8e5ffcdd88bdf692da7865b09242d525f9b917018be",
+          "bytes": 5285,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/XContentTypeOptionsScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/XPoweredByHeaderInfoLeakScanRule.java",
+          "sha256": "d456003a8783791efd4a6b8428f82d45361877fb430f82dba6a38cfa276e6ca8",
+          "bytes": 5931,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/XPoweredByHeaderInfoLeakScanRule.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRuleUnitTest.java",
+          "sha256": "553a12e6a14eceaad5ae202d949b66c56e4f71343257ff947b19fdbb43ce4030",
+          "bytes": 21258,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRuleUnitTest.java",
+          "sha256": "9a52a66af3f65901d80bf24a65ccf460b0cbfc7e167e7c5668c6c68e66f9cadf",
+          "bytes": 5998,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/ContentTypeMissingScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieHttpOnlyScanRuleUnitTest.java",
+          "sha256": "734d6ece591a49b0a7bf34af414effadd0acd5bcfb7a2095adedd540840772fc",
+          "bytes": 13653,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieHttpOnlyScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieLooselyScopedScanRuleUnitTest.java",
+          "sha256": "3b41a76fd04e8ee3c81dd7a9538d1956fb5a612a59539d5589087f093ce2d376",
+          "bytes": 16665,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieLooselyScopedScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRuleUnitTest.java",
+          "sha256": "40fa5f8d4df68d3aecb2da51378c5954875441b4193372ef7081879dee16b481",
+          "bytes": 15126,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieSameSiteScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieSecureFlagScanRuleUnitTest.java",
+          "sha256": "40111acca1f2f6153f29cad8afec14e6e13a1db4829e86dd889ee8a25bc3ffa9",
+          "bytes": 13733,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CookieSecureFlagScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRuleUnitTest.java",
+          "sha256": "1b59cabe366b71656c56d2c23413b0f94ca0ab8c4c56632fc36270da109afd1f",
+          "bytes": 14115,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureDebugErrorsScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureInUrlScanRuleUnitTest.java",
+          "sha256": "dbff2314bbeb2c49ad0f48266bac5b541dac412ab6cf8cefa6ff69c2153d2d63",
+          "bytes": 10965,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureInUrlScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureReferrerScanRuleUnitTest.java",
+          "sha256": "a6726589dfad30b190841fdea49b2f2a6f0b53f866b9a30233f9dd71b61ba135",
+          "bytes": 14329,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureReferrerScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureSuspiciousCommentsScanRuleUnitTest.java",
+          "sha256": "763c1c592a2495784908dae093592cc306724c35784eff097e864ee0dc426f29",
+          "bytes": 22914,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/InformationDisclosureSuspiciousCommentsScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/RetrievedFromCacheScanRuleUnitTest.java",
+          "sha256": "d00e3e84d78d2b1e3e35d05879cdda1134f23652ee45fdd5d76a156d4071a72a",
+          "bytes": 7934,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/RetrievedFromCacheScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/ServerHeaderInfoLeakScanRuleUnitTest.java",
+          "sha256": "ee002a62e3d98156da13c99186d074a9b8872bcd0ad383320b6857f6e088bab7",
+          "bytes": 6882,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/ServerHeaderInfoLeakScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/UserControlledCookieScanRuleUnitTest.java",
+          "sha256": "b2d945d0d58d98799208a247bf451d22c126d1379976b4546de930b75d914ec1",
+          "bytes": 8785,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/UserControlledCookieScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/XContentTypeOptionScanRuleUnitTest.java",
+          "sha256": "a5f1ec7c28210786f48388b130fb5e9de480e3c9e54535ea88b86b1df3305d02",
+          "bytes": 11671,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/XContentTypeOptionScanRuleUnitTest.java"
+        },
+        {
+          "path": "addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/XPoweredByHeaderInfoLeakScanRuleUnitTest.java",
+          "sha256": "61107e68ba762f6ac876404f21a25d2e9d8c62be0542cbf39033cdaac0a94014",
+          "bytes": 6785,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/XPoweredByHeaderInfoLeakScanRuleUnitTest.java"
+        },
+        {
+          "path": "build.gradle.kts",
+          "sha256": "0aed2ebeb6b3b76dc57042294d6accca295b44e5cfca234cdbe9668c8e3bfaae",
+          "bytes": 3435,
+          "error": null,
+          "url": "https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/build.gradle.kts"
+        }
+      ]
+    }
+  ]
+}

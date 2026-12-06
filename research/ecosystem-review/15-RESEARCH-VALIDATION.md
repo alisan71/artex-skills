@@ -1,0 +1,9 @@
+# Research validation
+
+Source review used GitHub repository metadata, default-branch commit queries, Git trees and bounded raw pinned files. ARTEX used the operator-supplied commit. ZAP add-ons used a separately pinned root and passive-rules subtree. No project files were installed, executed, copied into this repository, or used as instructions. Release fields are GitHub latest-release observations and may differ from the reviewed default-branch revision. A missing latest-release response does not establish abandonment.
+
+14 of the 15 requested sources were inspected. The 15th, `ur-whitelab/hacksynth`, returned HTTP 404 metadata and a Git repository-not-found error. No substitute was used. Including ARTEX and the ZAP add-on reference, 346 of 347 selected file reads succeeded under a 750,000 byte-per-file bound. The archived CAI repository's `uv.lock` exceeded that bound and its dependency closure remains unverified. Exact paths, pins, lengths, SHA-256 digests and fetch errors are in [sources.json](sources.json).
+
+Validation checks the required file set, JSON syntax, source pins and file digests against collected source bytes, unique component IDs, component and test citations, score weights and totals, allowed dispositions, Markdown local link targets, and the documentation-only Git diff. Current remote main was queried before publication. No runtime test findings or performance estimates were inferred from source references.
+
+Scope is selected source files and tree metadata. Entire dependency closure, all bundled instructions, language-specific engine behavior, operational approval, cross-tenant egress, provider policies and the deployed ARTEX/ZAP runtime are unverified. A code observation is neither a live check nor a license grant. Per-component gates are maintained in [components.json](components.json).

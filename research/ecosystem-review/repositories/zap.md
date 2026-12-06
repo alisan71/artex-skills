@@ -1,0 +1,21 @@
+# zaproxy/zaproxy
+
+Canonical repository [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy). Inspected `c59b316f021dc68a9e733a0903721b7c05864ed8` on `main`. Commit timestamp 2026-12-04T10:39:53Z; archived False; latest release observation v2.17.1 2026-11-29T16:02:47Z. Root license metadata `Apache-2.0`. Scope 2270 tree paths and 33 selected source files. Full source hashes are in [sources.json](../sources.json).
+
+## Source-level observations
+
+The core manages passive rules and executes tasks inside the Java message/alert lifecycle. Many rule implementations ship as separately versioned add-ons. Passive execution does not imply a standalone library or permission to activate gateway/API surfaces. [zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanRuleManager.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanRuleManager.java) · [zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanTask.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanTask.java) · [zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanParam.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/main/java/org/zaproxy/zap/extension/pscan/PassiveScanParam.java) · [gradle/libs.versions.toml](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/gradle/libs.versions.toml)
+
+## Dependencies, policy, and tests
+
+[LICENSE](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/LICENSE) · [README.md](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/README.md) · [SECURITY.md](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/SECURITY.md) · [build.gradle.kts](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/build.gradle.kts) · [gradle/libs.versions.toml](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/gradle/libs.versions.toml)
+
+[zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanControllerUnitTest.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanControllerUnitTest.java) · [zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanDataUnitTest.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanDataUnitTest.java) · [zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanParamUnitTest.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScanParamUnitTest.java) · [zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScannerListUnitTest.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PassiveScannerListUnitTest.java) · [zap/src/test/java/org/zaproxy/zap/extension/pscan/PluginPassiveScannerUnitTest.java](https://github.com/zaproxy/zaproxy/blob/c59b316f021dc68a9e733a0903721b7c05864ed8/zap/src/test/java/org/zaproxy/zap/extension/pscan/PluginPassiveScannerUnitTest.java) Tests were read as evidence only.
+
+## Boundaries and disposition
+
+Reference rule semantics or adapt approved persisted alerts. Test immutable rule version, no-target-network behavior and queue bounds using artifacts. Live gateway and installed add-on versions remain unverified.
+
+Operational behavior, hard performance guarantees, and unreviewed provider or service routes remain unverified.
+
+The supplemental source is `zaproxy/zap-extensions` at `8de6f34c09a8af8e3111de6b0400362d79391e88`. The root and passive-rules subtree were reviewed separately. [Cache rule](https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/main/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRule.java) · [Rule tests](https://github.com/zaproxy/zap-extensions/blob/8de6f34c09a8af8e3111de6b0400362d79391e88/addOns/pscanrules/src/test/java/org/zaproxy/zap/extension/pscanrules/CacheControlScanRuleUnitTest.java)
